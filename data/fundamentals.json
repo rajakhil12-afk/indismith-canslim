@@ -1577,7 +1577,7 @@
         -4486.0
       ],
       "eps": [
-        4207.0,
+        37.94,
         55.12,
         45.9,
         58.33,
@@ -1679,11 +1679,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 209961.0,
-      "current_price": 5430.0,
+      "market_cap": 212629.0,
+      "current_price": 5499.0,
       "roe": -30.2
     },
-    "_scraped_at": "2026-11-09T21:18:14.915645Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "AEGISLOG": {
     "quarters": {
@@ -3758,11 +3758,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 177955.0,
+      "market_cap": 178623.0,
       "current_price": 167.0,
       "roe": 4.77
     },
-    "_scraped_at": "2026-11-20T19:02:47.572748Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "TRENT": {
     "quarters": {
@@ -4962,11 +4962,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 115448.0,
-      "current_price": 1433.0,
+      "market_cap": 117880.0,
+      "current_price": 1464.0,
       "roe": 10.4
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "APOLLOHOSP": {
     "quarters": {
@@ -5564,11 +5564,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 100330.0,
-      "current_price": 1031.0,
+      "market_cap": 108082.0,
+      "current_price": 1110.0,
       "roe": 8.46
     },
-    "_scraped_at": "2026-11-17T19:35:01.809544Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "ETERNAL": {
     "quarters": {
@@ -8058,8 +8058,8 @@
       ],
       "sales": [
         4.0,
-        -19.0,
-        44.0,
+        9.0,
+        8.0,
         14.0,
         18.0,
         26.0,
@@ -8234,11 +8234,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 374843.0,
-      "current_price": 1380.0,
+      "market_cap": 374267.0,
+      "current_price": 1378.0,
       "roe": 40.6
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "ONGC": {
     "quarters": {
@@ -11110,11 +11110,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 142512.0,
-      "current_price": 276.0,
+      "market_cap": 143143.0,
+      "current_price": 277.0,
       "roe": 13.8
     },
-    "_scraped_at": "2026-11-24T21:04:13.822094Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "BEL": {
     "quarters": {
@@ -12020,11 +12020,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 1320731.0,
-      "current_price": 2118.0,
+      "market_cap": 1281996.0,
+      "current_price": 2054.0,
       "roe": 10.7
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "BOSCHLTD": {
     "quarters": {
@@ -12151,8 +12151,8 @@
         "TTM"
       ],
       "sales": [
-        38.0,
-        -20.0,
+        10.0,
+        0.0,
         8.0,
         12.0,
         3.0,
@@ -12314,11 +12314,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 144503.0,
-      "current_price": 49130.0,
+      "market_cap": 157583.0,
+      "current_price": 53415.0,
       "roe": 16.4
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "BRITANNIA": {
     "quarters": {
@@ -12622,11 +12622,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 122160.0,
-      "current_price": 5076.0,
+      "market_cap": 116426.0,
+      "current_price": 4836.0,
       "roe": 60.1
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "CGPOWER": {
     "quarters": {
@@ -13398,11 +13398,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 160314.0,
-      "current_price": 1868.0,
+      "market_cap": 152925.0,
+      "current_price": 1775.0,
       "roe": 19.3
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "COALINDIA": {
     "quarters": {
@@ -13706,11 +13706,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 236955.0,
-      "current_price": 385.0,
+      "market_cap": 240716.0,
+      "current_price": 390.0,
       "roe": 85.1
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "CUMMINSIND": {
     "quarters": {
@@ -14014,11 +14014,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 111931.0,
-      "current_price": 4067.0,
+      "market_cap": 120421.0,
+      "current_price": 4337.0,
       "roe": 31.8
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "DLF": {
     "quarters": {
@@ -17594,11 +17594,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 232708.0,
-      "current_price": 550.0,
+      "market_cap": 230765.0,
+      "current_price": 547.0,
       "roe": 76.5
     },
-    "_scraped_at": "2026-11-16T20:51:06.928742Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "HYUNDAI": {
     "quarters": {
@@ -22171,11 +22171,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 162952.0,
-      "current_price": 1605.0,
+      "market_cap": 162736.0,
+      "current_price": 1589.0,
       "roe": 23.5
     },
-    "_scraped_at": "2026-11-26T20:01:50.334234Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "PFC": {
     "quarters": {
@@ -24943,11 +24943,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 145620.0,
-      "current_price": 343.0,
+      "market_cap": 145153.0,
+      "current_price": 342.0,
       "roe": 9.63
     },
-    "_scraped_at": "2026-11-24T21:04:13.822094Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "TATACONSUM": {
     "quarters": {
@@ -26436,19 +26436,19 @@
         1614.0
       ],
       "eps": [
-        5.7,
-        5.29,
+        2.85,
+        2.65,
+        2.46,
+        3.36,
+        6.54,
+        4.38,
+        3.63,
+        6.02,
+        6.0,
         4.92,
-        6.72,
-        13.09,
-        8.77,
-        7.26,
-        12.03,
-        12.0,
-        9.84,
-        5.52,
-        11.61,
-        16.46
+        2.76,
+        5.81,
+        8.23
       ]
     },
     "pnl": {
@@ -26543,19 +26543,19 @@
         4257.0
       ],
       "eps": [
-        23.48,
-        32.78,
-        31.28,
-        40.77,
-        44.54,
-        46.95,
-        43.78,
-        51.69,
-        38.78,
-        21.13,
-        35.81,
-        39.39,
-        43.43
+        11.74,
+        16.39,
+        15.64,
+        20.38,
+        22.27,
+        23.47,
+        21.89,
+        25.84,
+        19.39,
+        10.56,
+        17.91,
+        19.69,
+        21.72
       ]
     },
     "shareholding": {
@@ -26645,11 +26645,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 173986.0,
-      "current_price": 1776.0,
+      "market_cap": 175733.0,
+      "current_price": 896.0,
       "roe": 18.2
     },
-    "_scraped_at": "2026-11-16T20:51:06.928742Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "TITAN": {
     "quarters": {
@@ -28419,11 +28419,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 141870.0,
-      "current_price": 425.0,
+      "market_cap": 145031.0,
+      "current_price": 427.0,
       "roe": 14.8
     },
-    "_scraped_at": "2026-11-27T19:51:57.430718Z"
+    "_scraped_at": "2026-12-03T13:06:12.396534Z"
   },
   "VEDL": {
     "quarters": {
