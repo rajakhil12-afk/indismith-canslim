@@ -549,11 +549,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 1052039.0,
-      "current_price": 1138.0,
+      "market_cap": 1053230.0,
+      "current_price": 1141.0,
       "roe": 16.2
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "ICICIBANK": {
     "quarters": {
@@ -783,11 +783,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 1139175.0,
-      "current_price": 1586.0,
+      "market_cap": 1203121.0,
+      "current_price": 1674.0,
       "roe": 15.8
     },
-    "_scraped_at": "2026-11-24T21:04:13.822094Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "ADANIENT": {
     "quarters": {
@@ -3758,11 +3758,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 178623.0,
-      "current_price": 167.0,
+      "market_cap": 180381.0,
+      "current_price": 169.0,
       "roe": 4.77
     },
-    "_scraped_at": "2026-12-03T13:06:12.396534Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "TRENT": {
     "quarters": {
@@ -5270,11 +5270,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 134439.0,
-      "current_price": 9350.0,
+      "market_cap": 134582.0,
+      "current_price": 9360.0,
       "roe": 15.4
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "MAXHEALTH": {
     "quarters": {
@@ -5564,11 +5564,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 108082.0,
-      "current_price": 1110.0,
+      "market_cap": 105346.0,
+      "current_price": 1082.0,
       "roe": 8.46
     },
-    "_scraped_at": "2026-12-03T13:06:12.396534Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "ETERNAL": {
     "quarters": {
@@ -6694,11 +6694,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 690273.0,
-      "current_price": 1088.0,
+      "market_cap": 695412.0,
+      "current_price": 1096.0,
       "roe": 17.1
     },
-    "_scraped_at": "2026-12-08T00:17:23.535184Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "SUNPHARMA": {
     "quarters": {
@@ -7310,11 +7310,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 281674.0,
-      "current_price": 10250.0,
+      "market_cap": 287170.0,
+      "current_price": 10450.0,
       "roe": 29.3
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "MARUTI": {
     "quarters": {
@@ -8836,11 +8836,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 191815.0,
-      "current_price": 194.0,
+      "market_cap": 195886.0,
+      "current_price": 198.0,
       "roe": 19.0
     },
-    "_scraped_at": "2026-11-16T20:51:06.928742Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "ABB": {
     "quarters": {
@@ -10040,11 +10040,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 227860.0,
-      "current_price": 3493.0,
+      "market_cap": 230600.0,
+      "current_price": 3535.0,
       "roe": 13.5
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "AXISBANK": {
     "quarters": {
@@ -10274,11 +10274,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 444596.0,
-      "current_price": 1427.0,
+      "market_cap": 457269.0,
+      "current_price": 1468.0,
       "roe": 12.7
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "BAJAJFINSV": {
     "quarters": {
@@ -10568,11 +10568,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 293866.0,
-      "current_price": 1834.0,
+      "market_cap": 298784.0,
+      "current_price": 1865.0,
       "roe": 15.4
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "BAJAJHLDNG": {
     "quarters": {
@@ -10862,11 +10862,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 128061.0,
-      "current_price": 11507.0,
+      "market_cap": 135496.0,
+      "current_price": 12175.0,
       "roe": 11.1
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "BANKBARODA": {
     "quarters": {
@@ -13398,11 +13398,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 150907.0,
-      "current_price": 1760.0,
+      "market_cap": 152897.0,
+      "current_price": 1783.0,
       "roe": 19.3
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "COALINDIA": {
     "quarters": {
@@ -15246,11 +15246,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 123678.0,
-      "current_price": 188.0,
+      "market_cap": 132633.0,
+      "current_price": 202.0,
       "roe": 9.63
     },
-    "_scraped_at": "2026-11-26T20:01:50.334234Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "GODREJCP": {
     "quarters": {
@@ -16670,11 +16670,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 202352.0,
-      "current_price": 900.0,
+      "market_cap": 203475.0,
+      "current_price": 905.0,
       "roe": 13.7
     },
-    "_scraped_at": "2026-11-24T21:04:13.822094Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "HAL": {
     "quarters": {
@@ -19596,11 +19596,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 115224.0,
-      "current_price": 1130.0,
+      "market_cap": 113128.0,
+      "current_price": 1109.0,
       "roe": 8.12
     },
-    "_scraped_at": "2026-12-02T08:27:26.798858Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "JIOFIN": {
     "quarters": {
@@ -22171,11 +22171,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 158172.0,
-      "current_price": 1553.0,
+      "market_cap": 166840.0,
+      "current_price": 1638.0,
       "roe": 23.5
     },
-    "_scraped_at": "2026-12-08T00:17:23.535184Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "PFC": {
     "quarters": {
@@ -25721,11 +25721,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 95999.0,
-      "current_price": 261.0,
+      "market_cap": 98208.0,
+      "current_price": 267.0,
       "roe": 303.0
     },
-    "_scraped_at": "2026-12-08T00:17:23.535184Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "TATAPOWER": {
     "quarters": {
@@ -27569,11 +27569,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 378029.0,
-      "current_price": 12800.0,
+      "market_cap": 359509.0,
+      "current_price": 12200.0,
       "roe": 10.3
     },
-    "_scraped_at": "2026-11-25T20:27:20.288599Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "UNIONBANK": {
     "quarters": {
@@ -29329,11 +29329,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 165111.0,
-      "current_price": 4048.0,
+      "market_cap": 166621.0,
+      "current_price": 4085.0,
       "roe": 50.0
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-12T03:57:18.375247Z"
   },
   "POWERINDIA": {
     "quarters": {
