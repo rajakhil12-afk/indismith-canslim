@@ -4654,11 +4654,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 250102.0,
-      "current_price": 1297.0,
+      "market_cap": 251067.0,
+      "current_price": 1302.0,
       "roe": 73.2
     },
-    "_scraped_at": "2026-12-10T01:18:14.666652Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "CIPLA": {
     "quarters": {
@@ -6446,11 +6446,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 120848.0,
-      "current_price": 1447.0,
+      "market_cap": 116533.0,
+      "current_price": 1395.0,
       "roe": 10.2
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "BAJFINANCE": {
     "quarters": {
@@ -8234,11 +8234,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 421975.0,
-      "current_price": 1555.0,
+      "market_cap": 389004.0,
+      "current_price": 1434.0,
       "roe": 40.6
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "ONGC": {
     "quarters": {
@@ -14762,8 +14762,8 @@
       ],
       "sales": [
         78.0,
-        104.0,
-        14.0,
+        63.0,
+        42.0,
         27.0,
         9.0,
         -7.0,
@@ -14938,11 +14938,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 224728.0,
-      "current_price": 8180.0,
+      "market_cap": 229412.0,
+      "current_price": 8356.0,
       "roe": 25.2
     },
-    "_scraped_at": "2026-11-26T20:01:50.334234Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "GAIL": {
     "quarters": {
@@ -15246,11 +15246,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 132633.0,
-      "current_price": 202.0,
+      "market_cap": 122961.0,
+      "current_price": 187.0,
       "roe": 9.63
     },
-    "_scraped_at": "2026-12-12T03:57:18.375247Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "GODREJCP": {
     "quarters": {
@@ -16068,11 +16068,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 1333863.0,
-      "current_price": 862.0,
+      "market_cap": 1354423.0,
+      "current_price": 878.0,
       "roe": 14.0
     },
-    "_scraped_at": "2026-11-26T20:01:50.334234Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "HDFCLIFE": {
     "quarters": {
@@ -16362,11 +16362,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 130265.0,
-      "current_price": 600.0,
+      "market_cap": 131242.0,
+      "current_price": 604.0,
       "roe": 11.3
     },
-    "_scraped_at": "2026-11-30T23:55:09.997090Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "HINDALCO": {
     "quarters": {
@@ -16670,11 +16670,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 203475.0,
-      "current_price": 905.0,
+      "market_cap": 205430.0,
+      "current_price": 914.0,
       "roe": 13.7
     },
-    "_scraped_at": "2026-12-12T03:57:18.375247Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "HAL": {
     "quarters": {
@@ -19596,11 +19596,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 113128.0,
-      "current_price": 1109.0,
+      "market_cap": 112618.0,
+      "current_price": 1104.0,
       "roe": 8.12
     },
-    "_scraped_at": "2026-12-12T03:57:18.375247Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "JIOFIN": {
     "quarters": {
@@ -24031,11 +24031,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 215044.0,
-      "current_price": 914.0,
+      "market_cap": 205102.0,
+      "current_price": 872.0,
       "roe": 16.4
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "ENRIN": {
     "quarters": {
@@ -25251,11 +25251,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 110610.0,
-      "current_price": 1118.0,
+      "market_cap": 113718.0,
+      "current_price": 1149.0,
       "roe": 9.37
     },
-    "_scraped_at": "2026-12-02T08:27:26.798858Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "TMCV": {
     "quarters": {
@@ -27803,11 +27803,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 161985.0,
-      "current_price": 212.0,
+      "market_cap": 151863.0,
+      "current_price": 199.0,
       "roe": 15.5
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "UNITDSPR": {
     "quarters": {
@@ -29595,11 +29595,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 142788.0,
-      "current_price": 32035.0,
+      "market_cap": 142721.0,
+      "current_price": 32020.0,
       "roe": 21.9
     },
-    "_scraped_at": "2026-11-30T23:55:09.997090Z"
+    "_scraped_at": "2026-12-17T17:06:27.908743Z"
   },
   "POLYCAB": {
     "quarters": {
