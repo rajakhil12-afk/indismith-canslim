@@ -783,11 +783,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 1202051.0,
-      "current_price": 1672.0,
+      "market_cap": 1176097.0,
+      "current_price": 1636.0,
       "roe": 15.8
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "ADANIENT": {
     "quarters": {
@@ -1077,11 +1077,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 333431.0,
-      "current_price": 2464.0,
+      "market_cap": 322901.0,
+      "current_price": 2386.0,
       "roe": 5.33
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "SOLARINDS": {
     "quarters": {
@@ -2582,11 +2582,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 251900.0,
-      "current_price": 2626.0,
+      "market_cap": 243320.0,
+      "current_price": 2537.0,
       "roe": 22.0
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "ADANIENSOL": {
     "quarters": {
@@ -2876,11 +2876,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 163216.0,
-      "current_price": 1335.0,
+      "market_cap": 160819.0,
+      "current_price": 1315.0,
       "roe": 2.81
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "ADANIGREEN": {
     "quarters": {
@@ -3163,11 +3163,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 187918.0,
-      "current_price": 1141.0,
+      "market_cap": 184961.0,
+      "current_price": 1123.0,
       "roe": 7.1
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "LODHA": {
     "quarters": {
@@ -4360,11 +4360,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 424044.0,
-      "current_price": 1840.0,
+      "market_cap": 420565.0,
+      "current_price": 1825.0,
       "roe": 3.72
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "NESTLEIND": {
     "quarters": {
@@ -5858,11 +5858,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 394362.0,
-      "current_price": 409.0,
+      "market_cap": 395906.0,
+      "current_price": 410.0,
       "roe": 7.25
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "GRASIM": {
     "quarters": {
@@ -7002,11 +7002,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 464775.0,
-      "current_price": 1937.0,
+      "market_cap": 520848.0,
+      "current_price": 2171.0,
       "roe": 12.7
     },
-    "_scraped_at": "2026-12-10T01:18:14.666652Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "BAJAJ-AUTO": {
     "quarters": {
@@ -9130,11 +9130,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 158080.0,
-      "current_price": 7460.0,
+      "market_cap": 159090.0,
+      "current_price": 7508.0,
       "roe": 22.4
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "ADANIPOWER": {
     "quarters": {
@@ -9424,11 +9424,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 368627.0,
-      "current_price": 191.0,
+      "market_cap": 366641.0,
+      "current_price": 190.0,
       "roe": 22.0
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "AMBUJACEM": {
     "quarters": {
@@ -9732,11 +9732,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 90087.0,
-      "current_price": 363.0,
+      "market_cap": 84732.0,
+      "current_price": 341.0,
       "roe": 7.7
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "DMART": {
     "quarters": {
@@ -20117,11 +20117,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 516149.0,
-      "current_price": 519.0,
+      "market_cap": 518256.0,
+      "current_price": 521.0,
       "roe": 11.7
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "LTM": {
     "quarters": {
@@ -21321,11 +21321,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 76251.0,
-      "current_price": 1890.0,
+      "market_cap": 74625.0,
+      "current_price": 1850.0,
       "roe": 30.4
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "MUTHOOTFIN": {
     "quarters": {
@@ -22713,11 +22713,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 246512.0,
-      "current_price": 265.0,
+      "market_cap": 247768.0,
+      "current_price": 266.0,
       "roe": 15.8
     },
-    "_scraped_at": "2026-12-11T04:07:36.507659Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "PNB": {
     "quarters": {
@@ -25721,11 +25721,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 96809.0,
-      "current_price": 263.0,
+      "market_cap": 94691.0,
+      "current_price": 257.0,
       "roe": 303.0
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "TATAPOWER": {
     "quarters": {
@@ -27261,11 +27261,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 193912.0,
-      "current_price": 5098.0,
+      "market_cap": 200226.0,
+      "current_price": 5264.0,
       "roe": 27.6
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-18T16:41:13.100442Z"
   },
   "ULTRACEMCO": {
     "quarters": {
