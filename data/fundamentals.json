@@ -783,11 +783,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 1176097.0,
-      "current_price": 1636.0,
+      "market_cap": 1164388.0,
+      "current_price": 1620.0,
       "roe": 15.8
     },
-    "_scraped_at": "2026-12-18T16:41:13.100442Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "ADANIENT": {
     "quarters": {
@@ -1679,11 +1679,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 223716.0,
-      "current_price": 5786.0,
+      "market_cap": 211623.0,
+      "current_price": 5473.0,
       "roe": -30.2
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "AEGISLOG": {
     "quarters": {
@@ -4654,11 +4654,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 251067.0,
-      "current_price": 1302.0,
+      "market_cap": 252609.0,
+      "current_price": 1310.0,
       "roe": 73.2
     },
-    "_scraped_at": "2026-12-17T17:06:27.908743Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "CIPLA": {
     "quarters": {
@@ -5270,11 +5270,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 138357.0,
-      "current_price": 9622.0,
+      "market_cap": 138199.0,
+      "current_price": 9612.0,
       "roe": 15.4
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "MAXHEALTH": {
     "quarters": {
@@ -7310,11 +7310,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 298895.0,
-      "current_price": 10877.0,
+      "market_cap": 284669.0,
+      "current_price": 10359.0,
       "roe": 29.3
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "MARUTI": {
     "quarters": {
@@ -10040,11 +10040,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 227338.0,
-      "current_price": 3485.0,
+      "market_cap": 225642.0,
+      "current_price": 3459.0,
       "roe": 13.5
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "AXISBANK": {
     "quarters": {
@@ -10274,11 +10274,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 451816.0,
-      "current_price": 1450.0,
+      "market_cap": 434708.0,
+      "current_price": 1395.0,
       "roe": 12.7
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "BAJAJFINSV": {
     "quarters": {
@@ -10568,11 +10568,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 302950.0,
-      "current_price": 1891.0,
+      "market_cap": 291095.0,
+      "current_price": 1817.0,
       "roe": 15.4
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "BAJAJHLDNG": {
     "quarters": {
@@ -10862,11 +10862,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 131166.0,
-      "current_price": 11786.0,
+      "market_cap": 128351.0,
+      "current_price": 11533.0,
       "roe": 11.1
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "BANKBARODA": {
     "quarters": {
@@ -11110,11 +11110,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 148522.0,
-      "current_price": 287.0,
+      "market_cap": 150125.0,
+      "current_price": 290.0,
       "roe": 13.8
     },
-    "_scraped_at": "2026-12-16T20:14:08.702698Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "BEL": {
     "quarters": {
@@ -12930,11 +12930,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 124286.0,
-      "current_price": 789.0,
+      "market_cap": 124483.0,
+      "current_price": 790.0,
       "roe": 21.6
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "CANBK": {
     "quarters": {
@@ -14014,11 +14014,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 118744.0,
-      "current_price": 4284.0,
+      "market_cap": 118032.0,
+      "current_price": 4258.0,
       "roe": 31.8
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "DLF": {
     "quarters": {
@@ -15540,11 +15540,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 92777.0,
-      "current_price": 906.0,
+      "market_cap": 89394.0,
+      "current_price": 873.0,
       "roe": 18.7
     },
-    "_scraped_at": "2026-12-16T20:14:08.702698Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "HDFCAMC": {
     "quarters": {
@@ -16670,11 +16670,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 205430.0,
-      "current_price": 914.0,
+      "market_cap": 207082.0,
+      "current_price": 922.0,
       "roe": 13.7
     },
-    "_scraped_at": "2026-12-17T17:06:27.908743Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "HAL": {
     "quarters": {
@@ -20719,11 +20719,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 590268.0,
-      "current_price": 4290.0,
+      "market_cap": 586003.0,
+      "current_price": 4259.0,
       "roe": 14.8
     },
-    "_scraped_at": "2026-12-16T20:14:08.702698Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "M&M": {
     "quarters": {
@@ -22713,11 +22713,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 247768.0,
-      "current_price": 266.0,
+      "market_cap": 249675.0,
+      "current_price": 268.0,
       "roe": 15.8
     },
-    "_scraped_at": "2026-12-18T16:41:13.100442Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "PNB": {
     "quarters": {
@@ -24064,7 +24064,7 @@
         30.0
       ],
       "expenses": [
-        0.0,
+        -0.0,
         1271.0,
         1182.0,
         1521.0,
@@ -24076,7 +24076,7 @@
         2630.0
       ],
       "operating_profit": [
-        0.0,
+        -0.0,
         213.0,
         335.0,
         358.0,
@@ -24100,7 +24100,7 @@
         24.0
       ],
       "net_profit": [
-        0.0,
+        -0.0,
         146.0,
         232.0,
         246.0,
@@ -24211,11 +24211,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 121437.0,
-      "current_price": 3410.0,
+      "market_cap": 119585.0,
+      "current_price": 3358.0,
       "roe": 35.2
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "SIEMENS": {
     "quarters": {
@@ -24943,11 +24943,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 143434.0,
-      "current_price": 338.0,
+      "market_cap": 142543.0,
+      "current_price": 336.0,
       "roe": 9.63
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "TATACONSUM": {
     "quarters": {
@@ -26337,11 +26337,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 206727.0,
-      "current_price": 166.0,
+      "market_cap": 199237.0,
+      "current_price": 160.0,
       "roe": 12.9
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "TECHM": {
     "quarters": {
@@ -28419,11 +28419,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 142879.0,
-      "current_price": 422.0,
+      "market_cap": 144520.0,
+      "current_price": 427.0,
       "roe": 14.8
     },
-    "_scraped_at": "2026-12-11T04:07:36.507659Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "VEDL": {
     "quarters": {
@@ -29035,11 +29035,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 125007.0,
-      "current_price": 1253.0,
+      "market_cap": 133047.0,
+      "current_price": 1334.0,
       "roe": 16.5
     },
-    "_scraped_at": "2026-12-16T20:14:08.702698Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "BSE": {
     "quarters": {
@@ -29329,11 +29329,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 165682.0,
-      "current_price": 4062.0,
+      "market_cap": 174815.0,
+      "current_price": 4286.0,
       "roe": 50.0
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-22T17:53:14.314084Z"
   },
   "POWERINDIA": {
     "quarters": {
