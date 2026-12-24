@@ -5858,11 +5858,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 395906.0,
-      "current_price": 410.0,
+      "market_cap": 392914.0,
+      "current_price": 407.0,
       "roe": 7.25
     },
-    "_scraped_at": "2026-12-18T16:41:13.100442Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "GRASIM": {
     "quarters": {
@@ -6152,11 +6152,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 215050.0,
-      "current_price": 3160.0,
+      "market_cap": 212559.0,
+      "current_price": 3123.0,
       "roe": 0.77
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "DRREDDY": {
     "quarters": {
@@ -6446,11 +6446,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 116533.0,
-      "current_price": 1395.0,
+      "market_cap": 111053.0,
+      "current_price": 1330.0,
       "roe": 10.2
     },
-    "_scraped_at": "2026-12-17T17:06:27.908743Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "BAJFINANCE": {
     "quarters": {
@@ -14938,11 +14938,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 229412.0,
-      "current_price": 8356.0,
+      "market_cap": 228835.0,
+      "current_price": 8335.0,
       "roe": 25.2
     },
-    "_scraped_at": "2026-12-17T17:06:27.908743Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "GAIL": {
     "quarters": {
@@ -15834,11 +15834,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 116135.0,
-      "current_price": 2706.0,
+      "market_cap": 112479.0,
+      "current_price": 2620.0,
       "roe": 32.9
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "HDFCBANK": {
     "quarters": {
@@ -16362,11 +16362,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 131242.0,
-      "current_price": 604.0,
+      "market_cap": 126712.0,
+      "current_price": 583.0,
       "roe": 11.3
     },
-    "_scraped_at": "2026-12-17T17:06:27.908743Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "HINDALCO": {
     "quarters": {
@@ -16978,11 +16978,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 370117.0,
-      "current_price": 5534.0,
+      "market_cap": 379730.0,
+      "current_price": 5678.0,
       "roe": 24.0
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "HINDUNILVR": {
     "quarters": {
@@ -17286,11 +17286,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 513632.0,
-      "current_price": 2186.0,
+      "market_cap": 499288.0,
+      "current_price": 2125.0,
       "roe": 31.0
     },
-    "_scraped_at": "2026-12-15T08:13:27.612397Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "HINDZINC": {
     "quarters": {
@@ -19883,11 +19883,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 145766.0,
-      "current_price": 213.0,
+      "market_cap": 139187.0,
+      "current_price": 203.0,
       "roe": 2.51
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "KOTAKBANK": {
     "quarters": {
@@ -21555,11 +21555,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 105185.0,
-      "current_price": 2620.0,
+      "market_cap": 99243.0,
+      "current_price": 2472.0,
       "roe": 30.6
     },
-    "_scraped_at": "2026-12-08T22:15:48.489954Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "NTPC": {
     "quarters": {
@@ -23489,11 +23489,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 181665.0,
-      "current_price": 1810.0,
+      "market_cap": 174552.0,
+      "current_price": 1740.0,
       "roe": 13.7
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "SHREECEM": {
     "quarters": {
@@ -25413,11 +25413,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 150850.0,
-      "current_price": 410.0,
+      "market_cap": 147719.0,
+      "current_price": 401.0,
       "roe": 53.6
     },
-    "_scraped_at": "2026-12-16T05:00:11.700767Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "TMPV": {
     "quarters": {
@@ -27569,11 +27569,11 @@
       ]
     },
     "ratios": {
-      "market_cap": 353320.0,
-      "current_price": 11990.0,
+      "market_cap": 347633.0,
+      "current_price": 11797.0,
       "roe": 10.3
     },
-    "_scraped_at": "2026-12-16T20:14:08.702698Z"
+    "_scraped_at": "2026-12-24T17:35:49.074655Z"
   },
   "UNIONBANK": {
     "quarters": {
