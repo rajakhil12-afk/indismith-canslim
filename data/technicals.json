@@ -7,7 +7,7 @@
     "ema_200": 373.23,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.48,
+    "volume_ratio": 0.47,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -1988,10 +1988,10 @@
         "high": 224.3,
         "low": 221.75,
         "close": 222.0,
-        "volume": 4300791
+        "volume": 4248110
       }
     ],
-    "updated_at": "2026-12-24T17:35:33.959272Z"
+    "updated_at": "2026-12-25T17:33:50.629113Z"
   },
   "BSOFT.NS": {
     "ticker": "BSOFT.NS",
@@ -3982,10 +3982,10 @@
         "high": 269.5,
         "low": 262.65,
         "close": 265.25,
-        "volume": 1441639
+        "volume": 1441919
       }
     ],
-    "updated_at": "2026-12-24T17:30:45.252655Z"
+    "updated_at": "2026-12-25T17:28:15.828776Z"
   },
   "KPITTECH.NS": {
     "ticker": "KPITTECH.NS",
@@ -5976,10 +5976,10 @@
         "high": 560.8,
         "low": 544.5,
         "close": 548.0,
-        "volume": 1152050
+        "volume": 1151816
       }
     ],
-    "updated_at": "2026-12-24T17:33:02.165331Z"
+    "updated_at": "2026-12-25T17:31:01.459544Z"
   },
   "INFY.NS": {
     "ticker": "INFY.NS",
@@ -5989,7 +5989,7 @@
     "ema_200": 1206.29,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.58,
+    "volume_ratio": 0.56,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -7970,10 +7970,10 @@
         "high": 1109.5,
         "low": 1079.0,
         "close": 1083.5,
-        "volume": 6216949
+        "volume": 6044106
       }
     ],
-    "updated_at": "2026-12-24T17:32:41.653571Z"
+    "updated_at": "2026-12-25T17:30:34.520804Z"
   },
   "HCLTECH.NS": {
     "ticker": "HCLTECH.NS",
@@ -7983,7 +7983,7 @@
     "ema_200": 1372.6,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.45,
+    "volume_ratio": 0.44,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -9964,10 +9964,10 @@
         "high": 1430.6,
         "low": 1385.8,
         "close": 1394.0,
-        "volume": 1574716
+        "volume": 1514113
       }
     ],
-    "updated_at": "2026-12-24T17:32:02.042514Z"
+    "updated_at": "2026-12-25T17:29:48.618567Z"
   },
   "JAINREC.NS": {
     "ticker": "JAINREC.NS",
@@ -11958,10 +11958,10 @@
         "high": 293.0,
         "low": 278.05,
         "close": 291.0,
-        "volume": 1206733
+        "volume": 1206766
       }
     ],
-    "updated_at": "2026-12-24T17:32:52.087328Z"
+    "updated_at": "2026-12-25T17:30:48.944020Z"
   },
   "TCS.NS": {
     "ticker": "TCS.NS",
@@ -11971,7 +11971,7 @@
     "ema_200": 2489.16,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.59,
+    "volume_ratio": 0.58,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -13952,10 +13952,10 @@
         "high": 2509.6,
         "low": 2456.9,
         "close": 2474.9,
-        "volume": 2066077
+        "volume": 2006973
       }
     ],
-    "updated_at": "2026-12-24T17:35:03.445668Z"
+    "updated_at": "2026-12-25T17:33:15.573429Z"
   },
   "INDIANB.NS": {
     "ticker": "INDIANB.NS",
@@ -15946,10 +15946,10 @@
         "high": 883.0,
         "low": 869.0,
         "close": 872.6,
-        "volume": 446795
+        "volume": 443625
       }
     ],
-    "updated_at": "2026-12-24T17:32:29.200568Z"
+    "updated_at": "2026-12-25T17:30:22.842725Z"
   },
   "LTM.NS": {
     "ticker": "LTM.NS",
@@ -15959,7 +15959,7 @@
     "ema_200": 4453.35,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.99,
+    "volume_ratio": 0.98,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -17940,10 +17940,10 @@
         "high": 4175.3,
         "low": 4085.4,
         "close": 4108.0,
-        "volume": 433406
+        "volume": 430972
       }
     ],
-    "updated_at": "2026-12-24T17:33:14.868333Z"
+    "updated_at": "2026-12-25T17:31:18.148534Z"
   },
   "TATAELXSI.NS": {
     "ticker": "TATAELXSI.NS",
@@ -19934,10 +19934,10 @@
         "high": 3855.7,
         "low": 3720.0,
         "close": 3738.9,
-        "volume": 500127
+        "volume": 499222
       }
     ],
-    "updated_at": "2026-12-24T17:35:04.805901Z"
+    "updated_at": "2026-12-25T17:33:17.294365Z"
   },
   "NATCOPHARM.NS": {
     "ticker": "NATCOPHARM.NS",
@@ -21928,10 +21928,10 @@
         "high": 868.45,
         "low": 856.25,
         "close": 863.25,
-        "volume": 344488
+        "volume": 344622
       }
     ],
-    "updated_at": "2026-12-24T17:33:42.600235Z"
+    "updated_at": "2026-12-25T17:31:43.586102Z"
   },
   "MRPL.NS": {
     "ticker": "MRPL.NS",
@@ -23922,10 +23922,10 @@
         "high": 150.9,
         "low": 148.74,
         "close": 149.14,
-        "volume": 874926
+        "volume": 874942
       }
     ],
-    "updated_at": "2026-12-24T17:33:31.556507Z"
+    "updated_at": "2026-12-25T17:31:32.002338Z"
   },
   "BLS.NS": {
     "ticker": "BLS.NS",
@@ -25916,10 +25916,10 @@
         "high": 284.04,
         "low": 272.67,
         "close": 276.47,
-        "volume": 2833174
+        "volume": 2834344
       }
     ],
-    "updated_at": "2026-12-24T17:30:26.366848Z"
+    "updated_at": "2026-12-25T17:27:53.547446Z"
   },
   "FORCEMOT.NS": {
     "ticker": "FORCEMOT.NS",
@@ -27910,10 +27910,10 @@
         "high": 26990.0,
         "low": 26450.0,
         "close": 26525.0,
-        "volume": 107945
+        "volume": 107909
       }
     ],
-    "updated_at": "2026-12-24T17:31:42.586721Z"
+    "updated_at": "2026-12-25T17:29:24.959569Z"
   },
   "RVNL.NS": {
     "ticker": "RVNL.NS",
@@ -29904,10 +29904,10 @@
         "high": 186.31,
         "low": 183.5,
         "close": 183.5,
-        "volume": 5489625
+        "volume": 5483057
       }
     ],
-    "updated_at": "2026-12-24T17:34:28.689508Z"
+    "updated_at": "2026-12-25T17:32:33.481620Z"
   },
   "SUPREMEIND.NS": {
     "ticker": "SUPREMEIND.NS",
@@ -31898,10 +31898,10 @@
         "high": 2960.9,
         "low": 2872.8,
         "close": 2891.9,
-        "volume": 270593
+        "volume": 268929
       }
     ],
-    "updated_at": "2026-12-24T17:34:55.202226Z"
+    "updated_at": "2026-12-25T17:33:05.667238Z"
   },
   "SUNTV.NS": {
     "ticker": "SUNTV.NS",
@@ -33892,10 +33892,10 @@
         "high": 559.8,
         "low": 551.5,
         "close": 553.4,
-        "volume": 67490
+        "volume": 67589
       }
     ],
-    "updated_at": "2026-12-24T17:34:53.854982Z"
+    "updated_at": "2026-12-25T17:33:04.009244Z"
   },
   "ONGC.NS": {
     "ticker": "ONGC.NS",
@@ -33905,7 +33905,7 @@
     "ema_200": 243.84,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.62,
+    "volume_ratio": 0.59,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -35886,10 +35886,10 @@
         "high": 217.5,
         "low": 214.75,
         "close": 216.54,
-        "volume": 5959235
+        "volume": 5665357
       }
     ],
-    "updated_at": "2026-12-24T17:34:00.238202Z"
+    "updated_at": "2026-12-25T17:32:00.080720Z"
   },
   "KALYANKJIL.NS": {
     "ticker": "KALYANKJIL.NS",
@@ -37880,10 +37880,10 @@
         "high": 727.5,
         "low": 713.0,
         "close": 717.3,
-        "volume": 6536079
+        "volume": 6527767
       }
     ],
-    "updated_at": "2026-12-24T17:33:05.007719Z"
+    "updated_at": "2026-12-25T17:31:05.420990Z"
   },
   "WIPRO.NS": {
     "ticker": "WIPRO.NS",
@@ -37893,7 +37893,7 @@
     "ema_200": 195.49,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.54,
+    "volume_ratio": 0.53,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -39874,10 +39874,10 @@
         "high": 187.3,
         "low": 181.26,
         "close": 182.13,
-        "volume": 5560816
+        "volume": 5404701
       }
     ],
-    "updated_at": "2026-12-24T17:35:41.511285Z"
+    "updated_at": "2026-12-25T17:33:59.758876Z"
   },
   "KAYNES.NS": {
     "ticker": "KAYNES.NS",
@@ -41868,10 +41868,10 @@
         "high": 2735.0,
         "low": 2676.3,
         "close": 2709.0,
-        "volume": 1009027
+        "volume": 1006259
       }
     ],
-    "updated_at": "2026-12-24T17:33:06.342192Z"
+    "updated_at": "2026-12-25T17:31:07.321436Z"
   },
   "PINELABS.NS": {
     "ticker": "PINELABS.NS",
@@ -43862,10 +43862,10 @@
         "high": 160.0,
         "low": 155.05,
         "close": 157.84,
-        "volume": 5880307
+        "volume": 5881148
       }
     ],
-    "updated_at": "2026-12-24T17:34:15.393038Z"
+    "updated_at": "2026-12-25T17:32:17.946503Z"
   },
   "BAYERCROP.NS": {
     "ticker": "BAYERCROP.NS",
@@ -47890,10 +47890,10 @@
         "high": 197.94,
         "low": 194.34,
         "close": 196.44,
-        "volume": 8029351
+        "volume": 7988194
       }
     ],
-    "updated_at": "2026-12-24T17:35:26.976974Z"
+    "updated_at": "2026-12-25T17:33:43.354398Z"
   },
   "ZENSARTECH.NS": {
     "ticker": "ZENSARTECH.NS",
@@ -49884,10 +49884,10 @@
         "high": 559.9,
         "low": 545.65,
         "close": 548.85,
-        "volume": 442133
+        "volume": 442146
       }
     ],
-    "updated_at": "2026-12-24T17:35:45.710548Z"
+    "updated_at": "2026-12-25T17:34:04.806994Z"
   },
   "JINDALSTEL.NS": {
     "ticker": "JINDALSTEL.NS",
@@ -49897,7 +49897,7 @@
     "ema_200": 1126.54,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.8,
+    "volume_ratio": 0.78,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -51878,10 +51878,10 @@
         "high": 1091.5,
         "low": 1072.4,
         "close": 1086.7,
-        "volume": 548271
+        "volume": 539436
       }
     ],
-    "updated_at": "2026-12-24T17:32:56.828883Z"
+    "updated_at": "2026-12-25T17:30:53.636395Z"
   },
   "INDUSTOWER.NS": {
     "ticker": "INDUSTOWER.NS",
@@ -51891,7 +51891,7 @@
     "ema_200": 400.38,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.74,
+    "volume_ratio": 0.73,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -53872,10 +53872,10 @@
         "high": 371.55,
         "low": 360.15,
         "close": 362.15,
-        "volume": 2050341
+        "volume": 2001473
       }
     ],
-    "updated_at": "2026-12-24T17:32:39.560008Z"
+    "updated_at": "2026-12-25T17:30:31.638161Z"
   },
   "NATIONALUM.NS": {
     "ticker": "NATIONALUM.NS",
@@ -53885,7 +53885,7 @@
     "ema_200": 348.85,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.39,
+    "volume_ratio": 0.38,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -55866,10 +55866,10 @@
         "high": 294.65,
         "low": 290.6,
         "close": 291.7,
-        "volume": 1936426
+        "volume": 1879253
       }
     ],
-    "updated_at": "2026-12-24T17:33:53.297346Z"
+    "updated_at": "2026-12-25T17:31:51.758288Z"
   },
   "PERSISTENT.NS": {
     "ticker": "PERSISTENT.NS",
@@ -55879,7 +55879,7 @@
     "ema_200": 5641.73,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.71,
+    "volume_ratio": 0.7,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -57860,10 +57860,10 @@
         "high": 6250.0,
         "low": 5997.5,
         "close": 6035.0,
-        "volume": 277673
+        "volume": 273995
       }
     ],
-    "updated_at": "2026-12-24T17:34:11.996223Z"
+    "updated_at": "2026-12-25T17:32:13.955220Z"
   },
   "FIRSTCRY.NS": {
     "ticker": "FIRSTCRY.NS",
@@ -59854,10 +59854,10 @@
         "high": 174.65,
         "low": 167.8,
         "close": 171.86,
-        "volume": 2342918
+        "volume": 2342965
       }
     ],
-    "updated_at": "2026-12-24T17:30:47.947722Z"
+    "updated_at": "2026-12-25T17:28:19.050972Z"
   },
   "APLAPOLLO.NS": {
     "ticker": "APLAPOLLO.NS",
@@ -61848,10 +61848,10 @@
         "high": 1616.9,
         "low": 1598.5,
         "close": 1600.0,
-        "volume": 916743
+        "volume": 909856
       }
     ],
-    "updated_at": "2026-12-24T17:29:49.489546Z"
+    "updated_at": "2026-12-25T17:27:09.281355Z"
   },
   "PATANJALI.NS": {
     "ticker": "PATANJALI.NS",
@@ -61861,7 +61861,7 @@
     "ema_200": 414.39,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.45,
+    "volume_ratio": 0.47,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -63842,10 +63842,10 @@
         "high": 301.8,
         "low": 295.5,
         "close": 297.35,
-        "volume": 5199280
+        "volume": 5501271
       }
     ],
-    "updated_at": "2026-12-24T17:34:11.260424Z"
+    "updated_at": "2026-12-25T17:32:13.092131Z"
   },
   "KEC.NS": {
     "ticker": "KEC.NS",
@@ -65836,10 +65836,10 @@
         "high": 315.9,
         "low": 309.05,
         "close": 309.85,
-        "volume": 830978
+        "volume": 831531
       }
     ],
-    "updated_at": "2026-12-24T17:33:07.055796Z"
+    "updated_at": "2026-12-25T17:31:08.179967Z"
   },
   "SWIGGY.NS": {
     "ticker": "SWIGGY.NS",
@@ -67830,10 +67830,10 @@
         "high": 210.15,
         "low": 204.64,
         "close": 205.93,
-        "volume": 30786146
+        "volume": 30745258
       }
     ],
-    "updated_at": "2026-12-24T17:34:57.267514Z"
+    "updated_at": "2026-12-25T17:33:08.160970Z"
   },
   "MUTHOOTFIN.NS": {
     "ticker": "MUTHOOTFIN.NS",
@@ -69824,10 +69824,10 @@
         "high": 2532.0,
         "low": 2457.0,
         "close": 2472.0,
-        "volume": 1228040
+        "volume": 1225728
       }
     ],
-    "updated_at": "2026-12-24T17:33:41.910986Z"
+    "updated_at": "2026-12-25T17:31:42.613942Z"
   },
   "ICICIPRULI.NS": {
     "ticker": "ICICIPRULI.NS",
@@ -73804,10 +73804,10 @@
         "high": 546.0,
         "low": 534.4,
         "close": 537.9,
-        "volume": 826758
+        "volume": 826795
       }
     ],
-    "updated_at": "2026-12-24T17:34:34.223011Z"
+    "updated_at": "2026-12-25T17:32:40.146816Z"
   },
   "INDIAMART.NS": {
     "ticker": "INDIAMART.NS",
@@ -75798,10 +75798,10 @@
         "high": 1454.6,
         "low": 1435.8,
         "close": 1446.0,
-        "volume": 23549
+        "volume": 23553
       }
     ],
-    "updated_at": "2026-12-24T17:32:28.455873Z"
+    "updated_at": "2026-12-25T17:30:21.918940Z"
   },
   "GPIL.NS": {
     "ticker": "GPIL.NS",
@@ -77792,10 +77792,10 @@
         "high": 210.15,
         "low": 207.2,
         "close": 209.05,
-        "volume": 371406
+        "volume": 371926
       }
     ],
-    "updated_at": "2026-12-24T17:31:52.931692Z"
+    "updated_at": "2026-12-25T17:29:37.546368Z"
   },
   "BANKBARODA.NS": {
     "ticker": "BANKBARODA.NS",
@@ -77805,7 +77805,7 @@
     "ema_200": 269.57,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.29,
+    "volume_ratio": 0.28,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -79786,10 +79786,10 @@
         "high": 296.15,
         "low": 291.9,
         "close": 294.5,
-        "volume": 3410832
+        "volume": 3347448
       }
     ],
-    "updated_at": "2026-12-24T17:30:34.114076Z"
+    "updated_at": "2026-12-25T17:28:02.679985Z"
   },
   "DCMSHRIRAM.NS": {
     "ticker": "DCMSHRIRAM.NS",
@@ -83806,10 +83806,10 @@
         "high": 124.85,
         "low": 123.03,
         "close": 123.74,
-        "volume": 12026626
+        "volume": 11925512
       }
     ],
-    "updated_at": "2026-12-24T17:30:54.879290Z"
+    "updated_at": "2026-12-25T17:28:27.244125Z"
   },
   "ASTRAL.NS": {
     "ticker": "ASTRAL.NS",
@@ -85800,10 +85800,10 @@
         "high": 1171.7,
         "low": 1120.2,
         "close": 1132.0,
-        "volume": 1147081
+        "volume": 1147107
       }
     ],
-    "updated_at": "2026-12-24T17:30:19.460007Z"
+    "updated_at": "2026-12-25T17:27:45.083275Z"
   },
   "IRFC.NS": {
     "ticker": "IRFC.NS",
@@ -85813,7 +85813,7 @@
     "ema_200": 90.81,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 1.49,
+    "volume_ratio": 1.48,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -87794,10 +87794,10 @@
         "high": 77.55,
         "low": 76.5,
         "close": 77.04,
-        "volume": 14483002
+        "volume": 14464639
       }
     ],
-    "updated_at": "2026-12-24T17:32:37.512612Z"
+    "updated_at": "2026-12-25T17:30:28.639104Z"
   },
   "UBL.NS": {
     "ticker": "UBL.NS",
@@ -89788,10 +89788,10 @@
         "high": 1256.9,
         "low": 1216.8,
         "close": 1219.7,
-        "volume": 144138
+        "volume": 144259
       }
     ],
-    "updated_at": "2026-12-24T17:35:27.700803Z"
+    "updated_at": "2026-12-25T17:33:44.230052Z"
   },
   "WAAREEENER.NS": {
     "ticker": "WAAREEENER.NS",
@@ -91782,10 +91782,10 @@
         "high": 1950.0,
         "low": 1900.5,
         "close": 1924.0,
-        "volume": 1687163
+        "volume": 1682599
       }
     ],
-    "updated_at": "2026-12-24T17:35:38.734805Z"
+    "updated_at": "2026-12-25T17:33:56.434985Z"
   },
   "CENTRALBK.NS": {
     "ticker": "CENTRALBK.NS",
@@ -93776,10 +93776,10 @@
         "high": 32.24,
         "low": 31.68,
         "close": 31.87,
-        "volume": 6276218
+        "volume": 6278327
       }
     ],
-    "updated_at": "2026-12-24T17:31:01.075894Z"
+    "updated_at": "2026-12-25T17:28:34.527705Z"
   },
   "OIL.NS": {
     "ticker": "OIL.NS",
@@ -95770,10 +95770,10 @@
         "high": 418.75,
         "low": 412.4,
         "close": 416.3,
-        "volume": 1560165
+        "volume": 1554047
       }
     ],
-    "updated_at": "2026-12-24T17:34:00.940711Z"
+    "updated_at": "2026-12-25T17:32:00.930061Z"
   },
   "LTFOODS.NS": {
     "ticker": "LTFOODS.NS",
@@ -97764,10 +97764,10 @@
         "high": 423.6,
         "low": 407.15,
         "close": 410.25,
-        "volume": 517119
+        "volume": 517159
       }
     ],
-    "updated_at": "2026-12-24T17:33:14.162275Z"
+    "updated_at": "2026-12-25T17:31:17.256023Z"
   },
   "GICRE.NS": {
     "ticker": "GICRE.NS",
@@ -99758,10 +99758,10 @@
         "high": 324.95,
         "low": 318.0,
         "close": 319.5,
-        "volume": 121441
+        "volume": 121473
       }
     ],
-    "updated_at": "2026-12-24T17:31:48.881026Z"
+    "updated_at": "2026-12-25T17:29:32.529018Z"
   },
   "PIIND.NS": {
     "ticker": "PIIND.NS",
@@ -101752,10 +101752,10 @@
         "high": 1302.0,
         "low": 1276.2,
         "close": 1278.0,
-        "volume": 428631
+        "volume": 424179
       }
     ],
-    "updated_at": "2026-12-24T17:34:07.064427Z"
+    "updated_at": "2026-12-25T17:32:08.269466Z"
   },
   "DMART.NS": {
     "ticker": "DMART.NS",
@@ -103746,10 +103746,10 @@
         "high": 3465.0,
         "low": 3401.6,
         "close": 3430.0,
-        "volume": 241660
+        "volume": 241680
       }
     ],
-    "updated_at": "2026-12-24T17:30:23.593359Z"
+    "updated_at": "2026-12-25T17:27:50.029147Z"
   },
   "JSL.NS": {
     "ticker": "JSL.NS",
@@ -105740,10 +105740,10 @@
         "high": 711.7,
         "low": 696.5,
         "close": 699.95,
-        "volume": 160383
+        "volume": 160398
       }
     ],
-    "updated_at": "2026-12-24T17:32:54.740922Z"
+    "updated_at": "2026-12-25T17:30:52.700220Z"
   },
   "SARDAEN.NS": {
     "ticker": "SARDAEN.NS",
@@ -107737,7 +107737,7 @@
         "volume": 113099
       }
     ],
-    "updated_at": "2026-12-24T17:34:41.107102Z"
+    "updated_at": "2026-12-25T17:32:48.409148Z"
   },
   "EIDPARRY.NS": {
     "ticker": "EIDPARRY.NS",
@@ -109731,7 +109731,7 @@
         "volume": 87705
       }
     ],
-    "updated_at": "2026-12-24T17:31:28.763113Z"
+    "updated_at": "2026-12-25T17:29:07.407145Z"
   },
   "TATASTEEL.NS": {
     "ticker": "TATASTEEL.NS",
@@ -109741,7 +109741,7 @@
     "ema_200": 184.8,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.58,
+    "volume_ratio": 0.56,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -111722,10 +111722,10 @@
         "high": 160.1,
         "low": 157.76,
         "close": 158.41,
-        "volume": 14565496
+        "volume": 14133897
       }
     ],
-    "updated_at": "2026-12-24T17:35:08.311576Z"
+    "updated_at": "2026-12-25T17:33:21.373173Z"
   },
   "HEROMOTOCO.NS": {
     "ticker": "HEROMOTOCO.NS",
@@ -113716,10 +113716,10 @@
         "high": 5292.0,
         "low": 5197.5,
         "close": 5230.0,
-        "volume": 245169
+        "volume": 239373
       }
     ],
-    "updated_at": "2026-12-24T17:32:07.587636Z"
+    "updated_at": "2026-12-25T17:29:55.294043Z"
   },
   "TORNTPOWER.NS": {
     "ticker": "TORNTPOWER.NS",
@@ -115710,10 +115710,10 @@
         "high": 1166.9,
         "low": 1139.1,
         "close": 1152.0,
-        "volume": 191300
+        "volume": 191301
       }
     ],
-    "updated_at": "2026-12-24T17:35:19.411555Z"
+    "updated_at": "2026-12-25T17:33:34.294476Z"
   },
   "SBILIFE.NS": {
     "ticker": "SBILIFE.NS",
@@ -115723,7 +115723,7 @@
     "ema_200": 1832.38,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.53,
+    "volume_ratio": 0.51,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -117704,10 +117704,10 @@
         "high": 1754.4,
         "low": 1729.0,
         "close": 1739.5,
-        "volume": 470297
+        "volume": 455397
       }
     ],
-    "updated_at": "2026-12-24T17:34:34.915592Z"
+    "updated_at": "2026-12-25T17:32:41.021361Z"
   },
   "PNB.NS": {
     "ticker": "PNB.NS",
@@ -119698,10 +119698,10 @@
         "high": 144.65,
         "low": 141.51,
         "close": 142.49,
-        "volume": 15980405
+        "volume": 15980580
       }
     ],
-    "updated_at": "2026-12-24T17:34:23.965106Z"
+    "updated_at": "2026-12-25T17:32:27.851572Z"
   },
   "SUNDARMFIN.NS": {
     "ticker": "SUNDARMFIN.NS",
@@ -121692,10 +121692,10 @@
         "high": 4129.0,
         "low": 4039.8,
         "close": 4050.4,
-        "volume": 40564
+        "volume": 40570
       }
     ],
-    "updated_at": "2026-12-24T17:34:54.534558Z"
+    "updated_at": "2026-12-25T17:33:04.844786Z"
   },
   "HINDCOPPER.NS": {
     "ticker": "HINDCOPPER.NS",
@@ -123686,10 +123686,10 @@
         "high": 383.4,
         "low": 376.15,
         "close": 377.5,
-        "volume": 2723111
+        "volume": 2723563
       }
     ],
-    "updated_at": "2026-12-24T17:32:11.374603Z"
+    "updated_at": "2026-12-25T17:29:59.543209Z"
   },
   "HDFCLIFE.NS": {
     "ticker": "HDFCLIFE.NS",
@@ -123699,7 +123699,7 @@
     "ema_200": 598.09,
     "above_50_ema": true,
     "above_200_ema": false,
-    "volume_ratio": 0.35,
+    "volume_ratio": 0.33,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -125680,10 +125680,10 @@
         "high": 592.95,
         "low": 583.15,
         "close": 583.15,
-        "volume": 795611
+        "volume": 765831
       }
     ],
-    "updated_at": "2026-12-24T17:32:04.818787Z"
+    "updated_at": "2026-12-25T17:29:51.935917Z"
   },
   "RAMCOCEM.NS": {
     "ticker": "RAMCOCEM.NS",
@@ -127669,7 +127669,7 @@
         "volume": 140881
       }
     ],
-    "updated_at": "2026-12-24T17:35:15.150917Z"
+    "updated_at": "2026-12-25T17:33:29.414194Z"
   },
   "LTTS.NS": {
     "ticker": "LTTS.NS",
@@ -129660,10 +129660,10 @@
         "high": 4678.1,
         "low": 4521.5,
         "close": 4543.8,
-        "volume": 46553
+        "volume": 46560
       }
     ],
-    "updated_at": "2026-12-24T17:33:12.088143Z"
+    "updated_at": "2026-12-25T17:31:14.691131Z"
   },
   "JWL.NS": {
     "ticker": "JWL.NS",
@@ -131654,10 +131654,10 @@
         "high": 198.81,
         "low": 195.0,
         "close": 195.94,
-        "volume": 532867
+        "volume": 533387
       }
     ],
-    "updated_at": "2026-12-24T17:32:59.514201Z"
+    "updated_at": "2026-12-25T17:30:57.592496Z"
   },
   "WHIRLPOOL.NS": {
     "ticker": "WHIRLPOOL.NS",
@@ -133648,10 +133648,10 @@
         "high": 756.25,
         "low": 744.3,
         "close": 750.4,
-        "volume": 207471
+        "volume": 207481
       }
     ],
-    "updated_at": "2026-12-24T17:35:40.841907Z"
+    "updated_at": "2026-12-25T17:33:58.987144Z"
   },
   "SAGILITY.NS": {
     "ticker": "SAGILITY.NS",
@@ -135642,10 +135642,10 @@
         "high": 42.6,
         "low": 40.26,
         "close": 40.68,
-        "volume": 68331818
+        "volume": 68274228
       }
     ],
-    "updated_at": "2026-12-24T17:34:37.725142Z"
+    "updated_at": "2026-12-25T17:32:44.360237Z"
   },
   "HAVELLS.NS": {
     "ticker": "HAVELLS.NS",
@@ -135655,7 +135655,7 @@
     "ema_200": 1195.64,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.38,
+    "volume_ratio": 0.37,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -137636,10 +137636,10 @@
         "high": 1037.3,
         "low": 1015.0,
         "close": 1017.7,
-        "volume": 266575
+        "volume": 262911
       }
     ],
-    "updated_at": "2026-12-24T17:32:06.912093Z"
+    "updated_at": "2026-12-25T17:29:54.482612Z"
   },
   "IRCTC.NS": {
     "ticker": "IRCTC.NS",
@@ -139630,10 +139630,10 @@
         "high": 431.9,
         "low": 424.2,
         "close": 425.35,
-        "volume": 724731
+        "volume": 724893
       }
     ],
-    "updated_at": "2026-12-24T17:32:36.862793Z"
+    "updated_at": "2026-12-25T17:30:27.672404Z"
   },
   "LATENTVIEW.NS": {
     "ticker": "LATENTVIEW.NS",
@@ -141677,7 +141677,7 @@
     "ema_200": 596.4,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.82,
+    "volume_ratio": 0.81,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -143658,10 +143658,10 @@
         "high": 487.0,
         "low": 478.3,
         "close": 484.1,
-        "volume": 1731509
+        "volume": 1713653
       }
     ],
-    "updated_at": "2026-12-24T17:35:24.913409Z"
+    "updated_at": "2026-12-25T17:33:40.858336Z"
   },
   "JYOTICNC.NS": {
     "ticker": "JYOTICNC.NS",
@@ -145652,10 +145652,10 @@
         "high": 1197.0,
         "low": 1157.1,
         "close": 1162.2,
-        "volume": 469597
+        "volume": 469720
       }
     ],
-    "updated_at": "2026-12-24T17:33:00.177953Z"
+    "updated_at": "2026-12-25T17:30:58.533105Z"
   },
   "NTPC.NS": {
     "ticker": "NTPC.NS",
@@ -145665,7 +145665,7 @@
     "ema_200": 342.74,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.84,
+    "volume_ratio": 0.82,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -147646,10 +147646,10 @@
         "high": 322.35,
         "low": 313.5,
         "close": 316.2,
-        "volume": 8376102
+        "volume": 8166969
       }
     ],
-    "updated_at": "2026-12-24T17:33:51.949442Z"
+    "updated_at": "2026-12-25T17:31:50.074171Z"
   },
   "ITC.NS": {
     "ticker": "ITC.NS",
@@ -147659,7 +147659,7 @@
     "ema_200": 295.13,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 1.0,
+    "volume_ratio": 0.98,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -149640,10 +149640,10 @@
         "high": 304.3,
         "low": 295.45,
         "close": 296.5,
-        "volume": 13337358
+        "volume": 13117553
       }
     ],
-    "updated_at": "2026-12-24T17:32:26.367465Z"
+    "updated_at": "2026-12-25T17:30:18.995774Z"
   },
   "BANKINDIA.NS": {
     "ticker": "BANKINDIA.NS",
@@ -151634,10 +151634,10 @@
         "high": 166.2,
         "low": 162.2,
         "close": 162.2,
-        "volume": 7254039
+        "volume": 7233125
       }
     ],
-    "updated_at": "2026-12-24T17:30:34.788728Z"
+    "updated_at": "2026-12-25T17:28:03.442570Z"
   },
   "BHARTIHEXA.NS": {
     "ticker": "BHARTIHEXA.NS",
@@ -153628,10 +153628,10 @@
         "high": 1494.4,
         "low": 1447.1,
         "close": 1461.3,
-        "volume": 102704
+        "volume": 102708
       }
     ],
-    "updated_at": "2026-12-24T17:30:43.034261Z"
+    "updated_at": "2026-12-25T17:28:13.307344Z"
   },
   "IEX.NS": {
     "ticker": "IEX.NS",
@@ -155622,10 +155622,10 @@
         "high": 108.3,
         "low": 107.0,
         "close": 107.18,
-        "volume": 931106
+        "volume": 931191
       }
     ],
-    "updated_at": "2026-12-24T17:32:29.871532Z"
+    "updated_at": "2026-12-25T17:30:23.832874Z"
   },
   "TATAPOWER.NS": {
     "ticker": "TATAPOWER.NS",
@@ -155635,7 +155635,7 @@
     "ema_200": 366.28,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.75,
+    "volume_ratio": 0.74,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -157616,10 +157616,10 @@
         "high": 321.9,
         "low": 314.6,
         "close": 316.9,
-        "volume": 3641309
+        "volume": 3578778
       }
     ],
-    "updated_at": "2026-12-24T17:35:07.587553Z"
+    "updated_at": "2026-12-25T17:33:20.588448Z"
   },
   "PFIZER.NS": {
     "ticker": "PFIZER.NS",
@@ -163670,10 +163670,10 @@
         "high": 991.15,
         "low": 960.7,
         "close": 964.35,
-        "volume": 629468
+        "volume": 627730
       }
     ],
-    "updated_at": "2026-12-24T17:33:07.754562Z"
+    "updated_at": "2026-12-25T17:31:09.173296Z"
   },
   "HEG.NS": {
     "ticker": "HEG.NS",
@@ -167735,7 +167735,7 @@
     "ema_200": 418.62,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.53,
+    "volume_ratio": 0.52,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -169716,10 +169716,10 @@
         "high": 384.1,
         "low": 380.95,
         "close": 383.0,
-        "volume": 3817101
+        "volume": 3730560
       }
     ],
-    "updated_at": "2026-12-24T17:31:09.288971Z"
+    "updated_at": "2026-12-25T17:28:44.392437Z"
   },
   "ASHOKLEY.NS": {
     "ticker": "ASHOKLEY.NS",
@@ -169729,7 +169729,7 @@
     "ema_200": 164.03,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.5,
+    "volume_ratio": 0.49,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -171710,10 +171710,10 @@
         "high": 142.6,
         "low": 140.22,
         "close": 140.51,
-        "volume": 10856641
+        "volume": 10761128
       }
     ],
-    "updated_at": "2026-12-24T17:30:17.409767Z"
+    "updated_at": "2026-12-25T17:27:42.435770Z"
   },
   "GRAPHITE.NS": {
     "ticker": "GRAPHITE.NS",
@@ -173704,10 +173704,10 @@
         "high": 796.95,
         "low": 780.0,
         "close": 783.55,
-        "volume": 233426
+        "volume": 233563
       }
     ],
-    "updated_at": "2026-12-24T17:31:57.038623Z"
+    "updated_at": "2026-12-25T17:29:42.815015Z"
   },
   "DALBHARAT.NS": {
     "ticker": "DALBHARAT.NS",
@@ -175698,10 +175698,10 @@
         "high": 1326.8,
         "low": 1296.7,
         "close": 1304.9,
-        "volume": 238680
+        "volume": 238682
       }
     ],
-    "updated_at": "2026-12-24T17:31:21.947124Z"
+    "updated_at": "2026-12-25T17:28:59.049002Z"
   },
   "HINDZINC.NS": {
     "ticker": "HINDZINC.NS",
@@ -177692,10 +177692,10 @@
         "high": 536.45,
         "low": 531.4,
         "close": 534.4,
-        "volume": 1038318
+        "volume": 1032857
       }
     ],
-    "updated_at": "2026-12-24T17:32:13.431887Z"
+    "updated_at": "2026-12-25T17:30:02.194106Z"
   },
   "CANHLIFE.NS": {
     "ticker": "CANHLIFE.NS",
@@ -179689,7 +179689,7 @@
         "volume": 102041
       }
     ],
-    "updated_at": "2026-12-24T17:30:55.547508Z"
+    "updated_at": "2026-12-25T17:28:28.100683Z"
   },
   "POWERGRID.NS": {
     "ticker": "POWERGRID.NS",
@@ -179699,7 +179699,7 @@
     "ema_200": 275.64,
     "above_50_ema": true,
     "above_200_ema": false,
-    "volume_ratio": 0.51,
+    "volume_ratio": 0.49,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -181680,10 +181680,10 @@
         "high": 271.0,
         "low": 265.8,
         "close": 267.8,
-        "volume": 5380949
+        "volume": 5152781
       }
     ],
-    "updated_at": "2026-12-24T17:34:20.276592Z"
+    "updated_at": "2026-12-25T17:32:23.644568Z"
   },
   "JKTYRE.NS": {
     "ticker": "JKTYRE.NS",
@@ -183674,10 +183674,10 @@
         "high": 347.45,
         "low": 335.25,
         "close": 336.0,
-        "volume": 369012
+        "volume": 369017
       }
     ],
-    "updated_at": "2026-12-24T17:32:47.983263Z"
+    "updated_at": "2026-12-25T17:30:43.195280Z"
   },
   "TECHM.NS": {
     "ticker": "TECHM.NS",
@@ -183687,7 +183687,7 @@
     "ema_200": 816.98,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.81,
+    "volume_ratio": 0.8,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -185668,10 +185668,10 @@
         "high": 924.0,
         "low": 886.85,
         "close": 890.7,
-        "volume": 4427980
+        "volume": 4369800
       }
     ],
-    "updated_at": "2026-12-24T17:35:10.319233Z"
+    "updated_at": "2026-12-25T17:33:23.791719Z"
   },
   "ECLERX.NS": {
     "ticker": "ECLERX.NS",
@@ -187662,10 +187662,10 @@
         "high": 1673.9,
         "low": 1605.5,
         "close": 1630.5,
-        "volume": 90987
+        "volume": 90989
       }
     ],
-    "updated_at": "2026-12-24T17:35:47.815661Z"
+    "updated_at": "2026-12-25T17:34:07.146274Z"
   },
   "COROMANDEL.NS": {
     "ticker": "COROMANDEL.NS",
@@ -187675,7 +187675,7 @@
     "ema_200": 2000.28,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 1.87,
+    "volume_ratio": 1.85,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -189656,10 +189656,10 @@
         "high": 2141.6,
         "low": 2070.6,
         "close": 2072.2,
-        "volume": 498670
+        "volume": 493161
       }
     ],
-    "updated_at": "2026-12-24T17:31:14.964371Z"
+    "updated_at": "2026-12-25T17:28:50.926527Z"
   },
   "TIMKEN.NS": {
     "ticker": "TIMKEN.NS",
@@ -191645,7 +191645,7 @@
         "volume": 14580
       }
     ],
-    "updated_at": "2026-12-24T17:35:16.568583Z"
+    "updated_at": "2026-12-25T17:33:31.077988Z"
   },
   "JIOFIN.NS": {
     "ticker": "JIOFIN.NS",
@@ -191655,7 +191655,7 @@
     "ema_200": 234.88,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.77,
+    "volume_ratio": 0.76,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -193636,10 +193636,10 @@
         "high": 204.62,
         "low": 201.95,
         "close": 203.1,
-        "volume": 7908596
+        "volume": 7752610
       }
     ],
-    "updated_at": "2026-12-24T17:32:57.477960Z"
+    "updated_at": "2026-12-25T17:30:54.614326Z"
   },
   "ESCORTS.NS": {
     "ticker": "ESCORTS.NS",
@@ -195630,10 +195630,10 @@
         "high": 2480.7,
         "low": 2402.1,
         "close": 2409.3,
-        "volume": 42087
+        "volume": 42094
       }
     ],
-    "updated_at": "2026-12-24T17:31:36.321977Z"
+    "updated_at": "2026-12-25T17:29:17.073251Z"
   },
   "SPLPETRO.NS": {
     "ticker": "SPLPETRO.NS",
@@ -197677,7 +197677,7 @@
     "ema_200": 1053.79,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.62,
+    "volume_ratio": 0.6,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -199658,10 +199658,10 @@
         "high": 1096.0,
         "low": 1085.3,
         "close": 1092.0,
-        "volume": 6344698
+        "volume": 6214124
       }
     ],
-    "updated_at": "2026-12-24T17:34:50.514647Z"
+    "updated_at": "2026-12-25T17:32:59.862304Z"
   },
   "BATAINDIA.NS": {
     "ticker": "BATAINDIA.NS",
@@ -201652,10 +201652,10 @@
         "high": 590.95,
         "low": 581.8,
         "close": 583.05,
-        "volume": 83359
+        "volume": 83380
       }
     ],
-    "updated_at": "2026-12-24T17:30:36.239215Z"
+    "updated_at": "2026-12-25T17:28:05.204319Z"
   },
   "RELIANCE.NS": {
     "ticker": "RELIANCE.NS",
@@ -201665,7 +201665,7 @@
     "ema_200": 1326.98,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.59,
+    "volume_ratio": 0.58,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -203646,10 +203646,10 @@
         "high": 1235.6,
         "low": 1223.0,
         "close": 1228.8,
-        "volume": 9095754
+        "volume": 8846107
       }
     ],
-    "updated_at": "2026-12-24T17:34:32.144098Z"
+    "updated_at": "2026-12-25T17:32:37.701301Z"
   },
   "MPHASIS.NS": {
     "ticker": "MPHASIS.NS",
@@ -203659,7 +203659,7 @@
     "ema_200": 2412.46,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.54,
+    "volume_ratio": 0.53,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -205640,10 +205640,10 @@
         "high": 2366.7,
         "low": 2262.1,
         "close": 2267.0,
-        "volume": 630558
+        "volume": 623788
       }
     ],
-    "updated_at": "2026-12-24T17:33:40.473455Z"
+    "updated_at": "2026-12-25T17:31:40.974780Z"
   },
   "BEL.NS": {
     "ticker": "BEL.NS",
@@ -205653,7 +205653,7 @@
     "ema_200": 411.97,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 1.45,
+    "volume_ratio": 1.44,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -207634,10 +207634,10 @@
         "high": 426.5,
         "low": 408.5,
         "close": 412.4,
-        "volume": 18707525
+        "volume": 18519719
       }
     ],
-    "updated_at": "2026-12-24T17:30:39.574803Z"
+    "updated_at": "2026-12-25T17:28:09.374109Z"
   },
   "NTPCGREEN.NS": {
     "ticker": "NTPCGREEN.NS",
@@ -209628,10 +209628,10 @@
         "high": 79.33,
         "low": 78.15,
         "close": 79.02,
-        "volume": 1423964
+        "volume": 1424072
       }
     ],
-    "updated_at": "2026-12-24T17:33:51.257120Z"
+    "updated_at": "2026-12-25T17:31:49.278048Z"
   },
   "JKCEMENT.NS": {
     "ticker": "JKCEMENT.NS",
@@ -211625,7 +211625,7 @@
         "volume": 16326
       }
     ],
-    "updated_at": "2026-12-24T17:32:46.528869Z"
+    "updated_at": "2026-12-25T17:30:41.201208Z"
   },
   "BRITANNIA.NS": {
     "ticker": "BRITANNIA.NS",
@@ -211635,7 +211635,7 @@
     "ema_200": 5253.11,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.37,
+    "volume_ratio": 0.36,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -213616,10 +213616,10 @@
         "high": 4758.4,
         "low": 4661.0,
         "close": 4691.6,
-        "volume": 123022
+        "volume": 119043
       }
     ],
-    "updated_at": "2026-12-24T17:30:49.330389Z"
+    "updated_at": "2026-12-25T17:28:20.685548Z"
   },
   "IGL.NS": {
     "ticker": "IGL.NS",
@@ -215613,7 +215613,7 @@
         "volume": 347625
       }
     ],
-    "updated_at": "2026-12-24T17:32:38.905149Z"
+    "updated_at": "2026-12-25T17:30:30.625699Z"
   },
   "TEGA.NS": {
     "ticker": "TEGA.NS",
@@ -217607,7 +217607,7 @@
         "volume": 99516
       }
     ],
-    "updated_at": "2026-12-24T17:35:11.818175Z"
+    "updated_at": "2026-12-25T17:33:25.392106Z"
   },
   "BLUESTARCO.NS": {
     "ticker": "BLUESTARCO.NS",
@@ -217617,7 +217617,7 @@
     "ema_200": 1684.27,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.85,
+    "volume_ratio": 0.84,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -219598,10 +219598,10 @@
         "high": 1648.9,
         "low": 1601.1,
         "close": 1615.0,
-        "volume": 265163
+        "volume": 264006
       }
     ],
-    "updated_at": "2026-12-24T17:30:46.610382Z"
+    "updated_at": "2026-12-25T17:28:17.490558Z"
   },
   "BLUEDART.NS": {
     "ticker": "BLUEDART.NS",
@@ -221637,7 +221637,7 @@
     "ema_200": 418.11,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 1.51,
+    "volume_ratio": 1.5,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -223618,10 +223618,10 @@
         "high": 333.7,
         "low": 322.85,
         "close": 327.9,
-        "volume": 4091412
+        "volume": 4075579
       }
     ],
-    "updated_at": "2026-12-24T17:30:09.491735Z"
+    "updated_at": "2026-12-25T17:27:33.125969Z"
   },
   "IRB.NS": {
     "ticker": "IRB.NS",
@@ -225612,10 +225612,10 @@
         "high": 15.83,
         "low": 15.61,
         "close": 15.63,
-        "volume": 4758057
+        "volume": 4762607
       }
     ],
-    "updated_at": "2026-12-24T17:32:24.372707Z"
+    "updated_at": "2026-12-25T17:30:16.195980Z"
   },
   "IOC.NS": {
     "ticker": "IOC.NS",
@@ -227606,10 +227606,10 @@
         "high": 146.89,
         "low": 145.5,
         "close": 146.69,
-        "volume": 8774972
+        "volume": 8779929
       }
     ],
-    "updated_at": "2026-12-24T17:32:31.252676Z"
+    "updated_at": "2026-12-25T17:30:25.748252Z"
   },
   "ACC.NS": {
     "ticker": "ACC.NS",
@@ -229600,10 +229600,10 @@
         "high": 1069.0,
         "low": 1043.0,
         "close": 1048.8,
-        "volume": 157301
+        "volume": 157416
       }
     ],
-    "updated_at": "2026-12-24T17:29:47.338611Z"
+    "updated_at": "2026-12-25T17:27:06.882629Z"
   },
   "TMCV.NS": {
     "ticker": "TMCV.NS",
@@ -231594,10 +231594,10 @@
         "high": 408.0,
         "low": 399.0,
         "close": 401.1,
-        "volume": 2538851
+        "volume": 2539574
       }
     ],
-    "updated_at": "2026-12-24T17:35:06.162884Z"
+    "updated_at": "2026-12-25T17:33:18.840727Z"
   },
   "NAUKRI.NS": {
     "ticker": "NAUKRI.NS",
@@ -231607,7 +231607,7 @@
     "ema_200": 1169.55,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.74,
+    "volume_ratio": 0.73,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -233588,10 +233588,10 @@
         "high": 1203.9,
         "low": 1178.6,
         "close": 1188.2,
-        "volume": 800112
+        "volume": 791313
       }
     ],
-    "updated_at": "2026-12-24T17:32:40.985111Z"
+    "updated_at": "2026-12-25T17:30:33.505844Z"
   },
   "IOB.NS": {
     "ticker": "IOB.NS",
@@ -235582,10 +235582,10 @@
         "high": 27.91,
         "low": 27.46,
         "close": 27.79,
-        "volume": 3237854
+        "volume": 3247560
       }
     ],
-    "updated_at": "2026-12-24T17:32:31.906186Z"
+    "updated_at": "2026-12-25T17:30:26.711937Z"
   },
   "DOMS.NS": {
     "ticker": "DOMS.NS",
@@ -237576,10 +237576,10 @@
         "high": 2368.4,
         "low": 2225.0,
         "close": 2237.3,
-        "volume": 60475
+        "volume": 60481
       }
     ],
-    "updated_at": "2026-12-24T17:31:20.585653Z"
+    "updated_at": "2026-12-25T17:28:57.405931Z"
   },
   "TECHNOE.NS": {
     "ticker": "TECHNOE.NS",
@@ -239570,10 +239570,10 @@
         "high": 951.0,
         "low": 923.1,
         "close": 926.65,
-        "volume": 200883
+        "volume": 201033
       }
     ],
-    "updated_at": "2026-12-24T17:35:11.086976Z"
+    "updated_at": "2026-12-25T17:33:24.631780Z"
   },
   "GALLANTT.NS": {
     "ticker": "GALLANTT.NS",
@@ -241559,7 +241559,7 @@
         "volume": 105088
       }
     ],
-    "updated_at": "2026-12-24T17:31:47.386652Z"
+    "updated_at": "2026-12-25T17:29:30.814185Z"
   },
   "GMDCLTD.NS": {
     "ticker": "GMDCLTD.NS",
@@ -243550,10 +243550,10 @@
         "high": 488.0,
         "low": 427.4,
         "close": 461.85,
-        "volume": 43201611
+        "volume": 43202371
       }
     ],
-    "updated_at": "2026-12-24T17:32:00.489807Z"
+    "updated_at": "2026-12-25T17:29:46.971000Z"
   },
   "MFSL.NS": {
     "ticker": "MFSL.NS",
@@ -245547,7 +245547,7 @@
         "volume": 248597
       }
     ],
-    "updated_at": "2026-12-24T17:33:35.700161Z"
+    "updated_at": "2026-12-25T17:31:35.286037Z"
   },
   "ZFCVINDIA.NS": {
     "ticker": "ZFCVINDIA.NS",
@@ -247538,10 +247538,10 @@
         "high": 1964.0,
         "low": 1918.8,
         "close": 1951.0,
-        "volume": 105029
+        "volume": 105038
       }
     ],
-    "updated_at": "2026-12-24T17:35:43.544644Z"
+    "updated_at": "2026-12-25T17:34:02.304697Z"
   },
   "M&M.NS": {
     "ticker": "M&M.NS",
@@ -247551,7 +247551,7 @@
     "ema_200": 3267.76,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.89,
+    "volume_ratio": 0.87,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -249532,10 +249532,10 @@
         "high": 3510.3,
         "low": 3434.0,
         "close": 3442.0,
-        "volume": 1617342
+        "volume": 1581139
       }
     ],
-    "updated_at": "2026-12-24T17:33:26.416340Z"
+    "updated_at": "2026-12-25T17:31:30.348122Z"
   },
   "BRIGADE.NS": {
     "ticker": "BRIGADE.NS",
@@ -251526,10 +251526,10 @@
         "high": 561.8,
         "low": 540.45,
         "close": 543.45,
-        "volume": 161022
+        "volume": 161024
       }
     ],
-    "updated_at": "2026-12-24T17:30:48.640581Z"
+    "updated_at": "2026-12-25T17:28:19.874335Z"
   },
   "TITAN.NS": {
     "ticker": "TITAN.NS",
@@ -251539,7 +251539,7 @@
     "ema_200": 4524.53,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.33,
+    "volume_ratio": 0.31,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -253520,10 +253520,10 @@
         "high": 4868.8,
         "low": 4776.0,
         "close": 4776.0,
-        "volume": 362271
+        "volume": 348935
       }
     ],
-    "updated_at": "2026-12-24T17:35:18.008926Z"
+    "updated_at": "2026-12-25T17:33:32.671210Z"
   },
   "EMAMILTD.NS": {
     "ticker": "EMAMILTD.NS",
@@ -255517,7 +255517,7 @@
         "volume": 439296
       }
     ],
-    "updated_at": "2026-12-24T17:31:32.929036Z"
+    "updated_at": "2026-12-25T17:29:12.559507Z"
   },
   "IRCON.NS": {
     "ticker": "IRCON.NS",
@@ -257508,10 +257508,10 @@
         "high": 106.73,
         "low": 105.65,
         "close": 106.16,
-        "volume": 1150279
+        "volume": 1152333
       }
     ],
-    "updated_at": "2026-12-24T17:32:25.055028Z"
+    "updated_at": "2026-12-25T17:30:17.088948Z"
   },
   "TVSMOTOR.NS": {
     "ticker": "TVSMOTOR.NS",
@@ -257521,7 +257521,7 @@
     "ema_200": 3994.78,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.3,
+    "volume_ratio": 0.28,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -259502,10 +259502,10 @@
         "high": 4290.5,
         "low": 4224.6,
         "close": 4240.0,
-        "volume": 244693
+        "volume": 235639
       }
     ],
-    "updated_at": "2026-12-24T17:35:00.700263Z"
+    "updated_at": "2026-12-25T17:33:12.171541Z"
   },
   "LINDEINDIA.NS": {
     "ticker": "LINDEINDIA.NS",
@@ -261488,10 +261488,10 @@
         "high": 6208.0,
         "low": 6017.5,
         "close": 6126.5,
-        "volume": 11795
+        "volume": 11817
       }
     ],
-    "updated_at": "2026-12-24T17:33:19.416506Z"
+    "updated_at": "2026-12-25T17:31:22.953272Z"
   },
   "KOTAKBANK.NS": {
     "ticker": "KOTAKBANK.NS",
@@ -261501,7 +261501,7 @@
     "ema_200": 435.62,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.6,
+    "volume_ratio": 0.58,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -263482,10 +263482,10 @@
         "high": 515.7,
         "low": 507.2,
         "close": 510.0,
-        "volume": 8724379
+        "volume": 8475761
       }
     ],
-    "updated_at": "2026-12-24T17:33:09.801027Z"
+    "updated_at": "2026-12-25T17:31:11.936238Z"
   },
   "AXISBANK.NS": {
     "ticker": "AXISBANK.NS",
@@ -263495,7 +263495,7 @@
     "ema_200": 1312.53,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.74,
+    "volume_ratio": 0.72,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -265476,10 +265476,10 @@
         "high": 1403.8,
         "low": 1389.5,
         "close": 1393.3,
-        "volume": 4426928
+        "volume": 4304562
       }
     ],
-    "updated_at": "2026-12-24T17:30:24.276264Z"
+    "updated_at": "2026-12-25T17:27:50.912252Z"
   },
   "ULTRACEMCO.NS": {
     "ticker": "ULTRACEMCO.NS",
@@ -265489,7 +265489,7 @@
     "ema_200": 11798.53,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.7,
+    "volume_ratio": 0.68,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -267470,10 +267470,10 @@
         "high": 11917.0,
         "low": 11701.0,
         "close": 11797.0,
-        "volume": 166727
+        "volume": 162629
       }
     ],
-    "updated_at": "2026-12-24T17:35:26.273985Z"
+    "updated_at": "2026-12-25T17:33:42.540429Z"
   },
   "INOXWIND.NS": {
     "ticker": "INOXWIND.NS",
@@ -269464,10 +269464,10 @@
         "high": 53.65,
         "low": 50.65,
         "close": 52.83,
-        "volume": 50017766
+        "volume": 49987215
       }
     ],
-    "updated_at": "2026-12-24T17:32:42.300936Z"
+    "updated_at": "2026-12-25T17:30:35.405169Z"
   },
   "JUBLFOOD.NS": {
     "ticker": "JUBLFOOD.NS",
@@ -271458,10 +271458,10 @@
         "high": 418.8,
         "low": 411.0,
         "close": 412.45,
-        "volume": 2488104
+        "volume": 2474214
       }
     ],
-    "updated_at": "2026-12-24T17:32:58.142298Z"
+    "updated_at": "2026-12-25T17:30:55.613781Z"
   },
   "PFC.NS": {
     "ticker": "PFC.NS",
@@ -273452,10 +273452,10 @@
         "high": 305.65,
         "low": 302.05,
         "close": 304.8,
-        "volume": 5627928
+        "volume": 5589017
       }
     ],
-    "updated_at": "2026-12-24T17:34:19.611764Z"
+    "updated_at": "2026-12-25T17:32:22.833758Z"
   },
   "LT.NS": {
     "ticker": "LT.NS",
@@ -273465,7 +273465,7 @@
     "ema_200": 4001.81,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.6,
+    "volume_ratio": 0.58,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -275446,10 +275446,10 @@
         "high": 4285.8,
         "low": 4207.5,
         "close": 4220.0,
-        "volume": 1031417
+        "volume": 1007074
       }
     ],
-    "updated_at": "2026-12-24T17:33:15.557812Z"
+    "updated_at": "2026-12-25T17:31:18.920604Z"
   },
   "INDIACEM.NS": {
     "ticker": "INDIACEM.NS",
@@ -277440,10 +277440,10 @@
         "high": 259.8,
         "low": 250.1,
         "close": 251.25,
-        "volume": 346605
+        "volume": 346758
       }
     ],
-    "updated_at": "2026-12-24T17:32:27.750311Z"
+    "updated_at": "2026-12-25T17:30:21.021408Z"
   },
   "ATUL.NS": {
     "ticker": "ATUL.NS",
@@ -279434,10 +279434,10 @@
         "high": 4906.0,
         "low": 4829.0,
         "close": 4840.0,
-        "volume": 22882
+        "volume": 22884
       }
     ],
-    "updated_at": "2026-12-24T17:30:20.856458Z"
+    "updated_at": "2026-12-25T17:27:46.840805Z"
   },
   "GILLETTE.NS": {
     "ticker": "GILLETTE.NS",
@@ -281431,7 +281431,7 @@
         "volume": 2990
       }
     ],
-    "updated_at": "2026-12-24T17:31:49.567916Z"
+    "updated_at": "2026-12-25T17:29:33.350769Z"
   },
   "CYIENT.NS": {
     "ticker": "CYIENT.NS",
@@ -283422,10 +283422,10 @@
         "high": 1522.9,
         "low": 1448.2,
         "close": 1474.2,
-        "volume": 485864
+        "volume": 485879
       }
     ],
-    "updated_at": "2026-12-24T17:31:19.210106Z"
+    "updated_at": "2026-12-25T17:28:55.935264Z"
   },
   "GESHIP.NS": {
     "ticker": "GESHIP.NS",
@@ -285416,10 +285416,10 @@
         "high": 1609.5,
         "low": 1551.1,
         "close": 1555.9,
-        "volume": 249469
+        "volume": 249706
       }
     ],
-    "updated_at": "2026-12-24T17:31:59.120842Z"
+    "updated_at": "2026-12-25T17:29:45.353573Z"
   },
   "VOLTAS.NS": {
     "ticker": "VOLTAS.NS",
@@ -287410,10 +287410,10 @@
         "high": 1177.0,
         "low": 1125.5,
         "close": 1125.5,
-        "volume": 577168
+        "volume": 572393
       }
     ],
-    "updated_at": "2026-12-24T17:35:38.022866Z"
+    "updated_at": "2026-12-25T17:33:55.621422Z"
   },
   "CONCOR.NS": {
     "ticker": "CONCOR.NS",
@@ -289404,10 +289404,10 @@
         "high": 404.0,
         "low": 399.0,
         "close": 400.0,
-        "volume": 456290
+        "volume": 456299
       }
     ],
-    "updated_at": "2026-12-24T17:31:14.253560Z"
+    "updated_at": "2026-12-25T17:28:50.184084Z"
   },
   "HDFCBANK.NS": {
     "ticker": "HDFCBANK.NS",
@@ -289417,7 +289417,7 @@
     "ema_200": 807.86,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.64,
+    "volume_ratio": 0.62,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -291398,10 +291398,10 @@
         "high": 865.0,
         "low": 854.0,
         "close": 859.8,
-        "volume": 16027034
+        "volume": 15537659
       }
     ],
-    "updated_at": "2026-12-24T17:32:04.081655Z"
+    "updated_at": "2026-12-25T17:29:51.080615Z"
   },
   "SJVN.NS": {
     "ticker": "SJVN.NS",
@@ -293392,10 +293392,10 @@
         "high": 66.26,
         "low": 61.54,
         "close": 62.2,
-        "volume": 30345675
+        "volume": 30355692
       }
     ],
-    "updated_at": "2026-12-24T17:34:35.714316Z"
+    "updated_at": "2026-12-25T17:32:41.797147Z"
   },
   "SIGNATURE.NS": {
     "ticker": "SIGNATURE.NS",
@@ -295378,10 +295378,10 @@
         "high": 823.95,
         "low": 810.0,
         "close": 814.9,
-        "volume": 201670
+        "volume": 201680
       }
     ],
-    "updated_at": "2026-12-24T17:34:47.147397Z"
+    "updated_at": "2026-12-25T17:32:55.726754Z"
   },
   "PETRONET.NS": {
     "ticker": "PETRONET.NS",
@@ -297372,10 +297372,10 @@
         "high": 341.35,
         "low": 337.45,
         "close": 339.9,
-        "volume": 1141176
+        "volume": 1114510
       }
     ],
-    "updated_at": "2026-12-24T17:34:12.665794Z"
+    "updated_at": "2026-12-25T17:32:14.768599Z"
   },
   "RPOWER.NS": {
     "ticker": "RPOWER.NS",
@@ -299366,10 +299366,10 @@
         "high": 15.6,
         "low": 15.25,
         "close": 15.28,
-        "volume": 7975029
+        "volume": 7976392
       }
     ],
-    "updated_at": "2026-12-24T17:34:32.836221Z"
+    "updated_at": "2026-12-25T17:32:38.488823Z"
   },
   "TRAVELFOOD.NS": {
     "ticker": "TRAVELFOOD.NS",
@@ -303394,10 +303394,10 @@
         "high": 1674.8,
         "low": 1648.0,
         "close": 1662.5,
-        "volume": 623392
+        "volume": 623497
       }
     ],
-    "updated_at": "2026-12-24T17:32:19.543601Z"
+    "updated_at": "2026-12-25T17:30:10.051685Z"
   },
   "ANURAS.NS": {
     "ticker": "ANURAS.NS",
@@ -305391,7 +305391,7 @@
         "volume": 488617
       }
     ],
-    "updated_at": "2026-12-24T17:30:13.052112Z"
+    "updated_at": "2026-12-25T17:27:37.351075Z"
   },
   "GLAXO.NS": {
     "ticker": "GLAXO.NS",
@@ -307382,10 +307382,10 @@
         "high": 2754.7,
         "low": 2702.6,
         "close": 2749.3,
-        "volume": 67846
+        "volume": 67848
       }
     ],
-    "updated_at": "2026-12-24T17:31:50.956878Z"
+    "updated_at": "2026-12-25T17:29:35.067255Z"
   },
   "ASAHIINDIA.NS": {
     "ticker": "ASAHIINDIA.NS",
@@ -309379,7 +309379,7 @@
         "volume": 171323
       }
     ],
-    "updated_at": "2026-12-24T17:30:16.632202Z"
+    "updated_at": "2026-12-25T17:27:41.621353Z"
   },
   "VMM.NS": {
     "ticker": "VMM.NS",
@@ -311370,10 +311370,10 @@
         "high": 86.96,
         "low": 82.5,
         "close": 82.71,
-        "volume": 21280159
+        "volume": 21221979
       }
     ],
-    "updated_at": "2026-12-24T17:35:36.681245Z"
+    "updated_at": "2026-12-25T17:33:53.980204Z"
   },
   "NCC.NS": {
     "ticker": "NCC.NS",
@@ -313364,10 +313364,10 @@
         "high": 113.73,
         "low": 112.21,
         "close": 112.81,
-        "volume": 603806
+        "volume": 604219
       }
     ],
-    "updated_at": "2026-12-24T17:33:47.886712Z"
+    "updated_at": "2026-12-25T17:31:45.209640Z"
   },
   "INDGN.NS": {
     "ticker": "INDGN.NS",
@@ -317392,10 +317392,10 @@
         "high": 1536.0,
         "low": 1504.4,
         "close": 1519.3,
-        "volume": 54245
+        "volume": 54372
       }
     ],
-    "updated_at": "2026-12-24T17:30:05.221349Z"
+    "updated_at": "2026-12-25T17:27:27.998505Z"
   },
   "CIEINDIA.NS": {
     "ticker": "CIEINDIA.NS",
@@ -319378,10 +319378,10 @@
         "high": 385.0,
         "low": 378.05,
         "close": 383.6,
-        "volume": 68281
+        "volume": 68303
       }
     ],
-    "updated_at": "2026-12-24T17:30:52.803432Z"
+    "updated_at": "2026-12-25T17:28:24.783304Z"
   },
   "CHAMBLFERT.NS": {
     "ticker": "CHAMBLFERT.NS",
@@ -321372,10 +321372,10 @@
         "high": 337.8,
         "low": 332.7,
         "close": 335.35,
-        "volume": 317733
+        "volume": 320233
       }
     ],
-    "updated_at": "2026-12-24T17:31:03.109324Z"
+    "updated_at": "2026-12-25T17:28:37.012449Z"
   },
   "RHIM.NS": {
     "ticker": "RHIM.NS",
@@ -323369,7 +323369,7 @@
         "volume": 50197
       }
     ],
-    "updated_at": "2026-12-24T17:34:26.665982Z"
+    "updated_at": "2026-12-25T17:32:31.092864Z"
   },
   "UCOBANK.NS": {
     "ticker": "UCOBANK.NS",
@@ -325360,10 +325360,10 @@
         "high": 22.73,
         "low": 22.46,
         "close": 22.6,
-        "volume": 2722417
+        "volume": 2724207
       }
     ],
-    "updated_at": "2026-12-24T17:35:23.541263Z"
+    "updated_at": "2026-12-25T17:33:39.206892Z"
   },
   "JMFINANCIL.NS": {
     "ticker": "JMFINANCIL.NS",
@@ -327354,10 +327354,10 @@
         "high": 107.41,
         "low": 106.27,
         "close": 106.97,
-        "volume": 1312073
+        "volume": 1312659
       }
     ],
-    "updated_at": "2026-12-24T17:32:48.656308Z"
+    "updated_at": "2026-12-25T17:30:44.137201Z"
   },
   "NMDC.NS": {
     "ticker": "NMDC.NS",
@@ -329348,10 +329348,10 @@
         "high": 65.47,
         "low": 64.91,
         "close": 65.1,
-        "volume": 4563606
+        "volume": 4511056
       }
     ],
-    "updated_at": "2026-12-24T17:33:49.865040Z"
+    "updated_at": "2026-12-25T17:31:47.760209Z"
   },
   "HINDUNILVR.NS": {
     "ticker": "HINDUNILVR.NS",
@@ -329361,7 +329361,7 @@
     "ema_200": 2129.0,
     "above_50_ema": true,
     "above_200_ema": false,
-    "volume_ratio": 0.59,
+    "volume_ratio": 0.57,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -331342,10 +331342,10 @@
         "high": 2180.0,
         "low": 2115.6,
         "close": 2125.0,
-        "volume": 1109447
+        "volume": 1073395
       }
     ],
-    "updated_at": "2026-12-24T17:32:12.767855Z"
+    "updated_at": "2026-12-25T17:30:01.337834Z"
   },
   "CASTROLIND.NS": {
     "ticker": "CASTROLIND.NS",
@@ -333336,10 +333336,10 @@
         "high": 190.39,
         "low": 189.0,
         "close": 189.41,
-        "volume": 1109718
+        "volume": 1109789
       }
     ],
-    "updated_at": "2026-12-24T17:30:59.028191Z"
+    "updated_at": "2026-12-25T17:28:32.043988Z"
   },
   "UTIAMC.NS": {
     "ticker": "UTIAMC.NS",
@@ -335330,10 +335330,10 @@
         "high": 817.3,
         "low": 805.0,
         "close": 806.25,
-        "volume": 21751
+        "volume": 21771
       }
     ],
-    "updated_at": "2026-12-24T17:35:25.579650Z"
+    "updated_at": "2026-12-25T17:33:41.669506Z"
   },
   "SAIL.NS": {
     "ticker": "SAIL.NS",
@@ -335343,7 +335343,7 @@
     "ema_200": 167.38,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.45,
+    "volume_ratio": 0.44,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -337324,10 +337324,10 @@
         "high": 155.46,
         "low": 152.33,
         "close": 153.25,
-        "volume": 9379501
+        "volume": 9290209
       }
     ],
-    "updated_at": "2026-12-24T17:34:51.186207Z"
+    "updated_at": "2026-12-25T17:33:00.742534Z"
   },
   "HINDALCO.NS": {
     "ticker": "HINDALCO.NS",
@@ -337337,7 +337337,7 @@
     "ema_200": 957.12,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.57,
+    "volume_ratio": 0.55,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -339318,10 +339318,10 @@
         "high": 923.45,
         "low": 915.0,
         "close": 919.55,
-        "volume": 3185643
+        "volume": 3101057
       }
     ],
-    "updated_at": "2026-12-24T17:32:09.597907Z"
+    "updated_at": "2026-12-25T17:29:57.873561Z"
   },
   "CHOLAHLDNG.NS": {
     "ticker": "CHOLAHLDNG.NS",
@@ -341315,7 +341315,7 @@
         "volume": 42289
       }
     ],
-    "updated_at": "2026-12-24T17:31:05.275797Z"
+    "updated_at": "2026-12-25T17:28:39.407163Z"
   },
   "BPCL.NS": {
     "ticker": "BPCL.NS",
@@ -341325,7 +341325,7 @@
     "ema_200": 313.24,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.68,
+    "volume_ratio": 0.67,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -343306,10 +343306,10 @@
         "high": 296.25,
         "low": 291.45,
         "close": 291.8,
-        "volume": 3693711
+        "volume": 3612408
       }
     ],
-    "updated_at": "2026-12-24T17:30:41.615724Z"
+    "updated_at": "2026-12-25T17:28:11.658745Z"
   },
   "AFCONS.NS": {
     "ticker": "AFCONS.NS",
@@ -345303,7 +345303,7 @@
         "volume": 331073
       }
     ],
-    "updated_at": "2026-12-24T17:30:04.529923Z"
+    "updated_at": "2026-12-25T17:27:27.216765Z"
   },
   "BHARTIARTL.NS": {
     "ticker": "BHARTIARTL.NS",
@@ -345313,7 +345313,7 @@
     "ema_200": 1950.29,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 1.05,
+    "volume_ratio": 1.03,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -347294,10 +347294,10 @@
         "high": 1985.0,
         "low": 1930.6,
         "close": 1940.0,
-        "volume": 6686330
+        "volume": 6523761
       }
     ],
-    "updated_at": "2026-12-24T17:30:42.328673Z"
+    "updated_at": "2026-12-25T17:28:12.513884Z"
   },
   "IREDA.NS": {
     "ticker": "IREDA.NS",
@@ -349288,10 +349288,10 @@
         "high": 115.8,
         "low": 113.67,
         "close": 115.05,
-        "volume": 3492141
+        "volume": 3492961
       }
     ],
-    "updated_at": "2026-12-24T17:32:38.216239Z"
+    "updated_at": "2026-12-25T17:30:29.602062Z"
   },
   "LICHSGFIN.NS": {
     "ticker": "LICHSGFIN.NS",
@@ -349301,7 +349301,7 @@
     "ema_200": 544.92,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 2.02,
+    "volume_ratio": 2.0,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -351282,10 +351282,10 @@
         "high": 572.95,
         "low": 540.0,
         "close": 572.0,
-        "volume": 5552618
+        "volume": 5502509
       }
     ],
-    "updated_at": "2026-12-24T17:33:13.491874Z"
+    "updated_at": "2026-12-25T17:31:16.430885Z"
   },
   "TMPV.NS": {
     "ticker": "TMPV.NS",
@@ -351295,7 +351295,7 @@
     "ema_200": 313.3,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.67,
+    "volume_ratio": 0.66,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -353276,10 +353276,10 @@
         "high": 253.95,
         "low": 248.25,
         "close": 249.75,
-        "volume": 6909542
+        "volume": 6742771
       }
     ],
-    "updated_at": "2026-12-24T17:35:06.840695Z"
+    "updated_at": "2026-12-25T17:33:19.711752Z"
   },
   "TTML.NS": {
     "ticker": "TTML.NS",
@@ -355270,10 +355270,10 @@
         "high": 30.12,
         "low": 29.4,
         "close": 29.48,
-        "volume": 1691676
+        "volume": 1691883
       }
     ],
-    "updated_at": "2026-12-24T17:35:09.651281Z"
+    "updated_at": "2026-12-25T17:33:22.921139Z"
   },
   "SHRIRAMFIN.NS": {
     "ticker": "SHRIRAMFIN.NS",
@@ -357264,10 +357264,10 @@
         "high": 877.0,
         "low": 868.05,
         "close": 872.3,
-        "volume": 3058576
+        "volume": 2996610
       }
     ],
-    "updated_at": "2026-12-24T17:34:44.422074Z"
+    "updated_at": "2026-12-25T17:32:52.546356Z"
   },
   "ABBOTINDIA.NS": {
     "ticker": "ABBOTINDIA.NS",
@@ -359261,7 +359261,7 @@
         "volume": 5019
       }
     ],
-    "updated_at": "2026-12-24T17:29:53.606949Z"
+    "updated_at": "2026-12-25T17:27:14.162556Z"
   },
   "BALKRISIND.NS": {
     "ticker": "BALKRISIND.NS",
@@ -361255,7 +361255,7 @@
         "volume": 69381
       }
     ],
-    "updated_at": "2026-12-24T17:30:31.935453Z"
+    "updated_at": "2026-12-25T17:27:59.996598Z"
   },
   "JSWSTEEL.NS": {
     "ticker": "JSWSTEEL.NS",
@@ -361265,7 +361265,7 @@
     "ema_200": 1266.17,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.56,
+    "volume_ratio": 0.54,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -363246,10 +363246,10 @@
         "high": 1326.0,
         "low": 1299.0,
         "close": 1309.4,
-        "volume": 962440
+        "volume": 916962
       }
     ],
-    "updated_at": "2026-12-24T17:32:51.382153Z"
+    "updated_at": "2026-12-25T17:30:48.019523Z"
   },
   "NHPC.NS": {
     "ticker": "NHPC.NS",
@@ -363259,7 +363259,7 @@
     "ema_200": 77.19,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.46,
+    "volume_ratio": 0.45,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -365240,10 +365240,10 @@
         "high": 77.49,
         "low": 76.4,
         "close": 76.48,
-        "volume": 4319114
+        "volume": 4278339
       }
     ],
-    "updated_at": "2026-12-24T17:33:48.559739Z"
+    "updated_at": "2026-12-25T17:31:46.032500Z"
   },
   "BIKAJI.NS": {
     "ticker": "BIKAJI.NS",
@@ -371294,10 +371294,10 @@
         "high": 335.25,
         "low": 325.25,
         "close": 327.7,
-        "volume": 141384
+        "volume": 141398
       }
     ],
-    "updated_at": "2026-12-24T17:33:58.825890Z"
+    "updated_at": "2026-12-25T17:31:58.457620Z"
   },
   "UNOMINDA.NS": {
     "ticker": "UNOMINDA.NS",
@@ -371307,7 +371307,7 @@
     "ema_200": 1219.27,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 1.05,
+    "volume_ratio": 1.04,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -373288,10 +373288,10 @@
         "high": 1346.1,
         "low": 1320.0,
         "close": 1335.0,
-        "volume": 881869
+        "volume": 875129
       }
     ],
-    "updated_at": "2026-12-24T17:35:24.248546Z"
+    "updated_at": "2026-12-25T17:33:40.018219Z"
   },
   "TENNIND.NS": {
     "ticker": "TENNIND.NS",
@@ -375282,10 +375282,10 @@
         "high": 463.65,
         "low": 453.0,
         "close": 456.45,
-        "volume": 1031713
+        "volume": 1031763
       }
     ],
-    "updated_at": "2026-12-24T17:35:13.145787Z"
+    "updated_at": "2026-12-25T17:33:27.053422Z"
   },
   "APOLLOTYRE.NS": {
     "ticker": "APOLLOTYRE.NS",
@@ -377276,10 +377276,10 @@
         "high": 445.0,
         "low": 436.55,
         "close": 440.5,
-        "volume": 587958
+        "volume": 588015
       }
     ],
-    "updated_at": "2026-12-24T17:30:15.192546Z"
+    "updated_at": "2026-12-25T17:27:39.914861Z"
   },
   "GLENMARK.NS": {
     "ticker": "GLENMARK.NS",
@@ -377289,7 +377289,7 @@
     "ema_200": 2422.66,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.3,
+    "volume_ratio": 0.29,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -379270,10 +379270,10 @@
         "high": 3353.9,
         "low": 3275.9,
         "close": 3292.8,
-        "volume": 317145
+        "volume": 312431
       }
     ],
-    "updated_at": "2026-12-24T17:31:51.619319Z"
+    "updated_at": "2026-12-25T17:29:35.938000Z"
   },
   "SBFC.NS": {
     "ticker": "SBFC.NS",
@@ -383298,10 +383298,10 @@
         "high": 24.74,
         "low": 24.36,
         "close": 24.46,
-        "volume": 3897238
+        "volume": 3902240
       }
     ],
-    "updated_at": "2026-12-24T17:35:21.412049Z"
+    "updated_at": "2026-12-25T17:33:36.654591Z"
   },
   "EICHERMOT.NS": {
     "ticker": "EICHERMOT.NS",
@@ -383311,7 +383311,7 @@
     "ema_200": 7591.73,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.41,
+    "volume_ratio": 0.4,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -385292,10 +385292,10 @@
         "high": 8425.0,
         "low": 8333.0,
         "close": 8335.0,
-        "volume": 179797
+        "volume": 175729
       }
     ],
-    "updated_at": "2026-12-24T17:31:30.893715Z"
+    "updated_at": "2026-12-25T17:29:09.983085Z"
   },
   "BAJAJFINSV.NS": {
     "ticker": "BAJAJFINSV.NS",
@@ -387286,10 +387286,10 @@
         "high": 1829.6,
         "low": 1808.6,
         "close": 1823.7,
-        "volume": 311238
+        "volume": 311276
       }
     ],
-    "updated_at": "2026-12-24T17:30:29.764449Z"
+    "updated_at": "2026-12-25T17:27:57.380075Z"
   },
   "MCX.NS": {
     "ticker": "MCX.NS",
@@ -387299,7 +387299,7 @@
     "ema_200": 3146.66,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.37,
+    "volume_ratio": 0.36,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -389280,10 +389280,10 @@
         "high": 4037.3,
         "low": 3934.1,
         "close": 3940.0,
-        "volume": 782124
+        "volume": 771222
       }
     ],
-    "updated_at": "2026-12-24T17:33:41.183535Z"
+    "updated_at": "2026-12-25T17:31:41.813027Z"
   },
   "ABFRL.NS": {
     "ticker": "ABFRL.NS",
@@ -395334,10 +395334,10 @@
         "high": 3940.0,
         "low": 3838.5,
         "close": 3858.7,
-        "volume": 31696
+        "volume": 31748
       }
     ],
-    "updated_at": "2026-12-24T17:30:53.485961Z"
+    "updated_at": "2026-12-25T17:28:25.647256Z"
   },
   "TATACONSUM.NS": {
     "ticker": "TATACONSUM.NS",
@@ -395347,7 +395347,7 @@
     "ema_200": 1103.84,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.34,
+    "volume_ratio": 0.33,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -397328,10 +397328,10 @@
         "high": 1156.0,
         "low": 1129.6,
         "close": 1140.0,
-        "volume": 396705
+        "volume": 380286
       }
     ],
-    "updated_at": "2026-12-24T17:35:04.126467Z"
+    "updated_at": "2026-12-25T17:33:16.432095Z"
   },
   "DABUR.NS": {
     "ticker": "DABUR.NS",
@@ -399322,10 +399322,10 @@
         "high": 385.8,
         "low": 377.65,
         "close": 380.3,
-        "volume": 1389782
+        "volume": 1389847
       }
     ],
-    "updated_at": "2026-12-24T17:31:21.272303Z"
+    "updated_at": "2026-12-25T17:28:58.201941Z"
   },
   "LEMONTREE.NS": {
     "ticker": "LEMONTREE.NS",
@@ -401316,10 +401316,10 @@
         "high": 114.76,
         "low": 112.6,
         "close": 112.8,
-        "volume": 1443488
+        "volume": 1443938
       }
     ],
-    "updated_at": "2026-12-24T17:33:16.936024Z"
+    "updated_at": "2026-12-25T17:31:20.621921Z"
   },
   "POLICYBZR.NS": {
     "ticker": "POLICYBZR.NS",
@@ -403302,10 +403302,10 @@
         "high": 1235.9,
         "low": 1188.5,
         "close": 1226.6,
-        "volume": 1963095
+        "volume": 1956700
       }
     ],
-    "updated_at": "2026-12-24T17:34:04.939574Z"
+    "updated_at": "2026-12-25T17:32:05.810941Z"
   },
   "ICICIAMC.NS": {
     "ticker": "ICICIAMC.NS",
@@ -405299,7 +405299,7 @@
         "volume": 83289
       }
     ],
-    "updated_at": "2026-12-24T17:32:20.221398Z"
+    "updated_at": "2026-12-25T17:30:10.838220Z"
   },
   "CDSL.NS": {
     "ticker": "CDSL.NS",
@@ -407290,10 +407290,10 @@
         "high": 1381.5,
         "low": 1364.0,
         "close": 1368.0,
-        "volume": 600100
+        "volume": 596655
       }
     ],
-    "updated_at": "2026-12-24T17:31:01.738754Z"
+    "updated_at": "2026-12-25T17:28:35.330241Z"
   },
   "MSUMI.NS": {
     "ticker": "MSUMI.NS",
@@ -409284,10 +409284,10 @@
         "high": 42.25,
         "low": 41.36,
         "close": 42.09,
-        "volume": 4336877
+        "volume": 4337391
       }
     ],
-    "updated_at": "2026-12-24T17:33:39.073420Z"
+    "updated_at": "2026-12-25T17:31:39.387953Z"
   },
   "LENSKART.NS": {
     "ticker": "LENSKART.NS",
@@ -411278,10 +411278,10 @@
         "high": 722.1,
         "low": 710.7,
         "close": 712.3,
-        "volume": 2088109
+        "volume": 2088320
       }
     ],
-    "updated_at": "2026-12-24T17:33:18.063418Z"
+    "updated_at": "2026-12-25T17:31:21.328767Z"
   },
   "IGIL.NS": {
     "ticker": "IGIL.NS",
@@ -413272,10 +413272,10 @@
         "high": 475.9,
         "low": 462.25,
         "close": 465.05,
-        "volume": 389733
+        "volume": 390019
       }
     ],
-    "updated_at": "2026-12-24T17:32:44.429504Z"
+    "updated_at": "2026-12-25T17:30:38.316308Z"
   },
   "PVRINOX.NS": {
     "ticker": "PVRINOX.NS",
@@ -415266,10 +415266,10 @@
         "high": 1707.9,
         "low": 1608.3,
         "close": 1617.6,
-        "volume": 544968
+        "volume": 544979
       }
     ],
-    "updated_at": "2026-12-24T17:34:09.053609Z"
+    "updated_at": "2026-12-25T17:32:10.689775Z"
   },
   "MARUTI.NS": {
     "ticker": "MARUTI.NS",
@@ -415279,7 +415279,7 @@
     "ema_200": 13471.6,
     "above_50_ema": true,
     "above_200_ema": false,
-    "volume_ratio": 0.72,
+    "volume_ratio": 0.71,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -417260,10 +417260,10 @@
         "high": 13490.0,
         "low": 13190.0,
         "close": 13231.0,
-        "volume": 262422
+        "volume": 256444
       }
     ],
-    "updated_at": "2026-12-24T17:33:34.435994Z"
+    "updated_at": "2026-12-25T17:31:34.466986Z"
   },
   "SWANCORP.NS": {
     "ticker": "SWANCORP.NS",
@@ -419254,10 +419254,10 @@
         "high": 269.99,
         "low": 259.03,
         "close": 267.31,
-        "volume": 663637
+        "volume": 663647
       }
     ],
-    "updated_at": "2026-12-24T17:34:56.550789Z"
+    "updated_at": "2026-12-25T17:33:07.381540Z"
   },
   "RECLTD.NS": {
     "ticker": "RECLTD.NS",
@@ -421248,10 +421248,10 @@
         "high": 283.3,
         "low": 278.85,
         "close": 279.85,
-        "volume": 1501447
+        "volume": 1491137
       }
     ],
-    "updated_at": "2026-12-24T17:34:25.990489Z"
+    "updated_at": "2026-12-25T17:32:30.349481Z"
   },
   "SCHAEFFLER.NS": {
     "ticker": "SCHAEFFLER.NS",
@@ -423242,10 +423242,10 @@
         "high": 3753.4,
         "low": 3671.0,
         "close": 3691.7,
-        "volume": 60426
+        "volume": 60431
       }
     ],
-    "updated_at": "2026-12-24T17:34:41.778141Z"
+    "updated_at": "2026-12-25T17:32:49.219292Z"
   },
   "AWL.NS": {
     "ticker": "AWL.NS",
@@ -425236,10 +425236,10 @@
         "high": 154.65,
         "low": 152.55,
         "close": 152.83,
-        "volume": 545931
+        "volume": 545994
       }
     ],
-    "updated_at": "2026-12-24T17:29:50.866054Z"
+    "updated_at": "2026-12-25T17:27:10.806971Z"
   },
   "PREMIERENE.NS": {
     "ticker": "PREMIERENE.NS",
@@ -427230,10 +427230,10 @@
         "high": 711.85,
         "low": 696.95,
         "close": 703.35,
-        "volume": 3118684
+        "volume": 3113448
       }
     ],
-    "updated_at": "2026-12-24T17:34:20.991805Z"
+    "updated_at": "2026-12-25T17:32:24.495350Z"
   },
   "NAVA.NS": {
     "ticker": "NAVA.NS",
@@ -429227,7 +429227,7 @@
         "volume": 98276
       }
     ],
-    "updated_at": "2026-12-24T17:33:54.014329Z"
+    "updated_at": "2026-12-25T17:31:52.607058Z"
   },
   "BAJAJHFL.NS": {
     "ticker": "BAJAJHFL.NS",
@@ -431218,10 +431218,10 @@
         "high": 78.45,
         "low": 76.9,
         "close": 78.02,
-        "volume": 2350621
+        "volume": 2351907
       }
     ],
-    "updated_at": "2026-12-24T17:30:31.157309Z"
+    "updated_at": "2026-12-25T17:27:59.122114Z"
   },
   "MRF.NS": {
     "ticker": "MRF.NS",
@@ -433207,7 +433207,7 @@
         "volume": 1487
       }
     ],
-    "updated_at": "2026-12-24T17:33:23.014781Z"
+    "updated_at": "2026-12-25T17:31:27.034635Z"
   },
   "ALKEM.NS": {
     "ticker": "ALKEM.NS",
@@ -435193,7 +435193,7 @@
         "volume": 85620
       }
     ],
-    "updated_at": "2026-12-24T17:30:06.601337Z"
+    "updated_at": "2026-12-25T17:27:29.715526Z"
   },
   "CCL.NS": {
     "ticker": "CCL.NS",
@@ -437187,7 +437187,7 @@
         "volume": 116115
       }
     ],
-    "updated_at": "2026-12-24T17:30:50.726688Z"
+    "updated_at": "2026-12-25T17:28:22.312124Z"
   },
   "GODFRYPHLP.NS": {
     "ticker": "GODFRYPHLP.NS",
@@ -439181,7 +439181,7 @@
         "volume": 148919
       }
     ],
-    "updated_at": "2026-12-24T17:31:53.618421Z"
+    "updated_at": "2026-12-25T17:29:38.408353Z"
   },
   "GODREJCP.NS": {
     "ticker": "GODREJCP.NS",
@@ -439191,7 +439191,7 @@
     "ema_200": 989.34,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.56,
+    "volume_ratio": 0.55,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -441172,10 +441172,10 @@
         "high": 874.1,
         "low": 845.1,
         "close": 847.0,
-        "volume": 769402
+        "volume": 746949
       }
     ],
-    "updated_at": "2026-12-24T17:31:54.267470Z"
+    "updated_at": "2026-12-25T17:29:39.263280Z"
   },
   "BAJAJ-AUTO.NS": {
     "ticker": "BAJAJ-AUTO.NS",
@@ -443166,10 +443166,10 @@
         "high": 10420.0,
         "low": 10275.0,
         "close": 10385.0,
-        "volume": 238829
+        "volume": 238879
       }
     ],
-    "updated_at": "2026-12-24T17:30:28.366537Z"
+    "updated_at": "2026-12-25T17:27:55.765596Z"
   },
   "MAPMYINDIA.NS": {
     "ticker": "MAPMYINDIA.NS",
@@ -447186,10 +447186,10 @@
         "high": 581.4,
         "low": 575.0,
         "close": 577.2,
-        "volume": 100112
+        "volume": 100121
       }
     ],
-    "updated_at": "2026-12-24T17:35:05.503593Z"
+    "updated_at": "2026-12-25T17:33:18.046688Z"
   },
   "TATACAP.NS": {
     "ticker": "TATACAP.NS",
@@ -449180,10 +449180,10 @@
         "high": 338.45,
         "low": 333.1,
         "close": 337.0,
-        "volume": 364532
+        "volume": 364722
       }
     ],
-    "updated_at": "2026-12-24T17:35:01.372490Z"
+    "updated_at": "2026-12-25T17:33:13.081685Z"
   },
   "FACT.NS": {
     "ticker": "FACT.NS",
@@ -451174,10 +451174,10 @@
         "high": 815.2,
         "low": 795.3,
         "close": 803.45,
-        "volume": 68774
+        "volume": 68775
       }
     ],
-    "updated_at": "2026-12-24T17:31:39.781282Z"
+    "updated_at": "2026-12-25T17:29:21.555866Z"
   },
   "CEATLTD.NS": {
     "ticker": "CEATLTD.NS",
@@ -453168,10 +453168,10 @@
         "high": 3548.7,
         "low": 3483.5,
         "close": 3527.9,
-        "volume": 60946
+        "volume": 60961
       }
     ],
-    "updated_at": "2026-12-24T17:30:59.728851Z"
+    "updated_at": "2026-12-25T17:28:32.888139Z"
   },
   "TATACHEM.NS": {
     "ticker": "TATACHEM.NS",
@@ -455162,10 +455162,10 @@
         "high": 647.2,
         "low": 637.0,
         "close": 638.2,
-        "volume": 228751
+        "volume": 228933
       }
     ],
-    "updated_at": "2026-12-24T17:35:02.066654Z"
+    "updated_at": "2026-12-25T17:33:13.909422Z"
   },
   "MAZDOCK.NS": {
     "ticker": "MAZDOCK.NS",
@@ -457156,10 +457156,10 @@
         "high": 1921.5,
         "low": 1870.0,
         "close": 1873.3,
-        "volume": 380125
+        "volume": 377852
       }
     ],
-    "updated_at": "2026-12-24T17:33:37.053932Z"
+    "updated_at": "2026-12-25T17:31:36.906144Z"
   },
   "RKFORGE.NS": {
     "ticker": "RKFORGE.NS",
@@ -459150,10 +459150,10 @@
         "high": 895.6,
         "low": 876.0,
         "close": 878.45,
-        "volume": 277141
+        "volume": 277563
       }
     ],
-    "updated_at": "2026-12-24T17:34:30.770670Z"
+    "updated_at": "2026-12-25T17:32:36.006937Z"
   },
   "JPPOWER.NS": {
     "ticker": "JPPOWER.NS",
@@ -461144,10 +461144,10 @@
         "high": 11.12,
         "low": 10.86,
         "close": 10.92,
-        "volume": 28088796
+        "volume": 28109846
       }
     ],
-    "updated_at": "2026-12-24T17:32:52.743351Z"
+    "updated_at": "2026-12-25T17:30:49.877295Z"
   },
   "DEVYANI.NS": {
     "ticker": "DEVYANI.NS",
@@ -463138,10 +463138,10 @@
         "high": 121.34,
         "low": 119.87,
         "close": 120.19,
-        "volume": 331089
+        "volume": 331239
       }
     ],
-    "updated_at": "2026-12-24T17:31:25.304860Z"
+    "updated_at": "2026-12-25T17:29:03.157716Z"
   },
   "JSWDULUX.NS": {
     "ticker": "JSWDULUX.NS",
@@ -467166,10 +467166,10 @@
         "high": 123.7,
         "low": 122.07,
         "close": 122.28,
-        "volume": 290688
+        "volume": 290738
       }
     ],
-    "updated_at": "2026-12-24T17:32:49.395970Z"
+    "updated_at": "2026-12-25T17:30:45.133468Z"
   },
   "ABB.NS": {
     "ticker": "ABB.NS",
@@ -469160,10 +469160,10 @@
         "high": 7619.5,
         "low": 7532.5,
         "close": 7570.0,
-        "volume": 154678
+        "volume": 154680
       }
     ],
-    "updated_at": "2026-12-24T17:29:46.653531Z"
+    "updated_at": "2026-12-25T17:27:06.029021Z"
   },
   "SYNGENE.NS": {
     "ticker": "SYNGENE.NS",
@@ -471154,10 +471154,10 @@
         "high": 450.9,
         "low": 439.5,
         "close": 447.6,
-        "volume": 762312
+        "volume": 762331
       }
     ],
-    "updated_at": "2026-12-24T17:34:57.934797Z"
+    "updated_at": "2026-12-25T17:33:08.987309Z"
   },
   "RITES.NS": {
     "ticker": "RITES.NS",
@@ -473151,7 +473151,7 @@
         "volume": 241171
       }
     ],
-    "updated_at": "2026-12-24T17:34:27.372322Z"
+    "updated_at": "2026-12-25T17:32:31.870424Z"
   },
   "CHALET.NS": {
     "ticker": "CHALET.NS",
@@ -477176,10 +477176,10 @@
         "high": 314.15,
         "low": 306.7,
         "close": 308.4,
-        "volume": 2433796
+        "volume": 2428505
       }
     ],
-    "updated_at": "2026-12-24T17:33:05.687354Z"
+    "updated_at": "2026-12-25T17:31:06.405965Z"
   },
   "LICI.NS": {
     "ticker": "LICI.NS",
@@ -479170,10 +479170,10 @@
         "high": 405.1,
         "low": 400.55,
         "close": 401.5,
-        "volume": 1683754
+        "volume": 1657974
       }
     ],
-    "updated_at": "2026-12-24T17:33:18.728660Z"
+    "updated_at": "2026-12-25T17:31:22.123082Z"
   },
   "CLEAN.NS": {
     "ticker": "CLEAN.NS",
@@ -481164,10 +481164,10 @@
         "high": 668.0,
         "low": 604.1,
         "close": 626.0,
-        "volume": 4689220
+        "volume": 4689227
       }
     ],
-    "updated_at": "2026-12-24T17:31:08.622095Z"
+    "updated_at": "2026-12-25T17:28:43.591167Z"
   },
   "CESC.NS": {
     "ticker": "CESC.NS",
@@ -483158,10 +483158,10 @@
         "high": 129.94,
         "low": 126.22,
         "close": 127.26,
-        "volume": 1078581
+        "volume": 1078879
       }
     ],
-    "updated_at": "2026-12-24T17:30:51.425798Z"
+    "updated_at": "2026-12-25T17:28:23.069434Z"
   },
   "BAJAJHLDNG.NS": {
     "ticker": "BAJAJHLDNG.NS",
@@ -485152,10 +485152,10 @@
         "high": 11612.0,
         "low": 11257.0,
         "close": 11376.0,
-        "volume": 17643
+        "volume": 17650
       }
     ],
-    "updated_at": "2026-12-24T17:30:30.482186Z"
+    "updated_at": "2026-12-25T17:27:58.260543Z"
   },
   "LUPIN.NS": {
     "ticker": "LUPIN.NS",
@@ -485165,7 +485165,7 @@
     "ema_200": 2177.5,
     "above_50_ema": true,
     "above_200_ema": false,
-    "volume_ratio": 1.05,
+    "volume_ratio": 1.04,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -487146,10 +487146,10 @@
         "high": 2158.0,
         "low": 2108.2,
         "close": 2122.8,
-        "volume": 1079128
+        "volume": 1069987
       }
     ],
-    "updated_at": "2026-12-24T17:33:21.481437Z"
+    "updated_at": "2026-12-25T17:31:25.311831Z"
   },
   "RAILTEL.NS": {
     "ticker": "RAILTEL.NS",
@@ -489140,10 +489140,10 @@
         "high": 238.0,
         "low": 234.3,
         "close": 234.96,
-        "volume": 375365
+        "volume": 375470
       }
     ],
-    "updated_at": "2026-12-24T17:34:29.355321Z"
+    "updated_at": "2026-12-25T17:32:34.334502Z"
   },
   "EIHOTEL.NS": {
     "ticker": "EIHOTEL.NS",
@@ -491137,7 +491137,7 @@
         "volume": 92738
       }
     ],
-    "updated_at": "2026-12-24T17:31:29.455652Z"
+    "updated_at": "2026-12-25T17:29:08.284249Z"
   },
   "ICICIBANK.NS": {
     "ticker": "ICICIBANK.NS",
@@ -491147,7 +491147,7 @@
     "ema_200": 1436.25,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.71,
+    "volume_ratio": 0.69,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -493128,10 +493128,10 @@
         "high": 1639.3,
         "low": 1622.5,
         "close": 1630.0,
-        "volume": 8214119
+        "volume": 8030941
       }
     ],
-    "updated_at": "2026-12-24T17:32:18.205013Z"
+    "updated_at": "2026-12-25T17:30:08.293863Z"
   },
   "JSWENERGY.NS": {
     "ticker": "JSWENERGY.NS",
@@ -495122,10 +495122,10 @@
         "high": 490.5,
         "low": 474.45,
         "close": 475.1,
-        "volume": 913295
+        "volume": 913343
       }
     ],
-    "updated_at": "2026-12-24T17:32:50.048648Z"
+    "updated_at": "2026-12-25T17:30:46.029853Z"
   },
   "COLPAL.NS": {
     "ticker": "COLPAL.NS",
@@ -495135,7 +495135,7 @@
     "ema_200": 1903.47,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 1.43,
+    "volume_ratio": 1.42,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -497116,10 +497116,10 @@
         "high": 1624.0,
         "low": 1595.1,
         "close": 1598.2,
-        "volume": 476753
+        "volume": 472886
       }
     ],
-    "updated_at": "2026-12-24T17:31:12.113621Z"
+    "updated_at": "2026-12-25T17:28:47.668179Z"
   },
   "LGEINDIA.NS": {
     "ticker": "LGEINDIA.NS",
@@ -499113,7 +499113,7 @@
         "volume": 373788
       }
     ],
-    "updated_at": "2026-12-24T17:33:12.833636Z"
+    "updated_at": "2026-12-25T17:31:15.584210Z"
   },
   "COCHINSHIP.NS": {
     "ticker": "COCHINSHIP.NS",
@@ -501104,10 +501104,10 @@
         "high": 1088.9,
         "low": 1063.0,
         "close": 1065.0,
-        "volume": 698959
+        "volume": 696715
       }
     ],
-    "updated_at": "2026-12-24T17:31:10.013383Z"
+    "updated_at": "2026-12-25T17:28:45.196152Z"
   },
   "HDFCAMC.NS": {
     "ticker": "HDFCAMC.NS",
@@ -503101,7 +503101,7 @@
         "volume": 562722
       }
     ],
-    "updated_at": "2026-12-24T17:32:03.347735Z"
+    "updated_at": "2026-12-25T17:29:50.260800Z"
   },
   "SHREECEM.NS": {
     "ticker": "SHREECEM.NS",
@@ -505092,10 +505092,10 @@
         "high": 22350.0,
         "low": 21880.0,
         "close": 21995.0,
-        "volume": 39336
+        "volume": 39337
       }
     ],
-    "updated_at": "2026-12-24T17:34:43.758759Z"
+    "updated_at": "2026-12-25T17:32:51.692629Z"
   },
   "PAYTM.NS": {
     "ticker": "PAYTM.NS",
@@ -507086,10 +507086,10 @@
         "high": 1638.2,
         "low": 1580.2,
         "close": 1611.0,
-        "volume": 7021272
+        "volume": 7007009
       }
     ],
-    "updated_at": "2026-12-24T17:34:02.939625Z"
+    "updated_at": "2026-12-25T17:32:03.413584Z"
   },
   "URBANCO.NS": {
     "ticker": "URBANCO.NS",
@@ -509080,10 +509080,10 @@
         "high": 207.54,
         "low": 200.12,
         "close": 200.67,
-        "volume": 2788555
+        "volume": 2790451
       }
     ],
-    "updated_at": "2026-12-24T17:35:29.101361Z"
+    "updated_at": "2026-12-25T17:33:45.857180Z"
   },
   "NSLNISP.NS": {
     "ticker": "NSLNISP.NS",
@@ -511074,10 +511074,10 @@
         "high": 35.0,
         "low": 34.62,
         "close": 34.71,
-        "volume": 1053095
+        "volume": 1054095
       }
     ],
-    "updated_at": "2026-12-24T17:33:50.540401Z"
+    "updated_at": "2026-12-25T17:31:48.486864Z"
   },
   "JUBLINGREA.NS": {
     "ticker": "JUBLINGREA.NS",
@@ -513068,10 +513068,10 @@
         "high": 691.85,
         "low": 620.9,
         "close": 662.4,
-        "volume": 33408056
+        "volume": 33410196
       }
     ],
-    "updated_at": "2026-12-24T17:32:58.797481Z"
+    "updated_at": "2026-12-25T17:30:56.608371Z"
   },
   "AUBANK.NS": {
     "ticker": "AUBANK.NS",
@@ -513081,7 +513081,7 @@
     "ema_200": 986.13,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.39,
+    "volume_ratio": 0.38,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -515062,10 +515062,10 @@
         "high": 961.7,
         "low": 943.0,
         "close": 952.0,
-        "volume": 829594
+        "volume": 818264
       }
     ],
-    "updated_at": "2026-12-24T17:29:50.139054Z"
+    "updated_at": "2026-12-25T17:27:10.053976Z"
   },
   "HINDPETRO.NS": {
     "ticker": "HINDPETRO.NS",
@@ -517056,10 +517056,10 @@
         "high": 394.6,
         "low": 390.85,
         "close": 393.2,
-        "volume": 1906123
+        "volume": 1879988
       }
     ],
-    "updated_at": "2026-12-24T17:32:12.090740Z"
+    "updated_at": "2026-12-25T17:30:00.396827Z"
   },
   "CANFINHOME.NS": {
     "ticker": "CANFINHOME.NS",
@@ -519053,7 +519053,7 @@
         "volume": 91533
       }
     ],
-    "updated_at": "2026-12-24T17:30:54.197370Z"
+    "updated_at": "2026-12-25T17:28:26.472825Z"
   },
   "ERIS.NS": {
     "ticker": "ERIS.NS",
@@ -521081,7 +521081,7 @@
     "ema_200": 2520.43,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 1.21,
+    "volume_ratio": 1.2,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -523062,10 +523062,10 @@
         "high": 2018.0,
         "low": 1980.4,
         "close": 1985.7,
-        "volume": 270246
+        "volume": 267927
       }
     ],
-    "updated_at": "2026-12-24T17:35:22.842585Z"
+    "updated_at": "2026-12-25T17:33:38.352804Z"
   },
   "GROWW.NS": {
     "ticker": "GROWW.NS",
@@ -525056,10 +525056,10 @@
         "high": 243.52,
         "low": 239.11,
         "close": 239.82,
-        "volume": 7542548
+        "volume": 7544098
       }
     ],
-    "updated_at": "2026-12-24T17:30:43.752167Z"
+    "updated_at": "2026-12-25T17:28:14.134236Z"
   },
   "SAPPHIRE.NS": {
     "ticker": "SAPPHIRE.NS",
@@ -527103,7 +527103,7 @@
     "ema_200": 235.5,
     "above_50_ema": true,
     "above_200_ema": false,
-    "volume_ratio": 0.31,
+    "volume_ratio": 0.3,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -529084,10 +529084,10 @@
         "high": 221.0,
         "low": 215.0,
         "close": 216.0,
-        "volume": 3161732
+        "volume": 3151347
       }
     ],
-    "updated_at": "2026-12-24T17:31:17.009928Z"
+    "updated_at": "2026-12-25T17:28:53.370025Z"
   },
   "SIEMENS.NS": {
     "ticker": "SIEMENS.NS",
@@ -529097,7 +529097,7 @@
     "ema_200": 3560.38,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.56,
+    "volume_ratio": 0.55,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -531070,10 +531070,10 @@
         "high": 3795.0,
         "low": 3710.4,
         "close": 3725.0,
-        "volume": 213197
+        "volume": 209938
       }
     ],
-    "updated_at": "2026-12-24T17:34:46.488782Z"
+    "updated_at": "2026-12-25T17:32:54.972280Z"
   },
   "ITI.NS": {
     "ticker": "ITI.NS",
@@ -533064,10 +533064,10 @@
         "high": 248.95,
         "low": 243.15,
         "close": 244.8,
-        "volume": 136062
+        "volume": 136092
       }
     ],
-    "updated_at": "2026-12-24T17:32:27.070469Z"
+    "updated_at": "2026-12-25T17:30:19.941551Z"
   },
   "SUNPHARMA.NS": {
     "ticker": "SUNPHARMA.NS",
@@ -533077,7 +533077,7 @@
     "ema_200": 1847.43,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.43,
+    "volume_ratio": 0.42,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -535058,10 +535058,10 @@
         "high": 2160.7,
         "low": 2130.5,
         "close": 2130.5,
-        "volume": 1196415
+        "volume": 1163659
       }
     ],
-    "updated_at": "2026-12-24T17:34:53.171436Z"
+    "updated_at": "2026-12-25T17:33:03.163372Z"
   },
   "GRSE.NS": {
     "ticker": "GRSE.NS",
@@ -537052,10 +537052,10 @@
         "high": 2195.0,
         "low": 2130.0,
         "close": 2156.0,
-        "volume": 142393
+        "volume": 142439
       }
     ],
-    "updated_at": "2026-12-24T17:31:48.133877Z"
+    "updated_at": "2026-12-25T17:29:31.698403Z"
   },
   "M&MFIN.NS": {
     "ticker": "M&MFIN.NS",
@@ -539046,10 +539046,10 @@
         "high": 259.4,
         "low": 249.7,
         "close": 255.3,
-        "volume": 4101614
+        "volume": 4101633
       }
     ],
-    "updated_at": "2026-12-24T17:33:25.194722Z"
+    "updated_at": "2026-12-25T17:31:29.460722Z"
   },
   "CAMS.NS": {
     "ticker": "CAMS.NS",
@@ -541040,10 +541040,10 @@
         "high": 736.2,
         "low": 716.5,
         "close": 720.5,
-        "volume": 1058099
+        "volume": 1052780
       }
     ],
-    "updated_at": "2026-12-24T17:31:12.788141Z"
+    "updated_at": "2026-12-25T17:28:48.529654Z"
   },
   "ANTHEM.NS": {
     "ticker": "ANTHEM.NS",
@@ -543034,10 +543034,10 @@
         "high": 1080.0,
         "low": 1065.0,
         "close": 1068.2,
-        "volume": 296152
+        "volume": 296205
       }
     ],
-    "updated_at": "2026-12-24T17:30:12.321338Z"
+    "updated_at": "2026-12-25T17:27:36.480527Z"
   },
   "FSL.NS": {
     "ticker": "FSL.NS",
@@ -545028,10 +545028,10 @@
         "high": 301.65,
         "low": 292.05,
         "close": 292.9,
-        "volume": 388663
+        "volume": 388700
       }
     ],
-    "updated_at": "2026-12-24T17:31:41.200458Z"
+    "updated_at": "2026-12-25T17:29:23.293555Z"
   },
   "MARICO.NS": {
     "ticker": "MARICO.NS",
@@ -545041,7 +545041,7 @@
     "ema_200": 838.17,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.28,
+    "volume_ratio": 0.27,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -547022,10 +547022,10 @@
         "high": 958.85,
         "low": 947.35,
         "close": 950.0,
-        "volume": 492925
+        "volume": 472904
       }
     ],
-    "updated_at": "2026-12-24T17:33:33.773451Z"
+    "updated_at": "2026-12-25T17:31:33.624862Z"
   },
   "ABREL.NS": {
     "ticker": "ABREL.NS",
@@ -549019,7 +549019,7 @@
         "volume": 352186
       }
     ],
-    "updated_at": "2026-12-24T17:30:00.470532Z"
+    "updated_at": "2026-12-25T17:27:22.300632Z"
   },
   "NBCC.NS": {
     "ticker": "NBCC.NS",
@@ -551010,10 +551010,10 @@
         "high": 73.07,
         "low": 71.58,
         "close": 72.26,
-        "volume": 5377147
+        "volume": 5368949
       }
     ],
-    "updated_at": "2026-12-24T17:33:47.159511Z"
+    "updated_at": "2026-12-25T17:31:44.381865Z"
   },
   "ENDURANCE.NS": {
     "ticker": "ENDURANCE.NS",
@@ -553004,10 +553004,10 @@
         "high": 2932.7,
         "low": 2850.4,
         "close": 2856.7,
-        "volume": 44299
+        "volume": 44310
       }
     ],
-    "updated_at": "2026-12-24T17:31:34.993203Z"
+    "updated_at": "2026-12-25T17:29:15.183823Z"
   },
   "INTELLECT.NS": {
     "ticker": "INTELLECT.NS",
@@ -554998,10 +554998,10 @@
         "high": 498.65,
         "low": 479.0,
         "close": 480.5,
-        "volume": 371966
+        "volume": 372059
       }
     ],
-    "updated_at": "2026-12-24T17:32:43.054361Z"
+    "updated_at": "2026-12-25T17:30:36.394205Z"
   },
   "BAJFINANCE.NS": {
     "ticker": "BAJFINANCE.NS",
@@ -555011,7 +555011,7 @@
     "ema_200": 1005.68,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.52,
+    "volume_ratio": 0.51,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -556992,10 +556992,10 @@
         "high": 1085.9,
         "low": 1068.4,
         "close": 1075.0,
-        "volume": 3315962
+        "volume": 3203131
       }
     ],
-    "updated_at": "2026-12-24T17:30:29.089184Z"
+    "updated_at": "2026-12-25T17:27:56.541011Z"
   },
   "SONATSOFTW.NS": {
     "ticker": "SONATSOFTW.NS",
@@ -559039,7 +559039,7 @@
     "ema_200": 2025.06,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.39,
+    "volume_ratio": 0.38,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -561020,10 +561020,10 @@
         "high": 1849.5,
         "low": 1818.0,
         "close": 1825.9,
-        "volume": 296045
+        "volume": 294905
       }
     ],
-    "updated_at": "2026-12-24T17:32:17.507253Z"
+    "updated_at": "2026-12-25T17:30:07.447453Z"
   },
   "SOBHA.NS": {
     "ticker": "SOBHA.NS",
@@ -563009,7 +563009,7 @@
         "volume": 171639
       }
     ],
-    "updated_at": "2026-12-24T17:34:47.813579Z"
+    "updated_at": "2026-12-25T17:32:56.495267Z"
   },
   "PTCIL.NS": {
     "ticker": "PTCIL.NS",
@@ -564992,10 +564992,10 @@
         "high": 26345.0,
         "low": 25345.0,
         "close": 25465.0,
-        "volume": 17346
+        "volume": 17354
       }
     ],
-    "updated_at": "2026-12-24T17:34:08.379442Z"
+    "updated_at": "2026-12-25T17:32:09.909432Z"
   },
   "MMTC.NS": {
     "ticker": "MMTC.NS",
@@ -566986,10 +566986,10 @@
         "high": 54.92,
         "low": 48.72,
         "close": 51.33,
-        "volume": 122554624
+        "volume": 122556650
       }
     ],
-    "updated_at": "2026-12-24T17:33:22.218589Z"
+    "updated_at": "2026-12-25T17:31:26.184759Z"
   },
   "JUBLPHARMA.NS": {
     "ticker": "JUBLPHARMA.NS",
@@ -571009,7 +571009,7 @@
         "volume": 1029607
       }
     ],
-    "updated_at": "2026-12-24T17:31:24.662366Z"
+    "updated_at": "2026-12-25T17:29:02.335290Z"
   },
   "CHENNPETRO.NS": {
     "ticker": "CHENNPETRO.NS",
@@ -573000,10 +573000,10 @@
         "high": 1178.1,
         "low": 1155.0,
         "close": 1159.4,
-        "volume": 249045
+        "volume": 249099
       }
     ],
-    "updated_at": "2026-12-24T17:31:03.810682Z"
+    "updated_at": "2026-12-25T17:28:37.836617Z"
   },
   "ARE&M.NS": {
     "ticker": "ARE&M.NS",
@@ -574994,10 +574994,10 @@
         "high": 702.0,
         "low": 692.05,
         "close": 697.95,
-        "volume": 265058
+        "volume": 265078
       }
     ],
-    "updated_at": "2026-12-24T17:30:08.093801Z"
+    "updated_at": "2026-12-25T17:27:31.380413Z"
   },
   "RAINBOW.NS": {
     "ticker": "RAINBOW.NS",
@@ -576980,10 +576980,10 @@
         "high": 1333.7,
         "low": 1306.1,
         "close": 1312.5,
-        "volume": 69407
+        "volume": 69412
       }
     ],
-    "updated_at": "2026-12-24T17:34:30.059708Z"
+    "updated_at": "2026-12-25T17:32:35.210628Z"
   },
   "ANANTRAJ.NS": {
     "ticker": "ANANTRAJ.NS",
@@ -578974,10 +578974,10 @@
         "high": 420.25,
         "low": 409.0,
         "close": 411.55,
-        "volume": 657612
+        "volume": 657693
       }
     ],
-    "updated_at": "2026-12-24T17:30:10.909635Z"
+    "updated_at": "2026-12-25T17:27:34.773645Z"
   },
   "HAL.NS": {
     "ticker": "HAL.NS",
@@ -578987,7 +578987,7 @@
     "ema_200": 4709.07,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.54,
+    "volume_ratio": 0.53,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -580968,10 +580968,10 @@
         "high": 5776.0,
         "low": 5655.0,
         "close": 5678.0,
-        "volume": 662026
+        "volume": 655329
       }
     ],
-    "updated_at": "2026-12-24T17:32:10.663634Z"
+    "updated_at": "2026-12-25T17:29:58.738906Z"
   },
   "BDL.NS": {
     "ticker": "BDL.NS",
@@ -582962,10 +582962,10 @@
         "high": 1133.8,
         "low": 1113.8,
         "close": 1119.8,
-        "volume": 558941
+        "volume": 558951
       }
     ],
-    "updated_at": "2026-12-24T17:30:38.912500Z"
+    "updated_at": "2026-12-25T17:28:08.534478Z"
   },
   "IDBI.NS": {
     "ticker": "IDBI.NS",
@@ -584956,10 +584956,10 @@
         "high": 73.0,
         "low": 72.1,
         "close": 72.58,
-        "volume": 1621195
+        "volume": 1626695
       }
     ],
-    "updated_at": "2026-12-24T17:32:20.906071Z"
+    "updated_at": "2026-12-25T17:30:11.692512Z"
   },
   "RBLBANK.NS": {
     "ticker": "RBLBANK.NS",
@@ -586950,10 +586950,10 @@
         "high": 418.1,
         "low": 407.0,
         "close": 415.5,
-        "volume": 3758592
+        "volume": 3732579
       }
     ],
-    "updated_at": "2026-12-24T17:34:25.292030Z"
+    "updated_at": "2026-12-25T17:32:29.569780Z"
   },
   "GAIL.NS": {
     "ticker": "GAIL.NS",
@@ -586963,7 +586963,7 @@
     "ema_200": 173.37,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.3,
+    "volume_ratio": 0.28,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -588944,10 +588944,10 @@
         "high": 183.49,
         "low": 178.89,
         "close": 180.61,
-        "volume": 3886070
+        "volume": 3651653
       }
     ],
-    "updated_at": "2026-12-24T17:31:44.616446Z"
+    "updated_at": "2026-12-25T17:29:27.407688Z"
   },
   "NLCINDIA.NS": {
     "ticker": "NLCINDIA.NS",
@@ -590938,10 +590938,10 @@
         "high": 223.9,
         "low": 219.0,
         "close": 219.59,
-        "volume": 624899
+        "volume": 625883
       }
     ],
-    "updated_at": "2026-12-24T17:33:49.214374Z"
+    "updated_at": "2026-12-25T17:31:46.906396Z"
   },
   "UNITDSPR.NS": {
     "ticker": "UNITDSPR.NS",
@@ -590951,7 +590951,7 @@
     "ema_200": 1385.57,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 4.21,
+    "volume_ratio": 4.2,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -592932,10 +592932,10 @@
         "high": 1366.0,
         "low": 1263.1,
         "close": 1335.8,
-        "volume": 3449751
+        "volume": 3442148
       }
     ],
-    "updated_at": "2026-12-24T17:35:28.429902Z"
+    "updated_at": "2026-12-25T17:33:45.124770Z"
   },
   "SHYAMMETL.NS": {
     "ticker": "SHYAMMETL.NS",
@@ -594926,10 +594926,10 @@
         "high": 1290.2,
         "low": 1251.5,
         "close": 1258.0,
-        "volume": 140364
+        "volume": 140365
       }
     ],
-    "updated_at": "2026-12-24T17:34:45.088524Z"
+    "updated_at": "2026-12-25T17:32:53.352785Z"
   },
   "BELRISE.NS": {
     "ticker": "BELRISE.NS",
@@ -596920,10 +596920,10 @@
         "high": 298.0,
         "low": 279.0,
         "close": 294.64,
-        "volume": 21341920
+        "volume": 21343184
       }
     ],
-    "updated_at": "2026-12-24T17:30:36.889408Z"
+    "updated_at": "2026-12-25T17:28:06.060384Z"
   },
   "KAJARIACER.NS": {
     "ticker": "KAJARIACER.NS",
@@ -598914,10 +598914,10 @@
         "high": 1134.5,
         "low": 1109.1,
         "close": 1119.2,
-        "volume": 448579
+        "volume": 448617
       }
     ],
-    "updated_at": "2026-12-24T17:33:03.631196Z"
+    "updated_at": "2026-12-25T17:31:03.486916Z"
   },
   "DRREDDY.NS": {
     "ticker": "DRREDDY.NS",
@@ -600908,10 +600908,10 @@
         "high": 1350.8,
         "low": 1329.5,
         "close": 1329.5,
-        "volume": 2529567
+        "volume": 2516965
       }
     ],
-    "updated_at": "2026-12-24T17:31:28.046392Z"
+    "updated_at": "2026-12-25T17:29:06.546559Z"
   },
   "POONAWALLA.NS": {
     "ticker": "POONAWALLA.NS",
@@ -602902,10 +602902,10 @@
         "high": 548.7,
         "low": 530.85,
         "close": 532.2,
-        "volume": 1602392
+        "volume": 1602398
       }
     ],
-    "updated_at": "2026-12-24T17:34:18.876936Z"
+    "updated_at": "2026-12-25T17:32:22.056436Z"
   },
   "DEEPAKNTR.NS": {
     "ticker": "DEEPAKNTR.NS",
@@ -604896,10 +604896,10 @@
         "high": 1610.4,
         "low": 1556.1,
         "close": 1570.1,
-        "volume": 102138
+        "volume": 102139
       }
     ],
-    "updated_at": "2026-12-24T17:31:24.002105Z"
+    "updated_at": "2026-12-25T17:29:01.573260Z"
   },
   "HEXT.NS": {
     "ticker": "HEXT.NS",
@@ -606882,10 +606882,10 @@
         "high": 480.0,
         "low": 468.0,
         "close": 471.45,
-        "volume": 111080
+        "volume": 111083
       }
     ],
-    "updated_at": "2026-12-24T17:32:08.243267Z"
+    "updated_at": "2026-12-25T17:29:56.135071Z"
   },
   "SAMMAANCAP.NS": {
     "ticker": "SAMMAANCAP.NS",
@@ -608876,10 +608876,10 @@
         "high": 118.96,
         "low": 116.7,
         "close": 117.97,
-        "volume": 6608979
+        "volume": 6612031
       }
     ],
-    "updated_at": "2026-12-24T17:34:39.047701Z"
+    "updated_at": "2026-12-25T17:32:45.887931Z"
   },
   "AARTIIND.NS": {
     "ticker": "AARTIIND.NS",
@@ -610870,10 +610870,10 @@
         "high": 461.0,
         "low": 445.55,
         "close": 457.0,
-        "volume": 399038
+        "volume": 399050
       }
     ],
-    "updated_at": "2026-12-24T17:29:52.208797Z"
+    "updated_at": "2026-12-25T17:27:12.461642Z"
   },
   "INDHOTEL.NS": {
     "ticker": "INDHOTEL.NS",
@@ -610883,7 +610883,7 @@
     "ema_200": 758.83,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.72,
+    "volume_ratio": 0.7,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -612864,10 +612864,10 @@
         "high": 888.8,
         "low": 819.0,
         "close": 880.0,
-        "volume": 2226163
+        "volume": 2153991
       }
     ],
-    "updated_at": "2026-12-24T17:32:30.582240Z"
+    "updated_at": "2026-12-25T17:30:24.848357Z"
   },
   "SRF.NS": {
     "ticker": "SRF.NS",
@@ -612877,7 +612877,7 @@
     "ema_200": 2616.17,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.83,
+    "volume_ratio": 0.82,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -614858,10 +614858,10 @@
         "high": 2485.0,
         "low": 2427.4,
         "close": 2430.9,
-        "volume": 311189
+        "volume": 308804
       }
     ],
-    "updated_at": "2026-12-24T17:34:37.040383Z"
+    "updated_at": "2026-12-25T17:32:43.490314Z"
   },
   "CUMMINSIND.NS": {
     "ticker": "CUMMINSIND.NS",
@@ -616855,7 +616855,7 @@
         "volume": 268379
       }
     ],
-    "updated_at": "2026-12-24T17:31:17.815668Z"
+    "updated_at": "2026-12-25T17:28:54.240273Z"
   },
   "ETERNAL.NS": {
     "ticker": "ETERNAL.NS",
@@ -616865,7 +616865,7 @@
     "ema_200": 313.23,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.49,
+    "volume_ratio": 0.48,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -618846,10 +618846,10 @@
         "high": 410.3,
         "low": 403.7,
         "close": 407.15,
-        "volume": 11288274
+        "volume": 11092920
       }
     ],
-    "updated_at": "2026-12-24T17:31:36.974229Z"
+    "updated_at": "2026-12-25T17:29:18.022320Z"
   },
   "NH.NS": {
     "ticker": "NH.NS",
@@ -620840,10 +620840,10 @@
         "high": 2015.5,
         "low": 1955.1,
         "close": 1967.2,
-        "volume": 110983
+        "volume": 111046
       }
     ],
-    "updated_at": "2026-12-24T17:33:52.612129Z"
+    "updated_at": "2026-12-25T17:31:50.912192Z"
   },
   "KEI.NS": {
     "ticker": "KEI.NS",
@@ -620853,7 +620853,7 @@
     "ema_200": 4461.86,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.49,
+    "volume_ratio": 0.48,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -622834,10 +622834,10 @@
         "high": 3612.0,
         "low": 3510.6,
         "close": 3522.4,
-        "volume": 224580
+        "volume": 221834
       }
     ],
-    "updated_at": "2026-12-24T17:33:01.510337Z"
+    "updated_at": "2026-12-25T17:31:00.417197Z"
   },
   "GRASIM.NS": {
     "ticker": "GRASIM.NS",
@@ -622847,7 +622847,7 @@
     "ema_200": 3018.5,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 1.21,
+    "volume_ratio": 1.19,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -624828,10 +624828,10 @@
         "high": 3130.1,
         "low": 3081.3,
         "close": 3123.4,
-        "volume": 768119
+        "volume": 752209
       }
     ],
-    "updated_at": "2026-12-24T17:31:57.769607Z"
+    "updated_at": "2026-12-25T17:29:43.630245Z"
   },
   "FORTIS.NS": {
     "ticker": "FORTIS.NS",
@@ -624841,7 +624841,7 @@
     "ema_200": 874.39,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 1.09,
+    "volume_ratio": 1.08,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -626822,10 +626822,10 @@
         "high": 931.95,
         "low": 903.5,
         "close": 907.6,
-        "volume": 2081023
+        "volume": 2060623
       }
     ],
-    "updated_at": "2026-12-24T17:31:43.268163Z"
+    "updated_at": "2026-12-25T17:29:25.779000Z"
   },
   "360ONE.NS": {
     "ticker": "360ONE.NS",
@@ -626835,7 +626835,7 @@
     "ema_200": 1131.16,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.65,
+    "volume_ratio": 0.64,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -628808,10 +628808,10 @@
         "high": 1263.9,
         "low": 1233.3,
         "close": 1233.7,
-        "volume": 525717
+        "volume": 517379
       }
     ],
-    "updated_at": "2026-12-24T17:29:45.970495Z"
+    "updated_at": "2026-12-25T17:27:05.137767Z"
   },
   "COFORGE.NS": {
     "ticker": "COFORGE.NS",
@@ -630802,10 +630802,10 @@
         "high": 2286.7,
         "low": 2178.5,
         "close": 2180.0,
-        "volume": 1866348
+        "volume": 1851717
       }
     ],
-    "updated_at": "2026-12-24T17:31:10.683630Z"
+    "updated_at": "2026-12-25T17:28:46.041505Z"
   },
   "BEML.NS": {
     "ticker": "BEML.NS",
@@ -632796,10 +632796,10 @@
         "high": 2442.2,
         "low": 2375.0,
         "close": 2383.5,
-        "volume": 250089
+        "volume": 250091
       }
     ],
-    "updated_at": "2026-12-24T17:30:25.610650Z"
+    "updated_at": "2026-12-25T17:27:52.688285Z"
   },
   "POLYMED.NS": {
     "ticker": "POLYMED.NS",
@@ -634790,10 +634790,10 @@
         "high": 2010.0,
         "low": 1955.5,
         "close": 1970.3,
-        "volume": 135176
+        "volume": 135180
       }
     ],
-    "updated_at": "2026-12-24T17:34:17.523531Z"
+    "updated_at": "2026-12-25T17:32:20.405382Z"
   },
   "DIVISLAB.NS": {
     "ticker": "DIVISLAB.NS",
@@ -634803,7 +634803,7 @@
     "ema_200": 8792.91,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.73,
+    "volume_ratio": 0.72,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -636784,10 +636784,10 @@
         "high": 12987.0,
         "low": 12787.0,
         "close": 12929.0,
-        "volume": 393140
+        "volume": 388944
       }
     ],
-    "updated_at": "2026-12-24T17:31:25.961602Z"
+    "updated_at": "2026-12-25T17:29:03.931446Z"
   },
   "EMCURE.NS": {
     "ticker": "EMCURE.NS",
@@ -638781,7 +638781,7 @@
         "volume": 64473
       }
     ],
-    "updated_at": "2026-12-24T17:31:33.605577Z"
+    "updated_at": "2026-12-25T17:29:13.294951Z"
   },
   "VBL.NS": {
     "ticker": "VBL.NS",
@@ -640772,10 +640772,10 @@
         "high": 428.5,
         "low": 418.2,
         "close": 418.2,
-        "volume": 4488795
+        "volume": 4455683
       }
     ],
-    "updated_at": "2026-12-24T17:35:31.954543Z"
+    "updated_at": "2026-12-25T17:33:48.284810Z"
   },
   "ACE.NS": {
     "ticker": "ACE.NS",
@@ -642766,10 +642766,10 @@
         "high": 1344.9,
         "low": 1316.0,
         "close": 1323.2,
-        "volume": 155409
+        "volume": 155424
       }
     ],
-    "updated_at": "2026-12-24T17:29:54.282651Z"
+    "updated_at": "2026-12-25T17:27:14.939530Z"
   },
   "CUB.NS": {
     "ticker": "CUB.NS",
@@ -642779,7 +642779,7 @@
     "ema_200": 212.67,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.42,
+    "volume_ratio": 0.41,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -644760,10 +644760,10 @@
         "high": 201.58,
         "low": 196.0,
         "close": 196.85,
-        "volume": 3479020
+        "volume": 3459447
       }
     ],
-    "updated_at": "2026-12-24T17:31:07.324012Z"
+    "updated_at": "2026-12-25T17:28:41.911812Z"
   },
   "DLF.NS": {
     "ticker": "DLF.NS",
@@ -644773,7 +644773,7 @@
     "ema_200": 677.7,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.44,
+    "volume_ratio": 0.43,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -646754,10 +646754,10 @@
         "high": 793.85,
         "low": 777.8,
         "close": 779.2,
-        "volume": 1028606
+        "volume": 1009749
       }
     ],
-    "updated_at": "2026-12-24T17:31:19.896592Z"
+    "updated_at": "2026-12-25T17:28:56.680911Z"
   },
   "NIVABUPA.NS": {
     "ticker": "NIVABUPA.NS",
@@ -650774,10 +650774,10 @@
         "high": 147.47,
         "low": 146.26,
         "close": 146.54,
-        "volume": 873416
+        "volume": 874764
       }
     ],
-    "updated_at": "2026-12-24T17:32:16.854348Z"
+    "updated_at": "2026-12-25T17:30:06.548959Z"
   },
   "PARADEEP.NS": {
     "ticker": "PARADEEP.NS",
@@ -652768,10 +652768,10 @@
         "high": 147.5,
         "low": 143.5,
         "close": 144.92,
-        "volume": 1240243
+        "volume": 1240630
       }
     ],
-    "updated_at": "2026-12-24T17:34:10.429229Z"
+    "updated_at": "2026-12-25T17:32:12.294422Z"
   },
   "MGL.NS": {
     "ticker": "MGL.NS",
@@ -654762,10 +654762,10 @@
         "high": 1120.0,
         "low": 1106.8,
         "close": 1117.6,
-        "volume": 40181
+        "volume": 40191
       }
     ],
-    "updated_at": "2026-12-24T17:33:24.491191Z"
+    "updated_at": "2026-12-25T17:31:28.650643Z"
   },
   "SUMICHEM.NS": {
     "ticker": "SUMICHEM.NS",
@@ -656756,10 +656756,10 @@
         "high": 355.6,
         "low": 343.6,
         "close": 346.1,
-        "volume": 277153
+        "volume": 277154
       }
     ],
-    "updated_at": "2026-12-24T17:34:52.507329Z"
+    "updated_at": "2026-12-25T17:33:02.395966Z"
   },
   "AADHARHFC.NS": {
     "ticker": "AADHARHFC.NS",
@@ -658753,7 +658753,7 @@
         "volume": 80428
       }
     ],
-    "updated_at": "2026-12-24T17:29:51.508056Z"
+    "updated_at": "2026-12-25T17:27:11.614551Z"
   },
   "IIFL.NS": {
     "ticker": "IIFL.NS",
@@ -660744,10 +660744,10 @@
         "high": 478.0,
         "low": 465.45,
         "close": 474.95,
-        "volume": 4786104
+        "volume": 4786755
       }
     ],
-    "updated_at": "2026-12-24T17:32:22.992712Z"
+    "updated_at": "2026-12-25T17:30:14.224361Z"
   },
   "ENGINERSIN.NS": {
     "ticker": "ENGINERSIN.NS",
@@ -660757,7 +660757,7 @@
     "ema_200": 256.12,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 3.45,
+    "volume_ratio": 3.46,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -662738,10 +662738,10 @@
         "high": 342.8,
         "low": 321.05,
         "close": 333.65,
-        "volume": 16010749
+        "volume": 16018617
       }
     ],
-    "updated_at": "2026-12-24T17:31:35.656886Z"
+    "updated_at": "2026-12-25T17:29:16.173414Z"
   },
   "GRAVITA.NS": {
     "ticker": "GRAVITA.NS",
@@ -664732,10 +664732,10 @@
         "high": 1392.0,
         "low": 1338.9,
         "close": 1376.2,
-        "volume": 133916
+        "volume": 133937
       }
     ],
-    "updated_at": "2026-12-24T17:31:58.436485Z"
+    "updated_at": "2026-12-25T17:29:44.460020Z"
   },
   "PGEL.NS": {
     "ticker": "PGEL.NS",
@@ -666726,10 +666726,10 @@
         "high": 549.45,
         "low": 537.2,
         "close": 539.3,
-        "volume": 584568
+        "volume": 583541
       }
     ],
-    "updated_at": "2026-12-24T17:34:06.339633Z"
+    "updated_at": "2026-12-25T17:32:07.543519Z"
   },
   "AIIL.NS": {
     "ticker": "AIIL.NS",
@@ -668720,10 +668720,10 @@
         "high": 505.5,
         "low": 492.4,
         "close": 496.9,
-        "volume": 78242
+        "volume": 78252
       }
     ],
-    "updated_at": "2026-12-24T17:30:22.257052Z"
+    "updated_at": "2026-12-25T17:27:48.427440Z"
   },
   "LLOYDSME.NS": {
     "ticker": "LLOYDSME.NS",
@@ -670714,10 +670714,10 @@
         "high": 1603.5,
         "low": 1560.0,
         "close": 1562.8,
-        "volume": 138635
+        "volume": 138639
       }
     ],
-    "updated_at": "2026-12-24T17:33:20.161321Z"
+    "updated_at": "2026-12-25T17:31:23.657229Z"
   },
   "AMBER.NS": {
     "ticker": "AMBER.NS",
@@ -672708,10 +672708,10 @@
         "high": 6521.0,
         "low": 6317.0,
         "close": 6342.0,
-        "volume": 131092
+        "volume": 130779
       }
     ],
-    "updated_at": "2026-12-24T17:30:08.754855Z"
+    "updated_at": "2026-12-25T17:27:32.191952Z"
   },
   "FLUOROCHEM.NS": {
     "ticker": "FLUOROCHEM.NS",
@@ -674702,10 +674702,10 @@
         "high": 5648.9,
         "low": 5510.0,
         "close": 5549.2,
-        "volume": 87476
+        "volume": 87486
       }
     ],
-    "updated_at": "2026-12-24T17:31:59.798034Z"
+    "updated_at": "2026-12-25T17:29:46.144159Z"
   },
   "ELGIEQUIP.NS": {
     "ticker": "ELGIEQUIP.NS",
@@ -676699,7 +676699,7 @@
         "volume": 65398
       }
     ],
-    "updated_at": "2026-12-24T17:31:32.253910Z"
+    "updated_at": "2026-12-25T17:29:11.736398Z"
   },
   "HBLENGINE.NS": {
     "ticker": "HBLENGINE.NS",
@@ -678690,10 +678690,10 @@
         "high": 733.0,
         "low": 710.0,
         "close": 726.15,
-        "volume": 747759
+        "volume": 748158
       }
     ],
-    "updated_at": "2026-12-24T17:32:01.174762Z"
+    "updated_at": "2026-12-25T17:29:47.842962Z"
   },
   "ASTERDM.NS": {
     "ticker": "ASTERDM.NS",
@@ -680684,10 +680684,10 @@
         "high": 881.85,
         "low": 859.55,
         "close": 875.05,
-        "volume": 787894
+        "volume": 787900
       }
     ],
-    "updated_at": "2026-12-24T17:30:18.755688Z"
+    "updated_at": "2026-12-25T17:27:44.211926Z"
   },
   "BALRAMCHIN.NS": {
     "ticker": "BALRAMCHIN.NS",
@@ -682681,7 +682681,7 @@
         "volume": 277364
       }
     ],
-    "updated_at": "2026-12-24T17:30:32.713448Z"
+    "updated_at": "2026-12-25T17:28:00.858177Z"
   },
   "HDBFS.NS": {
     "ticker": "HDBFS.NS",
@@ -684672,10 +684672,10 @@
         "high": 502.55,
         "low": 494.65,
         "close": 495.6,
-        "volume": 758807
+        "volume": 759037
       }
     ],
-    "updated_at": "2026-12-24T17:32:02.694855Z"
+    "updated_at": "2026-12-25T17:29:49.408327Z"
   },
   "HOMEFIRST.NS": {
     "ticker": "HOMEFIRST.NS",
@@ -686666,10 +686666,10 @@
         "high": 973.0,
         "low": 900.0,
         "close": 963.0,
-        "volume": 2070561
+        "volume": 2072561
       }
     ],
-    "updated_at": "2026-12-24T17:32:14.823493Z"
+    "updated_at": "2026-12-25T17:30:04.002245Z"
   },
   "CHOLAFIN.NS": {
     "ticker": "CHOLAFIN.NS",
@@ -688660,10 +688660,10 @@
         "high": 1764.9,
         "low": 1722.2,
         "close": 1743.1,
-        "volume": 1382318
+        "volume": 1382491
       }
     ],
-    "updated_at": "2026-12-24T17:31:05.972898Z"
+    "updated_at": "2026-12-25T17:28:40.259552Z"
   },
   "ABSLAMC.NS": {
     "ticker": "ABSLAMC.NS",
@@ -690654,10 +690654,10 @@
         "high": 884.0,
         "low": 868.6,
         "close": 879.05,
-        "volume": 93437
+        "volume": 93439
       }
     ],
-    "updated_at": "2026-12-24T17:30:01.158377Z"
+    "updated_at": "2026-12-25T17:27:23.134369Z"
   },
   "JBMA.NS": {
     "ticker": "JBMA.NS",
@@ -692648,10 +692648,10 @@
         "high": 513.0,
         "low": 464.0,
         "close": 480.45,
-        "volume": 11147781
+        "volume": 11148958
       }
     ],
-    "updated_at": "2026-12-24T17:32:47.249415Z"
+    "updated_at": "2026-12-25T17:30:42.179500Z"
   },
   "AUROPHARMA.NS": {
     "ticker": "AUROPHARMA.NS",
@@ -694634,10 +694634,10 @@
         "high": 1940.0,
         "low": 1917.0,
         "close": 1928.5,
-        "volume": 1155146
+        "volume": 1155151
       }
     ],
-    "updated_at": "2026-12-24T17:30:21.600459Z"
+    "updated_at": "2026-12-25T17:27:47.654903Z"
   },
   "PCBL.NS": {
     "ticker": "PCBL.NS",
@@ -696628,10 +696628,10 @@
         "high": 248.0,
         "low": 239.15,
         "close": 244.8,
-        "volume": 667119
+        "volume": 668317
       }
     ],
-    "updated_at": "2026-12-24T17:34:05.644310Z"
+    "updated_at": "2026-12-25T17:32:06.687416Z"
   },
   "TORNTPHARM.NS": {
     "ticker": "TORNTPHARM.NS",
@@ -696641,7 +696641,7 @@
     "ema_200": 4624.82,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.56,
+    "volume_ratio": 0.54,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -698622,10 +698622,10 @@
         "high": 5157.0,
         "low": 5075.0,
         "close": 5115.0,
-        "volume": 192649
+        "volume": 187477
       }
     ],
-    "updated_at": "2026-12-24T17:35:18.733529Z"
+    "updated_at": "2026-12-25T17:33:33.455644Z"
   },
   "BERGEPAINT.NS": {
     "ticker": "BERGEPAINT.NS",
@@ -700616,10 +700616,10 @@
         "high": 438.45,
         "low": 423.9,
         "close": 425.2,
-        "volume": 247079
+        "volume": 247179
       }
     ],
-    "updated_at": "2026-12-24T17:30:37.568256Z"
+    "updated_at": "2026-12-25T17:28:06.879590Z"
   },
   "VTL.NS": {
     "ticker": "VTL.NS",
@@ -702610,10 +702610,10 @@
         "high": 499.95,
         "low": 492.0,
         "close": 495.3,
-        "volume": 206051
+        "volume": 206061
       }
     ],
-    "updated_at": "2026-12-24T17:35:31.257257Z"
+    "updated_at": "2026-12-25T17:33:47.480368Z"
   },
   "FEDERALBNK.NS": {
     "ticker": "FEDERALBNK.NS",
@@ -704604,10 +704604,10 @@
         "high": 344.55,
         "low": 339.15,
         "close": 341.1,
-        "volume": 2190388
+        "volume": 2133797
       }
     ],
-    "updated_at": "2026-12-24T17:31:39.070950Z"
+    "updated_at": "2026-12-25T17:29:20.712616Z"
   },
   "BHARATFORG.NS": {
     "ticker": "BHARATFORG.NS",
@@ -704617,7 +704617,7 @@
     "ema_200": 1848.44,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.31,
+    "volume_ratio": 0.3,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -706590,10 +706590,10 @@
         "high": 1892.9,
         "low": 1835.0,
         "close": 1840.9,
-        "volume": 526006
+        "volume": 513465
       }
     ],
-    "updated_at": "2026-12-24T17:30:40.260704Z"
+    "updated_at": "2026-12-25T17:28:10.096104Z"
   },
   "APOLLOHOSP.NS": {
     "ticker": "APOLLOHOSP.NS",
@@ -706603,7 +706603,7 @@
     "ema_200": 8379.55,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.8,
+    "volume_ratio": 0.78,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -708584,10 +708584,10 @@
         "high": 9650.0,
         "low": 9441.5,
         "close": 9457.5,
-        "volume": 276365
+        "volume": 271163
       }
     ],
-    "updated_at": "2026-12-24T17:30:14.470316Z"
+    "updated_at": "2026-12-25T17:27:39.126386Z"
   },
   "BSE.NS": {
     "ticker": "BSE.NS",
@@ -710578,10 +710578,10 @@
         "high": 4332.7,
         "low": 4228.0,
         "close": 4251.0,
-        "volume": 1517168
+        "volume": 1507024
       }
     ],
-    "updated_at": "2026-12-24T17:30:27.069024Z"
+    "updated_at": "2026-12-25T17:27:54.394893Z"
   },
   "GODREJPROP.NS": {
     "ticker": "GODREJPROP.NS",
@@ -712575,7 +712575,7 @@
         "volume": 192694
       }
     ],
-    "updated_at": "2026-12-24T17:31:55.645410Z"
+    "updated_at": "2026-12-25T17:29:41.047473Z"
   },
   "MAXHEALTH.NS": {
     "ticker": "MAXHEALTH.NS",
@@ -712585,7 +712585,7 @@
     "ema_200": 1020.26,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 1.1,
+    "volume_ratio": 1.08,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -714566,10 +714566,10 @@
         "high": 1133.7,
         "low": 1095.2,
         "close": 1095.2,
-        "volume": 2213213
+        "volume": 2168039
       }
     ],
-    "updated_at": "2026-12-24T17:33:36.393305Z"
+    "updated_at": "2026-12-25T17:31:36.062052Z"
   },
   "3MINDIA.NS": {
     "ticker": "3MINDIA.NS",
@@ -718570,10 +718570,10 @@
         "high": 2524.0,
         "low": 2464.8,
         "close": 2470.0,
-        "volume": 271302
+        "volume": 271326
       }
     ],
-    "updated_at": "2026-12-24T17:30:18.074667Z"
+    "updated_at": "2026-12-25T17:27:43.306364Z"
   },
   "ZYDUSWELL.NS": {
     "ticker": "ZYDUSWELL.NS",
@@ -720567,7 +720567,7 @@
         "volume": 125789
       }
     ],
-    "updated_at": "2026-12-24T17:35:47.117154Z"
+    "updated_at": "2026-12-25T17:34:06.360040Z"
   },
   "ITCHOTELS.NS": {
     "ticker": "ITCHOTELS.NS",
@@ -722558,10 +722558,10 @@
         "high": 197.96,
         "low": 194.4,
         "close": 195.81,
-        "volume": 2158611
+        "volume": 2160125
       }
     ],
-    "updated_at": "2026-12-24T17:32:25.696060Z"
+    "updated_at": "2026-12-25T17:30:18.071953Z"
   },
   "ABCAPITAL.NS": {
     "ticker": "ABCAPITAL.NS",
@@ -724552,10 +724552,10 @@
         "high": 406.15,
         "low": 399.4,
         "close": 401.85,
-        "volume": 1107940
+        "volume": 1107956
       }
     ],
-    "updated_at": "2026-12-24T17:29:59.771580Z"
+    "updated_at": "2026-12-25T17:27:21.476313Z"
   },
   "CIPLA.NS": {
     "ticker": "CIPLA.NS",
@@ -724565,7 +724565,7 @@
     "ema_200": 1398.8,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.94,
+    "volume_ratio": 0.93,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -726546,10 +726546,10 @@
         "high": 1558.8,
         "low": 1529.3,
         "close": 1536.6,
-        "volume": 1913396
+        "volume": 1890179
       }
     ],
-    "updated_at": "2026-12-24T17:31:06.643249Z"
+    "updated_at": "2026-12-25T17:28:41.123628Z"
   },
   "TARIL.NS": {
     "ticker": "TARIL.NS",
@@ -728540,10 +728540,10 @@
         "high": 283.2,
         "low": 271.9,
         "close": 272.8,
-        "volume": 1224646
+        "volume": 1225947
       }
     ],
-    "updated_at": "2026-12-24T17:35:20.066587Z"
+    "updated_at": "2026-12-25T17:33:35.068603Z"
   },
   "THELEELA.NS": {
     "ticker": "THELEELA.NS",
@@ -732552,10 +732552,10 @@
         "high": 427.5,
         "low": 418.4,
         "close": 418.9,
-        "volume": 3633227
+        "volume": 3622065
       }
     ],
-    "updated_at": "2026-12-24T17:30:44.484171Z"
+    "updated_at": "2026-12-25T17:28:14.944551Z"
   },
   "PAGEIND.NS": {
     "ticker": "PAGEIND.NS",
@@ -732565,7 +732565,7 @@
     "ema_200": 34858.24,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 1.58,
+    "volume_ratio": 1.57,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -734538,10 +734538,10 @@
         "high": 29700.0,
         "low": 28800.0,
         "close": 29500.0,
-        "volume": 39102
+        "volume": 38921
       }
     ],
-    "updated_at": "2026-12-24T17:34:09.768627Z"
+    "updated_at": "2026-12-25T17:32:11.504744Z"
   },
   "NESTLEIND.NS": {
     "ticker": "NESTLEIND.NS",
@@ -734551,7 +734551,7 @@
     "ema_200": 1332.2,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 1.07,
+    "volume_ratio": 1.04,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -736532,10 +736532,10 @@
         "high": 1294.1,
         "low": 1275.6,
         "close": 1281.5,
-        "volume": 1158065
+        "volume": 1133670
       }
     ],
-    "updated_at": "2026-12-24T17:33:55.510739Z"
+    "updated_at": "2026-12-25T17:31:54.309464Z"
   },
   "USHAMART.NS": {
     "ticker": "USHAMART.NS",
@@ -738529,7 +738529,7 @@
         "volume": 196451
       }
     ],
-    "updated_at": "2026-12-24T17:35:29.751242Z"
+    "updated_at": "2026-12-25T17:33:46.668637Z"
   },
   "LTF.NS": {
     "ticker": "LTF.NS",
@@ -740520,10 +740520,10 @@
         "high": 262.9,
         "low": 255.0,
         "close": 262.05,
-        "volume": 2165148
+        "volume": 2153071
       }
     ],
-    "updated_at": "2026-12-24T17:33:11.137815Z"
+    "updated_at": "2026-12-25T17:31:13.734122Z"
   },
   "KPIL.NS": {
     "ticker": "KPIL.NS",
@@ -742506,10 +742506,10 @@
         "high": 1337.9,
         "low": 1310.0,
         "close": 1314.1,
-        "volume": 42415
+        "volume": 42448
       }
     ],
-    "updated_at": "2026-12-24T17:33:04.309735Z"
+    "updated_at": "2026-12-25T17:31:04.411502Z"
   },
   "GVT&D.NS": {
     "ticker": "GVT&D.NS",
@@ -742519,7 +742519,7 @@
     "ema_200": 4131.73,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.81,
+    "volume_ratio": 0.8,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -744500,10 +744500,10 @@
         "high": 4205.0,
         "low": 4042.3,
         "close": 4048.0,
-        "volume": 517982
+        "volume": 514577
       }
     ],
-    "updated_at": "2026-12-24T17:31:45.269742Z"
+    "updated_at": "2026-12-25T17:29:28.239344Z"
   },
   "CONCORDBIO.NS": {
     "ticker": "CONCORDBIO.NS",
@@ -746497,7 +746497,7 @@
         "volume": 133469
       }
     ],
-    "updated_at": "2026-12-24T17:31:13.482456Z"
+    "updated_at": "2026-12-25T17:28:49.368254Z"
   },
   "LALPATHLAB.NS": {
     "ticker": "LALPATHLAB.NS",
@@ -748491,7 +748491,7 @@
         "volume": 131549
       }
     ],
-    "updated_at": "2026-12-24T17:31:27.302892Z"
+    "updated_at": "2026-12-25T17:29:05.629150Z"
   },
   "TITAGARH.NS": {
     "ticker": "TITAGARH.NS",
@@ -750482,10 +750482,10 @@
         "high": 714.9,
         "low": 703.05,
         "close": 712.05,
-        "volume": 281732
+        "volume": 281742
       }
     ],
-    "updated_at": "2026-12-24T17:35:17.286131Z"
+    "updated_at": "2026-12-25T17:33:31.858886Z"
   },
   "JBCHEPHARM.NS": {
     "ticker": "JBCHEPHARM.NS",
@@ -750512,7 +750512,7 @@
     "ema_200": 78.84,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.71,
+    "volume_ratio": 0.7,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -752493,10 +752493,10 @@
         "high": 81.3,
         "low": 79.44,
         "close": 80.13,
-        "volume": 15588106
+        "volume": 15446104
       }
     ],
-    "updated_at": "2026-12-24T17:32:21.603535Z"
+    "updated_at": "2026-12-25T17:30:12.507010Z"
   },
   "CHOICEIN.NS": {
     "ticker": "CHOICEIN.NS",
@@ -754487,10 +754487,10 @@
         "high": 370.55,
         "low": 363.05,
         "close": 366.15,
-        "volume": 547757
+        "volume": 551705
       }
     ],
-    "updated_at": "2026-12-24T17:31:04.573603Z"
+    "updated_at": "2026-12-25T17:28:38.628245Z"
   },
   "ANANDRATHI.NS": {
     "ticker": "ANANDRATHI.NS",
@@ -756484,7 +756484,7 @@
         "volume": 110804
       }
     ],
-    "updated_at": "2026-12-24T17:30:10.187837Z"
+    "updated_at": "2026-12-25T17:27:33.988961Z"
   },
   "NYKAA.NS": {
     "ticker": "NYKAA.NS",
@@ -756494,7 +756494,7 @@
     "ema_200": 315.27,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.54,
+    "volume_ratio": 0.53,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -758475,10 +758475,10 @@
         "high": 381.4,
         "low": 374.0,
         "close": 375.75,
-        "volume": 2731415
+        "volume": 2691642
       }
     ],
-    "updated_at": "2026-12-24T17:31:38.362716Z"
+    "updated_at": "2026-12-25T17:29:19.883190Z"
   },
   "IPCALAB.NS": {
     "ticker": "IPCALAB.NS",
@@ -760461,10 +760461,10 @@
         "high": 1820.0,
         "low": 1782.1,
         "close": 1792.4,
-        "volume": 147636
+        "volume": 147650
       }
     ],
-    "updated_at": "2026-12-24T17:32:45.798663Z"
+    "updated_at": "2026-12-25T17:30:40.256198Z"
   },
   "SCI.NS": {
     "ticker": "SCI.NS",
@@ -762455,10 +762455,10 @@
         "high": 225.0,
         "low": 212.65,
         "close": 217.72,
-        "volume": 6232911
+        "volume": 6235476
       }
     ],
-    "updated_at": "2026-12-24T17:34:43.095541Z"
+    "updated_at": "2026-12-25T17:32:50.875238Z"
   },
   "MAHABANK.NS": {
     "ticker": "MAHABANK.NS",
@@ -764449,10 +764449,10 @@
         "high": 90.79,
         "low": 87.45,
         "close": 88.49,
-        "volume": 18953555
+        "volume": 18902402
       }
     ],
-    "updated_at": "2026-12-24T17:30:35.516500Z"
+    "updated_at": "2026-12-25T17:28:04.295127Z"
   },
   "PPLPHARMA.NS": {
     "ticker": "PPLPHARMA.NS",
@@ -766443,10 +766443,10 @@
         "high": 275.35,
         "low": 269.21,
         "close": 271.21,
-        "volume": 2144287
+        "volume": 2144313
       }
     ],
-    "updated_at": "2026-12-24T17:34:16.766075Z"
+    "updated_at": "2026-12-25T17:32:19.539805Z"
   },
   "STARHEALTH.NS": {
     "ticker": "STARHEALTH.NS",
@@ -768437,10 +768437,10 @@
         "high": 643.55,
         "low": 632.75,
         "close": 639.75,
-        "volume": 331771
+        "volume": 331772
       }
     ],
-    "updated_at": "2026-12-24T17:34:49.849264Z"
+    "updated_at": "2026-12-25T17:32:58.983572Z"
   },
   "ONESOURCE.NS": {
     "ticker": "ONESOURCE.NS",
@@ -770431,10 +770431,10 @@
         "high": 1360.0,
         "low": 1319.1,
         "close": 1325.3,
-        "volume": 211690
+        "volume": 211715
       }
     ],
-    "updated_at": "2026-12-24T17:34:03.591673Z"
+    "updated_at": "2026-12-25T17:32:04.244362Z"
   },
   "KIMS.NS": {
     "ticker": "KIMS.NS",
@@ -772428,7 +772428,7 @@
         "volume": 149654
       }
     ],
-    "updated_at": "2026-12-24T17:33:10.459978Z"
+    "updated_at": "2026-12-25T17:31:12.816869Z"
   },
   "MEESHO.NS": {
     "ticker": "MEESHO.NS",
@@ -774419,10 +774419,10 @@
         "high": 270.45,
         "low": 265.1,
         "close": 266.5,
-        "volume": 5050506
+        "volume": 5056494
       }
     ],
-    "updated_at": "2026-12-24T17:33:37.751625Z"
+    "updated_at": "2026-12-25T17:31:37.757328Z"
   },
   "AJANTPHARM.NS": {
     "ticker": "AJANTPHARM.NS",
@@ -776405,10 +776405,10 @@
         "high": 3339.6,
         "low": 3295.1,
         "close": 3312.8,
-        "volume": 59928
+        "volume": 59929
       }
     ],
-    "updated_at": "2026-12-24T17:30:05.904244Z"
+    "updated_at": "2026-12-25T17:27:28.863164Z"
   },
   "MANKIND.NS": {
     "ticker": "MANKIND.NS",
@@ -778399,10 +778399,10 @@
         "high": 2860.9,
         "low": 2810.0,
         "close": 2810.0,
-        "volume": 169143
+        "volume": 167200
       }
     ],
-    "updated_at": "2026-12-24T17:33:33.039081Z"
+    "updated_at": "2026-12-25T17:31:32.779581Z"
   },
   "GMRAIRPORT.NS": {
     "ticker": "GMRAIRPORT.NS",
@@ -778412,7 +778412,7 @@
     "ema_200": 98.16,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.59,
+    "volume_ratio": 0.58,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -780393,10 +780393,10 @@
         "high": 93.13,
         "low": 90.85,
         "close": 92.33,
-        "volume": 19121738
+        "volume": 18998280
       }
     ],
-    "updated_at": "2026-12-24T17:31:45.951461Z"
+    "updated_at": "2026-12-25T17:29:29.152370Z"
   },
   "PNBHOUSING.NS": {
     "ticker": "PNBHOUSING.NS",
@@ -782387,10 +782387,10 @@
         "high": 1101.0,
         "low": 1082.1,
         "close": 1087.0,
-        "volume": 129979
+        "volume": 129917
       }
     ],
-    "updated_at": "2026-12-24T17:34:07.723673Z"
+    "updated_at": "2026-12-25T17:32:09.088612Z"
   },
   "PIDILITIND.NS": {
     "ticker": "PIDILITIND.NS",
@@ -782400,7 +782400,7 @@
     "ema_200": 1523.23,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.25,
+    "volume_ratio": 0.24,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -784381,10 +784381,10 @@
         "high": 1626.0,
         "low": 1580.2,
         "close": 1581.0,
-        "volume": 211815
+        "volume": 204157
       }
     ],
-    "updated_at": "2026-12-24T17:34:14.733666Z"
+    "updated_at": "2026-12-25T17:32:17.221753Z"
   },
   "POWERINDIA.NS": {
     "ticker": "POWERINDIA.NS",
@@ -784394,7 +784394,7 @@
     "ema_200": 29393.4,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.64,
+    "volume_ratio": 0.63,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -786375,10 +786375,10 @@
         "high": 31295.0,
         "low": 30515.0,
         "close": 30700.0,
-        "volume": 70008
+        "volume": 69539
       }
     ],
-    "updated_at": "2026-12-24T17:32:14.151518Z"
+    "updated_at": "2026-12-25T17:30:03.164968Z"
   },
   "PIRAMALFIN.NS": {
     "ticker": "PIRAMALFIN.NS",
@@ -788372,7 +788372,7 @@
         "volume": 227806
       }
     ],
-    "updated_at": "2026-12-24T17:34:16.077119Z"
+    "updated_at": "2026-12-25T17:32:18.757452Z"
   },
   "SONACOMS.NS": {
     "ticker": "SONACOMS.NS",
@@ -790366,7 +790366,7 @@
         "volume": 1217454
       }
     ],
-    "updated_at": "2026-12-24T17:34:49.192483Z"
+    "updated_at": "2026-12-25T17:32:58.090160Z"
   },
   "DIXON.NS": {
     "ticker": "DIXON.NS",
@@ -792357,10 +792357,10 @@
         "high": 12614.0,
         "low": 12340.0,
         "close": 12384.0,
-        "volume": 325945
+        "volume": 324311
       }
     ],
-    "updated_at": "2026-12-24T17:31:26.618530Z"
+    "updated_at": "2026-12-25T17:29:04.779235Z"
   },
   "AAVAS.NS": {
     "ticker": "AAVAS.NS",
@@ -794354,7 +794354,7 @@
         "volume": 66020
       }
     ],
-    "updated_at": "2026-12-24T17:29:52.916951Z"
+    "updated_at": "2026-12-25T17:27:13.243363Z"
   },
   "MOTILALOFS.NS": {
     "ticker": "MOTILALOFS.NS",
@@ -796345,10 +796345,10 @@
         "high": 1312.0,
         "low": 1287.9,
         "close": 1289.4,
-        "volume": 791116
+        "volume": 787874
       }
     ],
-    "updated_at": "2026-12-24T17:33:39.763539Z"
+    "updated_at": "2026-12-25T17:31:40.160515Z"
   },
   "BANDHANBNK.NS": {
     "ticker": "BANDHANBNK.NS",
@@ -798339,10 +798339,10 @@
         "high": 152.9,
         "low": 150.87,
         "close": 152.8,
-        "volume": 4953472
+        "volume": 4937019
       }
     ],
-    "updated_at": "2026-12-24T17:30:33.417581Z"
+    "updated_at": "2026-12-25T17:28:01.770461Z"
   },
   "BOSCHLTD.NS": {
     "ticker": "BOSCHLTD.NS",
@@ -798352,7 +798352,7 @@
     "ema_200": 2210.69,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 3.33,
+    "volume_ratio": 3.32,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -800333,10 +800333,10 @@
         "high": 3135.0,
         "low": 2890.0,
         "close": 2900.0,
-        "volume": 6172764
+        "volume": 6163594
       }
     ],
-    "updated_at": "2026-12-24T17:30:47.284575Z"
+    "updated_at": "2026-12-25T17:28:18.318093Z"
   },
   "POLYCAB.NS": {
     "ticker": "POLYCAB.NS",
@@ -802327,10 +802327,10 @@
         "high": 7186.0,
         "low": 7060.0,
         "close": 7085.0,
-        "volume": 228649
+        "volume": 226807
       }
     ],
-    "updated_at": "2026-12-24T17:34:18.204051Z"
+    "updated_at": "2026-12-25T17:32:21.228580Z"
   },
   "ELECON.NS": {
     "ticker": "ELECON.NS",
@@ -804321,10 +804321,10 @@
         "high": 423.9,
         "low": 407.05,
         "close": 409.4,
-        "volume": 937888
+        "volume": 939265
       }
     ],
-    "updated_at": "2026-12-24T17:31:31.571427Z"
+    "updated_at": "2026-12-25T17:29:10.895138Z"
   },
   "ENRIN.NS": {
     "ticker": "ENRIN.NS",
@@ -804334,7 +804334,7 @@
     "ema_200": 3107.63,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.2,
+    "volume_ratio": 0.19,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -806315,10 +806315,10 @@
         "high": 3394.7,
         "low": 3312.6,
         "close": 3320.2,
-        "volume": 124874
+        "volume": 123176
       }
     ],
-    "updated_at": "2026-12-24T17:34:45.787566Z"
+    "updated_at": "2026-12-25T17:32:54.140228Z"
   },
   "SAILIFE.NS": {
     "ticker": "SAILIFE.NS",
@@ -808309,10 +808309,10 @@
         "high": 2258.0,
         "low": 2203.0,
         "close": 2250.6,
-        "volume": 789437
+        "volume": 789534
       }
     ],
-    "updated_at": "2026-12-24T17:34:38.386746Z"
+    "updated_at": "2026-12-25T17:32:45.125327Z"
   },
   "INDIGO.NS": {
     "ticker": "INDIGO.NS",
@@ -808322,7 +808322,7 @@
     "ema_200": 5034.45,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 1.63,
+    "volume_ratio": 1.62,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -810303,10 +810303,10 @@
         "high": 5509.5,
         "low": 5277.0,
         "close": 5300.0,
-        "volume": 1475005
+        "volume": 1467410
       }
     ],
-    "updated_at": "2026-12-24T17:32:43.727803Z"
+    "updated_at": "2026-12-25T17:30:37.367345Z"
   },
   "TATATECH.NS": {
     "ticker": "TATATECH.NS",
@@ -812297,10 +812297,10 @@
         "high": 661.4,
         "low": 649.1,
         "close": 654.45,
-        "volume": 243996
+        "volume": 243998
       }
     ],
-    "updated_at": "2026-12-24T17:35:09.003098Z"
+    "updated_at": "2026-12-25T17:33:22.089008Z"
   },
   "REDINGTON.NS": {
     "ticker": "REDINGTON.NS",
@@ -814291,10 +814291,10 @@
         "high": 321.45,
         "low": 309.2,
         "close": 310.65,
-        "volume": 1709629
+        "volume": 1709717
       }
     ],
-    "updated_at": "2026-12-24T17:34:31.452168Z"
+    "updated_at": "2026-12-25T17:32:36.884122Z"
   },
   "JSWINFRA.NS": {
     "ticker": "JSWINFRA.NS",
@@ -816285,10 +816285,10 @@
         "high": 326.6,
         "low": 320.0,
         "close": 322.8,
-        "volume": 2356680
+        "volume": 2356741
       }
     ],
-    "updated_at": "2026-12-24T17:32:50.707389Z"
+    "updated_at": "2026-12-25T17:30:46.967391Z"
   },
   "CGPOWER.NS": {
     "ticker": "CGPOWER.NS",
@@ -818279,10 +818279,10 @@
         "high": 797.35,
         "low": 774.25,
         "close": 777.9,
-        "volume": 1816806
+        "volume": 1796295
       }
     ],
-    "updated_at": "2026-12-24T17:30:52.106796Z"
+    "updated_at": "2026-12-25T17:28:23.913338Z"
   },
   "YESBANK.NS": {
     "ticker": "YESBANK.NS",
@@ -820273,10 +820273,10 @@
         "high": 20.24,
         "low": 18.39,
         "close": 19.69,
-        "volume": 491167970
+        "volume": 490437002
       }
     ],
-    "updated_at": "2026-12-24T17:35:42.860693Z"
+    "updated_at": "2026-12-25T17:34:01.415984Z"
   },
   "ZENTEC.NS": {
     "ticker": "ZENTEC.NS",
@@ -822267,10 +822267,10 @@
         "high": 1987.6,
         "low": 1890.0,
         "close": 1895.8,
-        "volume": 286263
+        "volume": 286335
       }
     ],
-    "updated_at": "2026-12-24T17:35:44.938446Z"
+    "updated_at": "2026-12-25T17:34:04.001237Z"
   },
   "FINCABLES.NS": {
     "ticker": "FINCABLES.NS",
@@ -824261,10 +824261,10 @@
         "high": 1028.7,
         "low": 998.3,
         "close": 1000.7,
-        "volume": 637911
+        "volume": 638026
       }
     ],
-    "updated_at": "2026-12-24T17:31:40.538754Z"
+    "updated_at": "2026-12-25T17:29:22.400140Z"
   },
   "ADANIPORTS.NS": {
     "ticker": "ADANIPORTS.NS",
@@ -824274,7 +824274,7 @@
     "ema_200": 1722.95,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.84,
+    "volume_ratio": 0.83,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -826255,10 +826255,10 @@
         "high": 1834.4,
         "low": 1782.4,
         "close": 1797.3,
-        "volume": 2317490
+        "volume": 2273381
       }
     ],
-    "updated_at": "2026-12-24T17:29:57.654907Z"
+    "updated_at": "2026-12-25T17:27:18.997693Z"
   },
   "MANAPPURAM.NS": {
     "ticker": "MANAPPURAM.NS",
@@ -828249,10 +828249,10 @@
         "high": 266.4,
         "low": 255.05,
         "close": 260.0,
-        "volume": 8543126
+        "volume": 8524663
       }
     ],
-    "updated_at": "2026-12-24T17:33:30.853048Z"
+    "updated_at": "2026-12-25T17:31:31.195561Z"
   },
   "TRENT.NS": {
     "ticker": "TRENT.NS",
@@ -828262,7 +828262,7 @@
     "ema_200": 2945.94,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.47,
+    "volume_ratio": 0.46,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -830243,10 +830243,10 @@
         "high": 3218.9,
         "low": 3166.3,
         "close": 3211.0,
-        "volume": 669609
+        "volume": 654253
       }
     ],
-    "updated_at": "2026-12-24T17:35:20.729299Z"
+    "updated_at": "2026-12-25T17:33:35.854627Z"
   },
   "CREDITACC.NS": {
     "ticker": "CREDITACC.NS",
@@ -832240,7 +832240,7 @@
         "volume": 251356
       }
     ],
-    "updated_at": "2026-12-24T17:31:16.280535Z"
+    "updated_at": "2026-12-25T17:28:52.542712Z"
   },
   "OBEROIRLTY.NS": {
     "ticker": "OBEROIRLTY.NS",
@@ -832250,7 +832250,7 @@
     "ema_200": 1730.65,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.41,
+    "volume_ratio": 0.4,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -834231,10 +834231,10 @@
         "high": 1810.7,
         "low": 1750.0,
         "close": 1760.0,
-        "volume": 191793
+        "volume": 187180
       }
     ],
-    "updated_at": "2026-12-24T17:33:59.530640Z"
+    "updated_at": "2026-12-25T17:31:59.183492Z"
   },
   "IKS.NS": {
     "ticker": "IKS.NS",
@@ -836220,7 +836220,7 @@
         "volume": 41567
       }
     ],
-    "updated_at": "2026-12-24T17:32:45.115568Z"
+    "updated_at": "2026-12-25T17:30:39.237543Z"
   },
   "INDUSINDBK.NS": {
     "ticker": "INDUSINDBK.NS",
@@ -836230,7 +836230,7 @@
     "ema_200": 927.3,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 1.53,
+    "volume_ratio": 1.52,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -838211,10 +838211,10 @@
         "high": 1029.65,
         "low": 995.3,
         "close": 1015.2,
-        "volume": 4649702
+        "volume": 4624480
       }
     ],
-    "updated_at": "2026-12-24T17:32:40.300523Z"
+    "updated_at": "2026-12-25T17:30:32.588989Z"
   },
   "ZYDUSLIFE.NS": {
     "ticker": "ZYDUSLIFE.NS",
@@ -838224,7 +838224,7 @@
     "ema_200": 1095.7,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.22,
+    "volume_ratio": 0.21,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -840205,10 +840205,10 @@
         "high": 1334.4,
         "low": 1310.2,
         "close": 1310.2,
-        "volume": 293507
+        "volume": 284757
       }
     ],
-    "updated_at": "2026-12-24T17:35:46.399315Z"
+    "updated_at": "2026-12-25T17:34:05.624178Z"
   },
   "TATACOMM.NS": {
     "ticker": "TATACOMM.NS",
@@ -842199,10 +842199,10 @@
         "high": 1725.5,
         "low": 1680.0,
         "close": 1715.2,
-        "volume": 302556
+        "volume": 302565
       }
     ],
-    "updated_at": "2026-12-24T17:35:02.742783Z"
+    "updated_at": "2026-12-25T17:33:14.683807Z"
   },
   "PRESTIGE.NS": {
     "ticker": "PRESTIGE.NS",
@@ -842212,7 +842212,7 @@
     "ema_200": 1545.62,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.44,
+    "volume_ratio": 0.43,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -844193,10 +844193,10 @@
         "high": 1691.5,
         "low": 1655.0,
         "close": 1655.7,
-        "volume": 328856
+        "volume": 324092
       }
     ],
-    "updated_at": "2026-12-24T17:34:21.710728Z"
+    "updated_at": "2026-12-25T17:32:25.354032Z"
   },
   "ZEEL.NS": {
     "ticker": "ZEEL.NS",
@@ -846187,10 +846187,10 @@
         "high": 60.11,
         "low": 58.73,
         "close": 59.38,
-        "volume": 7669267
+        "volume": 7670535
       }
     ],
-    "updated_at": "2026-12-24T17:35:44.201899Z"
+    "updated_at": "2026-12-25T17:34:03.128841Z"
   },
   "ANGELONE.NS": {
     "ticker": "ANGELONE.NS",
@@ -848181,10 +848181,10 @@
         "high": 383.75,
         "low": 374.05,
         "close": 375.65,
-        "volume": 4255769
+        "volume": 4244737
       }
     ],
-    "updated_at": "2026-12-24T17:30:11.578620Z"
+    "updated_at": "2026-12-25T17:27:35.645368Z"
   },
   "TEJASNET.NS": {
     "ticker": "TEJASNET.NS",
@@ -850175,10 +850175,10 @@
         "high": 397.0,
         "low": 388.75,
         "close": 391.5,
-        "volume": 396433
+        "volume": 396644
       }
     ],
-    "updated_at": "2026-12-24T17:35:12.510455Z"
+    "updated_at": "2026-12-25T17:33:26.205975Z"
   },
   "ATGL.NS": {
     "ticker": "ATGL.NS",
@@ -850188,7 +850188,7 @@
     "ema_200": 587.52,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 6.99,
+    "volume_ratio": 7.0,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -852169,10 +852169,10 @@
         "high": 526.5,
         "low": 487.1,
         "close": 490.85,
-        "volume": 4093321
+        "volume": 4095382
       }
     ],
-    "updated_at": "2026-12-24T17:29:59.079391Z"
+    "updated_at": "2026-12-25T17:27:20.619361Z"
   },
   "JINDALSAW.NS": {
     "ticker": "JINDALSAW.NS",
@@ -854163,10 +854163,10 @@
         "high": 231.93,
         "low": 227.81,
         "close": 228.98,
-        "volume": 248959
+        "volume": 248963
       }
     ],
-    "updated_at": "2026-12-24T17:32:54.073591Z"
+    "updated_at": "2026-12-25T17:30:51.791247Z"
   },
   "ADANIPOWER.NS": {
     "ticker": "ADANIPOWER.NS",
@@ -854176,7 +854176,7 @@
     "ema_200": 192.04,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 1.24,
+    "volume_ratio": 1.23,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -856157,10 +856157,10 @@
         "high": 195.5,
         "low": 188.59,
         "close": 191.0,
-        "volume": 40600545
+        "volume": 40417575
       }
     ],
-    "updated_at": "2026-12-24T17:29:58.366161Z"
+    "updated_at": "2026-12-25T17:27:19.773445Z"
   },
   "AIAENG.NS": {
     "ticker": "AIAENG.NS",
@@ -858143,10 +858143,10 @@
         "high": 3173.2,
         "low": 3110.1,
         "close": 3117.5,
-        "volume": 87884
+        "volume": 87885
       }
     ],
-    "updated_at": "2026-12-24T17:29:48.749381Z"
+    "updated_at": "2026-12-25T17:27:08.442830Z"
   },
   "TBOTEK.NS": {
     "ticker": "TBOTEK.NS",
@@ -860140,7 +860140,7 @@
         "volume": 42558
       }
     ],
-    "updated_at": "2026-12-24T17:34:59.327936Z"
+    "updated_at": "2026-12-25T17:33:10.555194Z"
   },
   "MEDANTA.NS": {
     "ticker": "MEDANTA.NS",
@@ -862131,10 +862131,10 @@
         "high": 1598.7,
         "low": 1557.4,
         "close": 1563.7,
-        "volume": 163614
+        "volume": 163637
       }
     ],
-    "updated_at": "2026-12-24T17:31:52.274151Z"
+    "updated_at": "2026-12-25T17:29:36.764721Z"
   },
   "PHOENIXLTD.NS": {
     "ticker": "PHOENIXLTD.NS",
@@ -864117,10 +864117,10 @@
         "high": 2317.9,
         "low": 2277.7,
         "close": 2296.9,
-        "volume": 545338
+        "volume": 545340
       }
     ],
-    "updated_at": "2026-12-24T17:34:13.344130Z"
+    "updated_at": "2026-12-25T17:32:15.579995Z"
   },
   "EXIDEIND.NS": {
     "ticker": "EXIDEIND.NS",
@@ -866111,10 +866111,10 @@
         "high": 411.7,
         "low": 401.55,
         "close": 409.75,
-        "volume": 1574069
+        "volume": 1574204
       }
     ],
-    "updated_at": "2026-12-24T17:31:37.639476Z"
+    "updated_at": "2026-12-25T17:29:18.965091Z"
   },
   "GRANULES.NS": {
     "ticker": "GRANULES.NS",
@@ -868097,10 +868097,10 @@
         "high": 862.0,
         "low": 843.1,
         "close": 844.6,
-        "volume": 302214
+        "volume": 302295
       }
     ],
-    "updated_at": "2026-12-24T17:31:56.346696Z"
+    "updated_at": "2026-12-25T17:29:41.965481Z"
   },
   "J&KBANK.NS": {
     "ticker": "J&KBANK.NS",
@@ -870091,10 +870091,10 @@
         "high": 139.79,
         "low": 129.0,
         "close": 137.68,
-        "volume": 6811720
+        "volume": 6812240
       }
     ],
-    "updated_at": "2026-12-24T17:32:53.397313Z"
+    "updated_at": "2026-12-25T17:30:50.874505Z"
   },
   "NAVINFLUOR.NS": {
     "ticker": "NAVINFLUOR.NS",
@@ -872077,10 +872077,10 @@
         "high": 12050.0,
         "low": 11717.0,
         "close": 12005.0,
-        "volume": 103059
+        "volume": 103062
       }
     ],
-    "updated_at": "2026-12-24T17:33:54.850953Z"
+    "updated_at": "2026-12-25T17:31:53.478305Z"
   },
   "CARBORUNIV.NS": {
     "ticker": "CARBORUNIV.NS",
@@ -874063,10 +874063,10 @@
         "high": 1033.4,
         "low": 1012.0,
         "close": 1014.2,
-        "volume": 81167
+        "volume": 81187
       }
     ],
-    "updated_at": "2026-12-24T17:30:57.654786Z"
+    "updated_at": "2026-12-25T17:28:30.468532Z"
   },
   "NETWEB.NS": {
     "ticker": "NETWEB.NS",
@@ -876057,10 +876057,10 @@
         "high": 4418.8,
         "low": 4251.5,
         "close": 4275.6,
-        "volume": 336896
+        "volume": 337005
       }
     ],
-    "updated_at": "2026-12-24T17:33:56.153222Z"
+    "updated_at": "2026-12-25T17:31:55.178783Z"
   },
   "SUZLON.NS": {
     "ticker": "SUZLON.NS",
@@ -876070,7 +876070,7 @@
     "ema_200": 43.78,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.9,
+    "volume_ratio": 0.89,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -878051,10 +878051,10 @@
         "high": 31.54,
         "low": 31.0,
         "close": 31.0,
-        "volume": 46347701
+        "volume": 45882912
       }
     ],
-    "updated_at": "2026-12-24T17:34:55.860248Z"
+    "updated_at": "2026-12-25T17:33:06.512051Z"
   },
   "NAM-INDIA.NS": {
     "ticker": "NAM-INDIA.NS",
@@ -880045,10 +880045,10 @@
         "high": 991.0,
         "low": 970.0,
         "close": 972.0,
-        "volume": 694296
+        "volume": 694952
       }
     ],
-    "updated_at": "2026-12-24T17:33:57.518290Z"
+    "updated_at": "2026-12-25T17:31:56.896569Z"
   },
   "MOTHERSON.NS": {
     "ticker": "MOTHERSON.NS",
@@ -880058,7 +880058,7 @@
     "ema_200": 147.52,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.23,
+    "volume_ratio": 0.22,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -882039,10 +882039,10 @@
         "high": 165.79,
         "low": 163.53,
         "close": 164.0,
-        "volume": 4956333
+        "volume": 4835934
       }
     ],
-    "updated_at": "2026-12-24T17:34:39.726441Z"
+    "updated_at": "2026-12-25T17:32:46.741400Z"
   },
   "APTUS.NS": {
     "ticker": "APTUS.NS",
@@ -884033,10 +884033,10 @@
         "high": 167.76,
         "low": 158.2,
         "close": 165.1,
-        "volume": 6295580
+        "volume": 6296875
       }
     ],
-    "updated_at": "2026-12-24T17:30:15.918295Z"
+    "updated_at": "2026-12-25T17:27:40.763508Z"
   },
   "NEULANDLAB.NS": {
     "ticker": "NEULANDLAB.NS",
@@ -886027,10 +886027,10 @@
         "high": 23955.0,
         "low": 23605.0,
         "close": 23675.0,
-        "volume": 19179
+        "volume": 19183
       }
     ],
-    "updated_at": "2026-12-24T17:33:56.859781Z"
+    "updated_at": "2026-12-25T17:31:56.060074Z"
   },
   "CRAFTSMAN.NS": {
     "ticker": "CRAFTSMAN.NS",
@@ -888016,7 +888016,7 @@
         "volume": 26581
       }
     ],
-    "updated_at": "2026-12-24T17:31:15.632055Z"
+    "updated_at": "2026-12-25T17:28:51.692880Z"
   },
   "CGCL.NS": {
     "ticker": "CGCL.NS",
@@ -890007,10 +890007,10 @@
         "high": 231.63,
         "low": 209.01,
         "close": 216.1,
-        "volume": 43208378
+        "volume": 43208505
       }
     ],
-    "updated_at": "2026-12-24T17:30:56.935581Z"
+    "updated_at": "2026-12-25T17:28:29.660246Z"
   },
   "IFCI.NS": {
     "ticker": "IFCI.NS",
@@ -892001,10 +892001,10 @@
         "high": 50.51,
         "low": 49.9,
         "close": 50.02,
-        "volume": 4998675
+        "volume": 5018891
       }
     ],
-    "updated_at": "2026-12-24T17:32:22.308994Z"
+    "updated_at": "2026-12-25T17:30:13.396919Z"
   },
   "SOLARINDS.NS": {
     "ticker": "SOLARINDS.NS",
@@ -893987,10 +893987,10 @@
         "high": 19670.0,
         "low": 19315.0,
         "close": 19440.0,
-        "volume": 37471
+        "volume": 37479
       }
     ],
-    "updated_at": "2026-12-24T17:34:48.538288Z"
+    "updated_at": "2026-12-25T17:32:57.306587Z"
   },
   "OLECTRA.NS": {
     "ticker": "OLECTRA.NS",
@@ -895981,10 +895981,10 @@
         "high": 1012.3,
         "low": 963.0,
         "close": 969.35,
-        "volume": 1983117
+        "volume": 1992509
       }
     ],
-    "updated_at": "2026-12-24T17:34:02.299856Z"
+    "updated_at": "2026-12-25T17:32:02.559897Z"
   },
   "PWL.NS": {
     "ticker": "PWL.NS",
@@ -897975,10 +897975,10 @@
         "high": 147.57,
         "low": 142.5,
         "close": 143.14,
-        "volume": 2096971
+        "volume": 2097872
       }
     ],
-    "updated_at": "2026-12-24T17:34:14.007323Z"
+    "updated_at": "2026-12-25T17:32:16.381548Z"
   },
   "APARINDS.NS": {
     "ticker": "APARINDS.NS",
@@ -897988,7 +897988,7 @@
     "ema_200": 13726.01,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.43,
+    "volume_ratio": 0.42,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -899969,10 +899969,10 @@
         "high": 15224.0,
         "low": 14960.0,
         "close": 14960.0,
-        "volume": 87969
+        "volume": 86945
       }
     ],
-    "updated_at": "2026-12-24T17:30:13.749406Z"
+    "updated_at": "2026-12-25T17:27:38.192357Z"
   },
   "KPRMILL.NS": {
     "ticker": "KPRMILL.NS",
@@ -901963,10 +901963,10 @@
         "high": 1256.9,
         "low": 1226.0,
         "close": 1231.8,
-        "volume": 111941
+        "volume": 111953
       }
     ],
-    "updated_at": "2026-12-24T17:33:00.836907Z"
+    "updated_at": "2026-12-25T17:30:59.475640Z"
   },
   "GODREJIND.NS": {
     "ticker": "GODREJIND.NS",
@@ -903957,10 +903957,10 @@
         "high": 1063.0,
         "low": 1038.0,
         "close": 1054.2,
-        "volume": 50402
+        "volume": 50404
       }
     ],
-    "updated_at": "2026-12-24T17:31:54.935582Z"
+    "updated_at": "2026-12-25T17:29:40.171780Z"
   },
   "WELSPUNLIV.NS": {
     "ticker": "WELSPUNLIV.NS",
@@ -905951,10 +905951,10 @@
         "high": 273.45,
         "low": 264.0,
         "close": 266.9,
-        "volume": 1129153
+        "volume": 1130015
       }
     ],
-    "updated_at": "2026-12-24T17:35:40.147345Z"
+    "updated_at": "2026-12-25T17:33:58.130847Z"
   },
   "MINDACORP.NS": {
     "ticker": "MINDACORP.NS",
@@ -907945,10 +907945,10 @@
         "high": 824.2,
         "low": 795.2,
         "close": 815.9,
-        "volume": 329541
+        "volume": 329542
       }
     ],
-    "updated_at": "2026-12-24T17:33:38.418261Z"
+    "updated_at": "2026-12-25T17:31:38.605070Z"
   },
   "GABRIEL.NS": {
     "ticker": "GABRIEL.NS",
@@ -909939,10 +909939,10 @@
         "high": 1459.1,
         "low": 1405.1,
         "close": 1413.1,
-        "volume": 108974
+        "volume": 109034
       }
     ],
-    "updated_at": "2026-12-24T17:31:46.698840Z"
+    "updated_at": "2026-12-25T17:29:30.038221Z"
   },
   "TRITURBINE.NS": {
     "ticker": "TRITURBINE.NS",
@@ -911933,10 +911933,10 @@
         "high": 498.8,
         "low": 484.0,
         "close": 495.25,
-        "volume": 317330
+        "volume": 317338
       }
     ],
-    "updated_at": "2026-12-24T17:35:22.069559Z"
+    "updated_at": "2026-12-25T17:33:37.557211Z"
   },
   "VIJAYA.NS": {
     "ticker": "VIJAYA.NS",
@@ -913922,7 +913922,7 @@
         "volume": 137346
       }
     ],
-    "updated_at": "2026-12-24T17:35:36.029726Z"
+    "updated_at": "2026-12-25T17:33:53.173528Z"
   },
   "OLAELEC.NS": {
     "ticker": "OLAELEC.NS",
@@ -915913,10 +915913,10 @@
         "high": 30.03,
         "low": 28.26,
         "close": 28.56,
-        "volume": 90984642
+        "volume": 90996202
       }
     ],
-    "updated_at": "2026-12-24T17:34:01.598924Z"
+    "updated_at": "2026-12-25T17:32:01.724455Z"
   },
   "HONAUT.NS": {
     "ticker": "HONAUT.NS",
@@ -917899,10 +917899,10 @@
         "high": 28145.0,
         "low": 27705.0,
         "close": 27805.0,
-        "volume": 1912
+        "volume": 1913
       }
     ],
-    "updated_at": "2026-12-24T17:32:16.183218Z"
+    "updated_at": "2026-12-25T17:30:05.680757Z"
   },
   "ACMESOLAR.NS": {
     "ticker": "ACMESOLAR.NS",
@@ -919893,10 +919893,10 @@
         "high": 409.0,
         "low": 390.0,
         "close": 404.9,
-        "volume": 875735
+        "volume": 875746
       }
     ],
-    "updated_at": "2026-12-24T17:29:48.045084Z"
+    "updated_at": "2026-12-25T17:27:07.616188Z"
   },
   "DATAPATTNS.NS": {
     "ticker": "DATAPATTNS.NS",
@@ -921887,10 +921887,10 @@
         "high": 5390.0,
         "low": 5201.7,
         "close": 5225.6,
-        "volume": 1248930
+        "volume": 1248092
       }
     ],
-    "updated_at": "2026-12-24T17:31:22.600430Z"
+    "updated_at": "2026-12-25T17:28:59.840045Z"
   },
   "LODHA.NS": {
     "ticker": "LODHA.NS",
@@ -923881,10 +923881,10 @@
         "high": 1255.7,
         "low": 1185.0,
         "close": 1187.0,
-        "volume": 1090230
+        "volume": 1075175
       }
     ],
-    "updated_at": "2026-12-24T17:33:20.830875Z"
+    "updated_at": "2026-12-25T17:31:24.520449Z"
   },
   "LAURUSLABS.NS": {
     "ticker": "LAURUSLABS.NS",
@@ -923894,7 +923894,7 @@
     "ema_200": 1807.57,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.85,
+    "volume_ratio": 0.84,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -925875,10 +925875,10 @@
         "high": 2931.3,
         "low": 2871.4,
         "close": 2916.0,
-        "volume": 2011618
+        "volume": 1999715
       }
     ],
-    "updated_at": "2026-12-24T17:33:16.271396Z"
+    "updated_at": "2026-12-25T17:31:19.783230Z"
   },
   "WOCKPHARMA.NS": {
     "ticker": "WOCKPHARMA.NS",
@@ -927869,10 +927869,10 @@
         "high": 2322.0,
         "low": 2266.0,
         "close": 2284.8,
-        "volume": 607412
+        "volume": 607417
       }
     ],
-    "updated_at": "2026-12-24T17:35:42.198223Z"
+    "updated_at": "2026-12-25T17:34:00.561737Z"
   },
   "NIACL.NS": {
     "ticker": "NIACL.NS",
@@ -929863,10 +929863,10 @@
         "high": 137.96,
         "low": 136.0,
         "close": 136.46,
-        "volume": 188651
+        "volume": 188699
       }
     ],
-    "updated_at": "2026-12-24T17:35:14.490731Z"
+    "updated_at": "2026-12-25T17:33:28.592794Z"
   },
   "GLAND.NS": {
     "ticker": "GLAND.NS",
@@ -931852,7 +931852,7 @@
         "volume": 322234
       }
     ],
-    "updated_at": "2026-12-24T17:31:50.234063Z"
+    "updated_at": "2026-12-25T17:29:34.180172Z"
   },
   "THERMAX.NS": {
     "ticker": "THERMAX.NS",
@@ -933835,10 +933835,10 @@
         "high": 2715.8,
         "low": 2663.1,
         "close": 2677.7,
-        "volume": 84782
+        "volume": 84790
       }
     ],
-    "updated_at": "2026-12-24T17:35:15.874801Z"
+    "updated_at": "2026-12-25T17:33:30.238594Z"
   },
   "BHEL.NS": {
     "ticker": "BHEL.NS",
@@ -933848,7 +933848,7 @@
     "ema_200": 381.61,
     "above_50_ema": true,
     "above_200_ema": true,
-    "volume_ratio": 0.96,
+    "volume_ratio": 0.95,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -935829,10 +935829,10 @@
         "high": 452.55,
         "low": 443.0,
         "close": 451.6,
-        "volume": 7489143
+        "volume": 7435883
       }
     ],
-    "updated_at": "2026-12-24T17:30:40.933500Z"
+    "updated_at": "2026-12-25T17:28:10.868259Z"
   },
   "HSCL.NS": {
     "ticker": "HSCL.NS",
@@ -937823,10 +937823,10 @@
         "high": 557.0,
         "low": 550.35,
         "close": 551.35,
-        "volume": 370824
+        "volume": 370946
       }
     ],
-    "updated_at": "2026-12-24T17:32:08.912175Z"
+    "updated_at": "2026-12-25T17:29:57.056165Z"
   },
   "NUVAMA.NS": {
     "ticker": "NUVAMA.NS",
@@ -939820,7 +939820,7 @@
         "volume": 127200
       }
     ],
-    "updated_at": "2026-12-24T17:33:58.164638Z"
+    "updated_at": "2026-12-25T17:31:57.684370Z"
   },
   "ATHERENERG.NS": {
     "ticker": "ATHERENERG.NS",
@@ -941811,10 +941811,10 @@
         "high": 2175.0,
         "low": 2131.4,
         "close": 2160.6,
-        "volume": 753488
+        "volume": 747451
       }
     ],
-    "updated_at": "2026-12-24T17:30:20.143175Z"
+    "updated_at": "2026-12-25T17:27:45.939279Z"
   },
   "COHANCE.NS": {
     "ticker": "COHANCE.NS",
@@ -943805,10 +943805,10 @@
         "high": 630.0,
         "low": 596.0,
         "close": 601.15,
-        "volume": 3023273
+        "volume": 3023454
       }
     ],
-    "updated_at": "2026-12-24T17:31:11.415858Z"
+    "updated_at": "2026-12-25T17:28:46.871024Z"
   },
   "AEGISVOPAK.NS": {
     "ticker": "AEGISVOPAK.NS",
@@ -945799,10 +945799,10 @@
         "high": 332.85,
         "low": 317.4,
         "close": 318.9,
-        "volume": 2172288
+        "volume": 2172913
       }
     ],
-    "updated_at": "2026-12-24T17:30:03.210672Z"
+    "updated_at": "2026-12-25T17:27:25.629118Z"
   },
   "FIVESTAR.NS": {
     "ticker": "FIVESTAR.NS",
@@ -947793,10 +947793,10 @@
         "high": 357.55,
         "low": 343.2,
         "close": 349.15,
-        "volume": 1055234
+        "volume": 1055493
       }
     ],
-    "updated_at": "2026-12-24T17:31:41.908016Z"
+    "updated_at": "2026-12-25T17:29:24.156769Z"
   },
   "RADICO.NS": {
     "ticker": "RADICO.NS",
@@ -947806,7 +947806,7 @@
     "ema_200": 3919.6,
     "above_50_ema": false,
     "above_200_ema": true,
-    "volume_ratio": 0.6,
+    "volume_ratio": 0.59,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -949779,10 +949779,10 @@
         "high": 4336.3,
         "low": 4220.0,
         "close": 4235.0,
-        "volume": 279649
+        "volume": 275089
       }
     ],
-    "updated_at": "2026-12-24T17:34:28.048541Z"
+    "updated_at": "2026-12-25T17:32:32.722116Z"
   },
   "CARTRADE.NS": {
     "ticker": "CARTRADE.NS",
@@ -951773,10 +951773,10 @@
         "high": 2451.8,
         "low": 2315.0,
         "close": 2338.3,
-        "volume": 256425
+        "volume": 256472
       }
     ],
-    "updated_at": "2026-12-24T17:30:58.359393Z"
+    "updated_at": "2026-12-25T17:28:31.237987Z"
   },
   "HONASA.NS": {
     "ticker": "HONASA.NS",
@@ -953762,7 +953762,7 @@
         "volume": 560121
       }
     ],
-    "updated_at": "2026-12-24T17:32:15.500291Z"
+    "updated_at": "2026-12-25T17:30:04.770897Z"
   },
   "BLUEJET.NS": {
     "ticker": "BLUEJET.NS",
@@ -957787,10 +957787,10 @@
         "high": 1099.0,
         "low": 1040.9,
         "close": 1072.2,
-        "volume": 4854586
+        "volume": 4832537
       }
     ],
-    "updated_at": "2026-12-24T17:29:57.004622Z"
+    "updated_at": "2026-12-25T17:27:18.148038Z"
   },
   "ACUTAAS.NS": {
     "ticker": "ACUTAAS.NS",
@@ -959781,10 +959781,10 @@
         "high": 4552.2,
         "low": 4455.0,
         "close": 4540.0,
-        "volume": 363874
+        "volume": 363884
       }
     ],
-    "updated_at": "2026-12-24T17:29:54.989260Z"
+    "updated_at": "2026-12-25T17:27:15.759735Z"
   },
   "ADANIENSOL.NS": {
     "ticker": "ADANIENSOL.NS",
@@ -961775,10 +961775,10 @@
         "high": 1295.0,
         "low": 1216.2,
         "close": 1258.0,
-        "volume": 4587576
+        "volume": 4576937
       }
     ],
-    "updated_at": "2026-12-24T17:29:55.671314Z"
+    "updated_at": "2026-12-25T17:27:16.516218Z"
   },
   "SAREGAMA.NS": {
     "ticker": "SAREGAMA.NS",
@@ -965798,7 +965798,7 @@
         "volume": 74417
       }
     ],
-    "updated_at": "2026-12-24T17:31:23.299386Z"
+    "updated_at": "2026-12-25T17:29:00.722889Z"
   },
   "IDEA.NS": {
     "ticker": "IDEA.NS",
@@ -967789,10 +967789,10 @@
         "high": 11.0,
         "low": 10.76,
         "close": 10.83,
-        "volume": 242648177
+        "volume": 241809278
       }
     ],
-    "updated_at": "2026-12-24T17:35:37.351566Z"
+    "updated_at": "2026-12-25T17:33:54.806457Z"
   },
   "SCHNEIDER.NS": {
     "ticker": "SCHNEIDER.NS",
@@ -969786,7 +969786,7 @@
         "volume": 31952
       }
     ],
-    "updated_at": "2026-12-24T17:34:42.430932Z"
+    "updated_at": "2026-12-25T17:32:50.011995Z"
   },
   "OFSS.NS": {
     "ticker": "OFSS.NS",
@@ -971777,10 +971777,10 @@
         "high": 9716.0,
         "low": 9323.0,
         "close": 9350.0,
-        "volume": 99149
+        "volume": 98527
       }
     ],
-    "updated_at": "2026-12-24T17:34:04.264372Z"
+    "updated_at": "2026-12-25T17:32:05.019473Z"
   },
   "KIRLOSENG.NS": {
     "ticker": "KIRLOSENG.NS",
@@ -973763,10 +973763,10 @@
         "high": 1725.5,
         "low": 1627.3,
         "close": 1633.8,
-        "volume": 604182
+        "volume": 604187
       }
     ],
-    "updated_at": "2026-12-24T17:33:09.114949Z"
+    "updated_at": "2026-12-25T17:31:10.969912Z"
   },
   "ADANIENT.NS": {
     "ticker": "ADANIENT.NS",
@@ -975757,10 +975757,10 @@
         "high": 2322.5,
         "low": 2249.0,
         "close": 2286.8,
-        "volume": 2808062
+        "volume": 2805688
       }
     ],
-    "updated_at": "2026-12-24T17:29:56.356562Z"
+    "updated_at": "2026-12-25T17:27:17.304051Z"
   },
   "EMMVEE.NS": {
     "ticker": "EMMVEE.NS",
@@ -977751,10 +977751,10 @@
         "high": 240.0,
         "low": 232.25,
         "close": 237.15,
-        "volume": 1122606
+        "volume": 1123633
       }
     ],
-    "updated_at": "2026-12-24T17:31:34.266273Z"
+    "updated_at": "2026-12-25T17:29:14.138829Z"
   },
   "CAPLIPOINT.NS": {
     "ticker": "CAPLIPOINT.NS",
@@ -979748,7 +979748,7 @@
         "volume": 37294
       }
     ],
-    "updated_at": "2026-12-24T17:30:56.234794Z"
+    "updated_at": "2026-12-25T17:28:28.877238Z"
   },
   "RRKABEL.NS": {
     "ticker": "RRKABEL.NS",
@@ -981739,10 +981739,10 @@
         "high": 1586.4,
         "low": 1550.0,
         "close": 1553.1,
-        "volume": 149404
+        "volume": 149629
       }
     ],
-    "updated_at": "2026-12-24T17:34:24.623394Z"
+    "updated_at": "2026-12-25T17:32:28.718393Z"
   },
   "SYRMA.NS": {
     "ticker": "SYRMA.NS",
@@ -983733,10 +983733,10 @@
         "high": 1713.0,
         "low": 1664.1,
         "close": 1683.0,
-        "volume": 581955
+        "volume": 581974
       }
     ],
-    "updated_at": "2026-12-24T17:34:58.620513Z"
+    "updated_at": "2026-12-25T17:33:09.787844Z"
   },
   "WELCORP.NS": {
     "ticker": "WELCORP.NS",
@@ -985727,10 +985727,10 @@
         "high": 2343.7,
         "low": 2261.2,
         "close": 2286.8,
-        "volume": 198601
+        "volume": 198661
       }
     ],
-    "updated_at": "2026-12-24T17:35:39.476699Z"
+    "updated_at": "2026-12-25T17:33:57.316182Z"
   },
   "ABDL.NS": {
     "ticker": "ABDL.NS",
@@ -987721,10 +987721,10 @@
         "high": 849.4,
         "low": 832.6,
         "close": 848.1,
-        "volume": 242611
+        "volume": 242645
       }
     ],
-    "updated_at": "2026-12-24T17:30:07.363345Z"
+    "updated_at": "2026-12-25T17:27:30.543276Z"
   },
   "CPPLUS.NS": {
     "ticker": "CPPLUS.NS",
@@ -989715,10 +989715,10 @@
         "high": 4476.9,
         "low": 4364.0,
         "close": 4393.8,
-        "volume": 133979
+        "volume": 134057
       }
     ],
-    "updated_at": "2026-12-24T17:30:01.878361Z"
+    "updated_at": "2026-12-25T17:27:24.022157Z"
   },
   "AEGISLOG.NS": {
     "ticker": "AEGISLOG.NS",
@@ -991701,10 +991701,10 @@
         "high": 1593.5,
         "low": 1551.1,
         "close": 1576.6,
-        "volume": 969196
+        "volume": 970211
       }
     ],
-    "updated_at": "2026-12-24T17:30:02.569165Z"
+    "updated_at": "2026-12-25T17:27:24.827631Z"
   },
   "CEMPRO.NS": {
     "ticker": "CEMPRO.NS",
@@ -993695,10 +993695,10 @@
         "high": 1396.5,
         "low": 1361.1,
         "close": 1385.8,
-        "volume": 83490
+        "volume": 83495
       }
     ],
-    "updated_at": "2026-12-24T17:31:00.394574Z"
+    "updated_at": "2026-12-25T17:28:33.620312Z"
   },
   "HFCL.NS": {
     "ticker": "HFCL.NS",
@@ -995689,10 +995689,10 @@
         "high": 177.36,
         "low": 172.7,
         "close": 173.83,
-        "volume": 5048853
+        "volume": 5054794
       }
     ],
-    "updated_at": "2026-12-24T17:32:06.218545Z"
+    "updated_at": "2026-12-25T17:29:53.609883Z"
   },
   "^NSEI": {
     "ticker": "^NSEI",
@@ -997692,10 +997692,10 @@
         "high": 260.05,
         "low": 233.01,
         "close": 255.02,
-        "volume": 7518513
+        "volume": 7518713
       }
     ],
-    "updated_at": "2026-12-24T17:34:22.471596Z"
+    "updated_at": "2026-12-25T17:32:26.217904Z"
   },
   "HEGAM.NS": {
     "ticker": "HEGAM.NS",
@@ -999686,10 +999686,10 @@
         "high": 338.7,
         "low": 319.9,
         "close": 323.25,
-        "volume": 2781768
+        "volume": 2782376
       }
     ],
-    "updated_at": "2026-12-24T17:32:05.529360Z"
+    "updated_at": "2026-12-25T17:29:52.815534Z"
   },
   "AETHER.NS": {
     "ticker": "AETHER.NS",
@@ -1001683,7 +1001683,7 @@
         "volume": 713123
       }
     ],
-    "updated_at": "2026-12-24T17:30:03.862038Z"
+    "updated_at": "2026-12-25T17:27:26.419596Z"
   },
   "AVANTIFEED.NS": {
     "ticker": "AVANTIFEED.NS",
@@ -1003666,10 +1003666,10 @@
         "high": 806.65,
         "low": 790.0,
         "close": 793.6,
-        "volume": 308828
+        "volume": 308896
       }
     ],
-    "updated_at": "2026-12-24T17:30:22.936489Z"
+    "updated_at": "2026-12-25T17:27:49.213651Z"
   },
   "AZAD.NS": {
     "ticker": "AZAD.NS",
@@ -1005660,10 +1005660,10 @@
         "high": 2873.0,
         "low": 2774.0,
         "close": 2784.8,
-        "volume": 221368
+        "volume": 221414
       }
     ],
-    "updated_at": "2026-12-24T17:30:24.937332Z"
+    "updated_at": "2026-12-25T17:27:51.805439Z"
   },
   "BHARATCOAL.NS": {
     "ticker": "BHARATCOAL.NS",
@@ -1007518,10 +1007518,10 @@
         "high": 28.89,
         "low": 28.45,
         "close": 28.5,
-        "volume": 2198911
+        "volume": 2203086
       }
     ],
-    "updated_at": "2026-12-24T17:30:38.239402Z"
+    "updated_at": "2026-12-25T17:28:07.674403Z"
   },
   "BBOX.NS": {
     "ticker": "BBOX.NS",
@@ -1009512,25 +1009512,25 @@
         "high": 1083.3,
         "low": 1017.4,
         "close": 1021.9,
-        "volume": 872231
+        "volume": 872328
       }
     ],
-    "updated_at": "2026-12-24T17:30:45.903013Z"
+    "updated_at": "2026-12-25T17:28:16.667936Z"
   },
   "BIRET.NS": {
     "ticker": "BIRET.NS",
-    "current_price": 316.72,
+    "current_price": 317.48,
     "fifty_two_week_high": 369.0,
-    "ema_50": 319.52,
-    "ema_200": 328.73,
+    "ema_50": 319.44,
+    "ema_200": 328.62,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.3,
+    "volume_ratio": 1.53,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
     "rs_rating": 45,
-    "rs_score": -2.63,
+    "rs_score": -2.53,
     "price_history": [
       {
         "date": "2025-12-24",
@@ -1011499,9 +1011499,17 @@
         "low": 316.01,
         "close": 316.72,
         "volume": 127663
+      },
+      {
+        "date": "2026-12-24",
+        "open": 316.3,
+        "high": 319.0,
+        "low": 315.0,
+        "close": 317.48,
+        "volume": 687738
       }
     ],
-    "updated_at": "2026-12-24T17:30:50.034259Z"
+    "updated_at": "2026-12-25T17:28:21.505726Z"
   },
   "CMPDI.NS": {
     "ticker": "CMPDI.NS",
@@ -1012980,10 +1012988,10 @@
         "high": 227.0,
         "low": 213.14,
         "close": 216.89,
-        "volume": 5896628
+        "volume": 5897735
       }
     ],
-    "updated_at": "2026-12-24T17:31:02.406794Z"
+    "updated_at": "2026-12-25T17:28:36.197748Z"
   },
   "CLEANMAX.NS": {
     "ticker": "CLEANMAX.NS",
@@ -1014606,10 +1014614,10 @@
         "high": 1296.5,
         "low": 1249.5,
         "close": 1257.4,
-        "volume": 77422
+        "volume": 77472
       }
     ],
-    "updated_at": "2026-12-24T17:31:07.964463Z"
+    "updated_at": "2026-12-25T17:28:42.652833Z"
   },
   "CUPID.NS": {
     "ticker": "CUPID.NS",
@@ -1016600,25 +1016608,25 @@
         "high": 410.85,
         "low": 392.0,
         "close": 405.35,
-        "volume": 8370848
+        "volume": 8372007
       }
     ],
-    "updated_at": "2026-12-24T17:31:18.509404Z"
+    "updated_at": "2026-12-25T17:28:55.072836Z"
   },
   "EMBASSY.NS": {
     "ticker": "EMBASSY.NS",
-    "current_price": 427.95,
+    "current_price": 426.69,
     "fifty_two_week_high": 460.99,
-    "ema_50": 425.16,
-    "ema_200": 430.03,
+    "ema_50": 425.22,
+    "ema_200": 430.0,
     "above_50_ema": true,
     "above_200_ema": false,
-    "volume_ratio": 0.44,
+    "volume_ratio": 0.72,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
     "rs_rating": 55,
-    "rs_score": -1.18,
+    "rs_score": -0.98,
     "price_history": [
       {
         "date": "2025-12-24",
@@ -1018587,9 +1018595,17 @@
         "low": 420.02,
         "close": 427.95,
         "volume": 268383
+      },
+      {
+        "date": "2026-12-24",
+        "open": 426.63,
+        "high": 428.0,
+        "low": 419.85,
+        "close": 426.69,
+        "volume": 444904
       }
     ],
-    "updated_at": "2026-12-24T17:31:30.183356Z"
+    "updated_at": "2026-12-25T17:29:09.161747Z"
   },
   "FRACTAL.NS": {
     "ticker": "FRACTAL.NS",
@@ -1020295,7 +1020311,7 @@
         "volume": 196615
       }
     ],
-    "updated_at": "2026-12-24T17:31:43.948327Z"
+    "updated_at": "2026-12-25T17:29:26.640445Z"
   },
   "INOXINDIA.NS": {
     "ticker": "INOXINDIA.NS",
@@ -1022281,7 +1022297,7 @@
         "volume": 155907
       }
     ],
-    "updated_at": "2026-12-24T17:32:23.652743Z"
+    "updated_at": "2026-12-25T17:30:15.160315Z"
   },
   "KSB.NS": {
     "ticker": "KSB.NS",
@@ -1024272,10 +1024288,10 @@
         "high": 620.0,
         "low": 601.1,
         "close": 606.35,
-        "volume": 146980
+        "volume": 147009
       }
     ],
-    "updated_at": "2026-12-24T17:33:02.886334Z"
+    "updated_at": "2026-12-25T17:31:02.475549Z"
   },
   "KIRLOSBROS.NS": {
     "ticker": "KIRLOSBROS.NS",
@@ -1026269,7 +1026285,7 @@
         "volume": 19708
       }
     ],
-    "updated_at": "2026-12-24T17:33:08.429587Z"
+    "updated_at": "2026-12-25T17:31:10.032621Z"
   },
   "MTARTECH.NS": {
     "ticker": "MTARTECH.NS",
@@ -1028260,10 +1028276,10 @@
         "high": 7423.0,
         "low": 7290.0,
         "close": 7366.5,
-        "volume": 89524
+        "volume": 89571
       }
     ],
-    "updated_at": "2026-12-24T17:33:23.781710Z"
+    "updated_at": "2026-12-25T17:31:27.853018Z"
   },
   "PRIVISCL.NS": {
     "ticker": "PRIVISCL.NS",
@@ -1030249,7 +1030265,7 @@
         "volume": 95874
       }
     ],
-    "updated_at": "2026-12-24T17:34:23.128788Z"
+    "updated_at": "2026-12-25T17:32:27.012323Z"
   },
   "RUBICON.NS": {
     "ticker": "RUBICON.NS",
@@ -1032235,7 +1032251,7 @@
         "volume": 103305
       }
     ],
-    "updated_at": "2026-12-24T17:34:33.493518Z"
+    "updated_at": "2026-12-25T17:32:39.395203Z"
   },
   "SHRIPISTON.NS": {
     "ticker": "SHRIPISTON.NS",
@@ -1034226,10 +1034242,10 @@
         "high": 4564.7,
         "low": 4446.7,
         "close": 4530.1,
-        "volume": 35890
+        "volume": 35896
       }
     ],
-    "updated_at": "2026-12-24T17:34:36.377397Z"
+    "updated_at": "2026-12-25T17:32:42.649537Z"
   },
   "SANSERA.NS": {
     "ticker": "SANSERA.NS",
@@ -1036220,10 +1036236,10 @@
         "high": 5475.0,
         "low": 5362.2,
         "close": 5393.2,
-        "volume": 229637
+        "volume": 229662
       }
     ],
-    "updated_at": "2026-12-24T17:34:40.435333Z"
+    "updated_at": "2026-12-25T17:32:47.545191Z"
   },
   "STLTECH.NS": {
     "ticker": "STLTECH.NS",
@@ -1038214,10 +1038230,10 @@
         "high": 586.3,
         "low": 561.0,
         "close": 577.2,
-        "volume": 944860
+        "volume": 946972
       }
     ],
-    "updated_at": "2026-12-24T17:34:51.839927Z"
+    "updated_at": "2026-12-25T17:33:01.639514Z"
   },
   "TDPOWERSYS.NS": {
     "ticker": "TDPOWERSYS.NS",
@@ -1040208,10 +1040224,10 @@
         "high": 643.8,
         "low": 620.0,
         "close": 621.7,
-        "volume": 1041341
+        "volume": 1042252
       }
     ],
-    "updated_at": "2026-12-24T17:35:00.032452Z"
+    "updated_at": "2026-12-25T17:33:11.345386Z"
   },
   "THANGAMAYL.NS": {
     "ticker": "THANGAMAYL.NS",
@@ -1042202,10 +1042218,10 @@
         "high": 3469.3,
         "low": 3372.4,
         "close": 3423.2,
-        "volume": 37679
+        "volume": 37706
       }
     ],
-    "updated_at": "2026-12-24T17:35:13.842521Z"
+    "updated_at": "2026-12-25T17:33:27.788893Z"
   },
   "VAML.NS": {
     "ticker": "VAML.NS",
@@ -1042215,7 +1042231,7 @@
     "ema_200": null,
     "above_50_ema": false,
     "above_200_ema": false,
-    "volume_ratio": 0.51,
+    "volume_ratio": 0.52,
     "market_cap_crores": 0,
     "shares_outstanding": 0,
     "yahoo_roe": 0.0,
@@ -1043284,10 +1043300,10 @@
         "high": 356.2,
         "low": 349.3,
         "close": 349.85,
-        "volume": 6498847
+        "volume": 6512416
       }
     ],
-    "updated_at": "2026-12-24T17:35:32.612570Z"
+    "updated_at": "2026-12-25T17:33:49.100192Z"
   },
   "VISL.NS": {
     "ticker": "VISL.NS",
@@ -1044366,10 +1044382,10 @@
         "high": 21.18,
         "low": 20.56,
         "close": 20.72,
-        "volume": 11753843
+        "volume": 11760459
       }
     ],
-    "updated_at": "2026-12-24T17:35:33.302809Z"
+    "updated_at": "2026-12-25T17:33:49.818065Z"
   },
   "VOGL.NS": {
     "ticker": "VOGL.NS",
@@ -1045448,10 +1045464,10 @@
         "high": 24.1,
         "low": 23.0,
         "close": 23.52,
-        "volume": 20790435
+        "volume": 20791367
       }
     ],
-    "updated_at": "2026-12-24T17:35:34.665475Z"
+    "updated_at": "2026-12-25T17:33:51.475607Z"
   },
   "VEDPOWER.NS": {
     "ticker": "VEDPOWER.NS",
@@ -1046530,10 +1046546,10 @@
         "high": 31.95,
         "low": 31.1,
         "close": 31.22,
-        "volume": 11899510
+        "volume": 11907896
       }
     ],
-    "updated_at": "2026-12-24T17:35:35.336392Z"
+    "updated_at": "2026-12-25T17:33:52.303086Z"
   },
   "ICICILIFE.NS": {
     "ticker": "ICICILIFE.NS",
@@ -1048524,10 +1048540,10 @@
         "high": 455.65,
         "low": 445.0,
         "close": 447.25,
-        "volume": 795253
+        "volume": 786290
       }
     ],
-    "updated_at": "2026-12-24T17:32:18.895779Z"
+    "updated_at": "2026-12-25T17:30:09.129141Z"
   },
   "HEGRAPHITE.NS": {
     "ticker": "HEGRAPHITE.NS",
