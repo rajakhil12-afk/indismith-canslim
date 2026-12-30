@@ -1152,6 +1152,14 @@
     "isin": "INE872J01023"
   },
   {
+    "symbol": "DHOOTTRANS",
+    "ticker": "DHOOTTRANS.NS",
+    "company_name": "Dhoot Transmission Ltd.",
+    "industry": "Automobile and Auto Components",
+    "series": "EQ",
+    "isin": "INE01NH01023"
+  },
+  {
     "symbol": "DIVISLAB",
     "ticker": "DIVISLAB.NS",
     "company_name": "Divi's Laboratories Ltd.",
@@ -1606,14 +1614,6 @@
     "industry": "Financial Services",
     "series": "EQ",
     "isin": "INE795G01014"
-  },
-  {
-    "symbol": "HEGAM",
-    "ticker": "HEGAM.NS",
-    "company_name": "HEG Advanced Materials Ltd.",
-    "industry": "Capital Goods",
-    "series": "EQ",
-    "isin": "INE545A01024"
   },
   {
     "symbol": "HFCL",
