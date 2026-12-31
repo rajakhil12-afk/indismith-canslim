@@ -1,10 +1,10 @@
 {
   "status": "Confirmed Uptrend",
-  "distribution_days": 1,
+  "distribution_days": 2,
   "score": 10,
-  "detail": "Nifty is in a healthy uptrend with only 1 distribution days.",
-  "nifty_price": 25078.65,
-  "nifty_50_ema": 25037.07,
-  "nifty_200_ema": 24518.83,
-  "generated_at": "2026-12-30T18:10:36.862426Z"
+  "detail": "Nifty is in a healthy uptrend with only 2 distribution days.",
+  "nifty_price": 25309.9,
+  "nifty_50_ema": 25047.78,
+  "nifty_200_ema": 24525.85,
+  "generated_at": "2026-12-31T18:19:10.934867Z"
 }
